@@ -1,0 +1,149 @@
+{
+  "asset_sha256": "4b4427395d44bd4ff6256776f33defa1c3e5b68c613cd88fab1426255e8e97b4",
+  "substrate_materials": {
+    "SealedConcrete": {
+      "collider": "/World/Crop/Context/Packing_slab_2_2/Packing_slab_2_2",
+      "native_static_dynamic_restitution": [
+        0.5,
+        0.4000000059604645,
+        0.03999999910593033
+      ]
+    },
+    "CompactedSoil": {
+      "collider": "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface",
+      "native_static_dynamic_restitution": [
+        0.6600000262260437,
+        0.5,
+        0.019999999552965164
+      ]
+    },
+    "Coir": {
+      "collider": "/World/Crop/Context/Coir_slab___slab_10_001/Coir___uneven_bed_002",
+      "native_static_dynamic_restitution": [
+        0.7200000286102295,
+        0.5600000023841858,
+        0.019999999552965164
+      ]
+    },
+    "SheetMetal": {
+      "collider": "/World/Crop/Context/Drain_trough___rolled_lips_002/Bent_sheet_002",
+      "native_static_dynamic_restitution": [
+        0.3499999940395355,
+        0.2800000011920929,
+        0.03999999910593033
+      ]
+    }
+  },
+  "greenhouse_contact_sha256": "adf64033f0ff502fe319fe64e0b5563f7994b567ecf955a268dbe61f49dfcfa0",
+  "solver": "1",
+  "site": "R02-P03",
+  "fruit_count": 27,
+  "target": "F_R02_P03_T02_02",
+  "id": "R02-P03/T02.02",
+  "hz": 960,
+  "steps": 5568,
+  "filtered_control": false,
+  "tactile_force_control": false,
+  "tactile_sphere_tracking": true,
+  "fruit_contact_stiffness_N_m": 0.0,
+  "force_retreat_at_s": null,
+  "measured_detection": {
+    "center": [
+      -2.248835229572063,
+      -4.443473075404175,
+      1.1695015816218723
+    ],
+    "radius": 0.03797695352401232,
+    "uv": [
+      220.15731879376892,
+      41.6223435850726
+    ],
+    "radius_px": 36.901774114748214,
+    "hue": 3.0,
+    "saturation": 241.0,
+    "visible_red": 0.3398784478728378,
+    "foreground_occlusion": 0.6012155212716223,
+    "eye": [
+      -2.78,
+      -4.6400000000000015,
+      0.9709999999999999
+    ],
+    "score": 0.26847218312111
+  },
+  "detached_at_s": 3.5541666666666667,
+  "fractures": {
+    "AZ_R02_P03_T02_02": {
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.0011194258695468307,
+      "relative_twist_deg": 25.966630935668945,
+      "tension_N": 12.25926685333252,
+      "limit_N": 12.142060279846191
+    },
+    "AZ_R02_P03_T02_04": {
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.0006758204544894397,
+      "relative_twist_deg": 14.586661338806152,
+      "tension_N": 15.701217651367188,
+      "limit_N": 15.244948387145996
+    },
+    "AZ_R02_P03_T02_06": {
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.000219882043893449,
+      "relative_twist_deg": 3.9399399757385254,
+      "tension_N": 21.18698501586914,
+      "limit_N": 20.89073371887207
+    }
+  },
+  "ground_contacts": [
+    "/World/Crop/Context/Coir_slab___slab_02_001/Coir___uneven_bed_002",
+    "/World/Crop/Context/Drain_trough___rolled_lips_001/Bent_sheet_001"
+  ],
+  "ground_contact_intervals": {
+    "/World/Crop/Context/Coir_slab___slab_02_001/Coir___uneven_bed_002": {
+      "first_s": 4.455208333333333,
+      "last_s": 4.865625,
+      "normal_impulse_Ns": 2.1673699448991885,
+      "last_hold_window_Ns": 0
+    },
+    "/World/Crop/Context/Drain_trough___rolled_lips_001/Bent_sheet_001": {
+      "first_s": 5.086458333333334,
+      "last_s": 5.205208333333333,
+      "normal_impulse_Ns": 0.7639791228460979,
+      "last_hold_window_Ns": 0.3932192769148906
+    }
+  },
+  "shear_only_reports": 3117,
+  "actor_impulses_Ns": {
+    "P_R02_P03_T02_04": 11.01626657382429,
+    "F_R02_P03_T02_02": 17.858693351316376,
+    "F_R02_P03_T02_04": 8.204478990667223,
+    "F_R02_P03_T02_03": 0.0502639233269171,
+    "T_R02_P03_T02": 1.8884559432159322,
+    "F_R02_P03_T02_06": 0.12437424692546442
+  },
+  "target_surface_torque_impulse_Nms": 0.9396471733928028,
+  "target_friction_moment_impulse_Nms": 1.301653468198144,
+  "rearmed": 9,
+  "first_fruit_xyz": [
+    -2.243077278137207,
+    -4.43914270401001,
+    1.1635650396347046
+  ],
+  "last_fruit_xyz": [
+    -2.4811298847198486,
+    -3.8916525840759277,
+    0.2111283391714096
+  ],
+  "peak_target_displacement_mm": 1161.2977981567383,
+  "physics_steps_s": 6.053574636241966,
+  "physics_p95_ms": 206.81172379918277,
+  "memory_start": {
+    "rss_max_MiB": 5166.7890625,
+    "process_gpu": "655"
+  },
+  "memory_end": {
+    "rss_max_MiB": 5335.140625,
+    "process_gpu": "655"
+  },
+  "contact_rows": 7527
+}

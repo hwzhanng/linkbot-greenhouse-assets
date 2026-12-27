@@ -1,0 +1,49 @@
+{
+  "twist_degree": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    270,
+    360
+  ],
+  "tensile_N": [
+    12.5,
+    11.88,
+    11.61,
+    10.45,
+    9.53,
+    8.36,
+    8.65
+  ],
+  "maturity_factor": {
+    "Immature": 1.99083,
+    "Mature green": 1.87815,
+    "Breaker": 1.67853,
+    "Turning": 1.47891,
+    "Pink": 1.23946,
+    "Red": 1,
+    "Deep red": 0.85
+  },
+  "axial_stiffness_N_m": 14000,
+  "source": "Yang et al. 10.15302/J-FASE-2025643 section 3.2 and Table 1. Across-stage force ratios and torsional moments from Tables 2-2 and 2-3 of 加工番茄刮刷式采摘装置的设计及试验 (Shihezi University, 2017). Three-cultivar averages, transferred to the present joint. Yellow mapped to Turning. The geometric scaling, torsion reference angles, the other stage values, and axial compliance are estimates.",
+  "torsion_limit_Nm": {
+    "Immature": 0.045615,
+    "Mature green": 0.043033,
+    "Breaker": 0.036833,
+    "Turning": 0.030633,
+    "Pink": 0.025017,
+    "Red": 0.0194,
+    "Deep red": 0.01649
+  },
+  "torsion_reference_deg": {
+    "Immature": 750,
+    "Mature green": 720,
+    "Breaker": 660,
+    "Turning": 600,
+    "Pink": 540,
+    "Red": 450,
+    "Deep red": 160
+  }
+}

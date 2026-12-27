@@ -1,0 +1,26 @@
+[
+  {
+    "id": "TS_F021",
+    "initial_center_z_m": 1.0,
+    "range_at_two_seconds_m": 0.005998194217681885,
+    "final_center_z_m": 0.08041234314441681,
+    "settled_vertical_range_m": 0.0009671971201896667,
+    "first_ground_contact": {
+      "shape": "/World/WorkshopFloor/Packing_slab_1_1/Packing_slab_1_1",
+      "time_s": 0.43020833333333336
+    },
+    "passed": true
+  },
+  {
+    "id": "TS_F020",
+    "initial_center_z_m": 1.0,
+    "range_at_two_seconds_m": 0.005127169191837311,
+    "final_center_z_m": 0.03473854437470436,
+    "settled_vertical_range_m": 0.0028018206357955933,
+    "first_ground_contact": {
+      "shape": "/World/WorkshopFloor/Floor___compacted_sandy_loam/Soil_surface",
+      "time_s": 0.4427083333333333
+    },
+    "passed": true
+  }
+]

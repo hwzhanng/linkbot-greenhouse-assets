@@ -1,0 +1,14 @@
+{
+  "F_R02_P03_T02_02": {
+    "surface": "/World/WorkshopFloor/Packing_slab_1_1/Packing_slab_1_1",
+    "first_contact_s": 0.43333333333333335,
+    "final_z_m": 0.07049516588449478,
+    "final_quarter_second_z_range_m": 2.2426247596740723e-06
+  },
+  "F_R02_P03_T02_04": {
+    "surface": "/World/WorkshopFloor/Floor___compacted_sandy_loam/Soil_surface",
+    "first_contact_s": 0.44479166666666664,
+    "final_z_m": 0.024999942630529404,
+    "final_quarter_second_z_range_m": 0.00414637103676796
+  }
+}

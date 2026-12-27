@@ -1,0 +1,65 @@
+{
+  "Immature": {
+    "key": "F_R01_P01_T04_03",
+    "initial_N": 70.28862489972795,
+    "dwell_N": 65.89909362792969,
+    "released_N": 0.0,
+    "residual_after_one_second_mm": 0.2799342301758853,
+    "plastic_set_mm": 0.0,
+    "repeat_N": 66.37093189784459
+  },
+  "Mature green": {
+    "key": "F_R01_P01_T03_05",
+    "initial_N": 120.28191975184849,
+    "dwell_N": 112.49822200428356,
+    "released_N": 0.0,
+    "residual_after_one_second_mm": 0.2541393014517697,
+    "plastic_set_mm": 0.0,
+    "repeat_N": 113.32184873308455
+  },
+  "Breaker": {
+    "key": "F_R01_P01_T02_06",
+    "initial_N": 43.49073682512555,
+    "dwell_N": 40.664435646750704,
+    "released_N": 0.0,
+    "residual_after_one_second_mm": 0.23107518526640805,
+    "plastic_set_mm": 0.0,
+    "repeat_N": 40.95926639011928
+  },
+  "Turning": {
+    "key": "F_R01_P01_T02_04",
+    "initial_N": 61.27643476213727,
+    "dwell_N": 57.29838700727983,
+    "released_N": 0.0,
+    "residual_after_one_second_mm": 0.2916455323045904,
+    "plastic_set_mm": 0.007506459951400757,
+    "repeat_N": 57.685734612601145
+  },
+  "Pink": {
+    "key": "F_R01_P01_T03_02",
+    "initial_N": 44.14416912623814,
+    "dwell_N": 40.81734761324796,
+    "released_N": 0.0,
+    "residual_after_one_second_mm": 0.3914108330553228,
+    "plastic_set_mm": 0.07219257205724716,
+    "repeat_N": 41.14657374790737
+  },
+  "Red": {
+    "key": "F_R02_P03_T02_02",
+    "initial_N": 28.841281618390767,
+    "dwell_N": 26.55650555003773,
+    "released_N": 0.0,
+    "residual_after_one_second_mm": 0.5712319612503052,
+    "plastic_set_mm": 0.26340439915657043,
+    "repeat_N": 26.800929750714985
+  },
+  "Deep red": {
+    "key": "F_R01_P01_T01_01",
+    "initial_N": 42.509366444178994,
+    "dwell_N": 39.126984336159445,
+    "released_N": 0.0,
+    "residual_after_one_second_mm": 0.7323087562214244,
+    "plastic_set_mm": 0.37987855076789856,
+    "repeat_N": 39.493847438267295
+  }
+}

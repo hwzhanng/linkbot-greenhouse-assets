@@ -1,0 +1,63 @@
+{
+  "fruit_library": {
+    "file": "assets/Tomato_Fruit_Library.blend",
+    "sha256": "e05561b18544c57ebbcd1b6d0f0c6297bfd829e309a4af8bfa0fb74bc230db4a",
+    "blender": "5.2.1 LTS",
+    "scene": "Fruit | ripening series",
+    "unit_m": 1.0,
+    "plants": 0,
+    "rigid_bodies_in_source": 0,
+    "fruits": {
+      "free": 7
+    },
+    "modelled_fruits": 7,
+    "meshes_exported": 28,
+    "max_pick_anchor_error_m": 0
+  },
+  "sorting": {
+    "file": "assets/Tomato_Sorting_Workstation.blend",
+    "sha256": "71165b3027ed3e0beaee9ba3b1f5233274c7325b6f266c5ae12f7a019d112fca",
+    "blender": "5.2.1 LTS",
+    "scene": "04 | Sorting workstation",
+    "unit_m": 1.0,
+    "plants": 0,
+    "rigid_bodies_in_source": 0,
+    "fruits": {
+      "free": 36
+    },
+    "modelled_fruits": 36,
+    "meshes_exported": 314,
+    "max_pick_anchor_error_m": 0
+  },
+  "plant": {
+    "file": "assets/LA-017_Tomato_Plant.blend",
+    "sha256": "9cc5e246c96b11021f56e811dc737595c111844b7b1edce5380727e4bf61a437",
+    "blender": "5.2.1 LTS",
+    "scene": "02 | Single vine",
+    "unit_m": 1.0,
+    "plants": 1,
+    "rigid_bodies_in_source": 0,
+    "fruits": {
+      "attached": 24
+    },
+    "modelled_fruits": 24,
+    "meshes_exported": 135,
+    "max_pick_anchor_error_m": 1.210576058124894e-07
+  },
+  "greenhouse_pick": {
+    "file": "LinkAgent_Tomato_Greenhouse.blend",
+    "sha256": "f276502d39ec05ab2aa748512a1091a74cb3fa4b99265e1ce7badb1d1865d098",
+    "blender": "5.2.1 LTS",
+    "scene": "01 | Greenhouse",
+    "unit_m": 1.0,
+    "plants": 132,
+    "rigid_bodies_in_source": 0,
+    "fruits": {
+      "attached": 2992,
+      "free": 36
+    },
+    "modelled_fruits": 24,
+    "meshes_exported": 129,
+    "max_pick_anchor_error_m": 5.840038639982171e-07
+  }
+}

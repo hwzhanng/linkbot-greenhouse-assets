@@ -1,0 +1,163 @@
+{
+  "sdk_finite_480": {
+    "sha256_contacts": "3f93d4e3b5b2c57144226332fdf0b351828d72bf3e0526be276a14bfee6c1cf5",
+    "asset_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870",
+    "target": "F_R02_P03_T02_02",
+    "hz": 480,
+    "steps": 2784,
+    "target_rows": 1652,
+    "normal_Ns": 3.5933152840564033,
+    "tangential_column_Ns": 4.9381957692179444e-08,
+    "tangent_to_normal": 1.3742728869712038e-08,
+    "pad_fraction": 0.32037071415386353,
+    "other_link_fraction": 0.6796292858461365,
+    "normal_by_link_Ns": {
+      "right_hand_index_link3_pad": 0.808152200362137,
+      "right_hand_thumb_link4_pad": 0.3430407833710059,
+      "right_hand_index_link3": 2.0881117877401136,
+      "right_hand_thumb_link4": 0.3540105125831469
+    },
+    "commanded_outside_native_limits": {
+      "R2_Joint": {
+        "count": 464,
+        "max_rad": 0.006814964115619659,
+        "min_command": -0.23975257575511932,
+        "max_command": 0.07681496441364288,
+        "native_range": [
+          -3.200000047683716,
+          0.07000000029802322
+        ],
+        "actual_q_range_sampled": [
+          -0.23589135706424713,
+          0.07000000774860382
+        ],
+        "peak_sampled_q_limit_excess": 7.450580596923828e-09
+      }
+    },
+    "count_q_samples": 348,
+    "detached_s": null,
+    "station_contacts": []
+  },
+  "sdk_finite_960": {
+    "sha256_contacts": "b2487c4772a91589f3171b1d14eda237811f1d0622246fb3b42a4d90e4a29f95",
+    "asset_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870",
+    "target": "F_R02_P03_T02_02",
+    "hz": 960,
+    "steps": 5568,
+    "target_rows": 4565,
+    "normal_Ns": 9.03327825012784,
+    "tangential_column_Ns": 1.2243773126086177e-07,
+    "tangent_to_normal": 1.3554075040158208e-08,
+    "pad_fraction": 0.9123873994107783,
+    "other_link_fraction": 0.0876126005892217,
+    "normal_by_link_Ns": {
+      "right_hand_index_link3_pad": 4.981164810707099,
+      "right_hand_thumb_link4_pad": 3.2606844400809867,
+      "right_hand_index_link3": 0.5439463324295541,
+      "right_hand_thumb_link4": 0.2474826669101984
+    },
+    "commanded_outside_native_limits": {},
+    "count_q_samples": 348,
+    "detached_s": null,
+    "station_contacts": []
+  },
+  "sdk_tracked_960": {
+    "sha256_contacts": "c216d5f1c16cf79fb626d2cc8d2be1ec2da68a54acabe2d14399118c3f0cd9c8",
+    "asset_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870",
+    "target": "F_R02_P03_T02_02",
+    "hz": 960,
+    "steps": 5568,
+    "target_rows": 4259,
+    "normal_Ns": 19.071330474558167,
+    "tangential_column_Ns": 2.953677310236402e-07,
+    "tangent_to_normal": 1.5487526233037138e-08,
+    "pad_fraction": 0.9515112313614433,
+    "other_link_fraction": 0.04848876863855671,
+    "normal_by_link_Ns": {
+      "right_hand_index_link3_pad": 11.032574546887886,
+      "right_hand_thumb_link4_pad": 7.114010596659973,
+      "right_hand_index_link3": 0.8454337282941621,
+      "right_hand_thumb_link4": 0.07931160271614361
+    },
+    "commanded_outside_native_limits": {
+      "R2_Joint": {
+        "count": 1233,
+        "max_rad": 0.08038332313299179,
+        "min_command": -0.23975206911563873,
+        "max_command": 0.15038332343101501,
+        "native_range": [
+          -3.200000047683716,
+          0.07000000029802322
+        ],
+        "actual_q_range_sampled": [
+          -0.2359009087085724,
+          0.0700000450015068
+        ],
+        "peak_sampled_q_limit_excess": 4.470348358154297e-08
+      }
+    },
+    "count_q_samples": 348,
+    "detached_s": 3.6166666666666667,
+    "station_contacts": [
+      "/World/Crop/Context/Drain_trough___rolled_lips_001/Bent_sheet_001",
+      "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface"
+    ]
+  },
+  "estimated70_tracked_960": {
+    "sha256_contacts": "f9365abd788853f3cd39cfc4fe5bfe5d5a5ca5fa07c26acf5b3707f615a7da55",
+    "asset_sha256": "f44e075beb947b0cc5b23f6826b127f75ddcacaac75a5e8ac76dd0954d3a1729",
+    "target": "F_R02_P03_T02_02",
+    "hz": 960,
+    "steps": 5568,
+    "target_rows": 2821,
+    "normal_Ns": 9.355591109266673,
+    "tangential_column_Ns": 1.5768996220311927e-07,
+    "tangent_to_normal": 1.6855157558877068e-08,
+    "pad_fraction": 0.9998249269651185,
+    "other_link_fraction": 0.00017507303488149077,
+    "normal_by_link_Ns": {
+      "right_hand_index_link3_pad": 8.320512210332478,
+      "right_hand_thumb_link4_pad": 1.033440987205586,
+      "right_hand_index_link3": 0.001637911728608163
+    },
+    "commanded_outside_native_limits": {
+      "R2_Joint": {
+        "count": 1261,
+        "max_rad": 0.08221957832574844,
+        "min_command": -0.23975205421447754,
+        "max_command": 0.15221957862377167,
+        "native_range": [
+          -3.200000047683716,
+          0.07000000029802322
+        ],
+        "actual_q_range_sampled": [
+          -0.2359009087085724,
+          0.070000059902668
+        ],
+        "peak_sampled_q_limit_excess": 5.960464477539063e-08
+      },
+      "R7_Joint": {
+        "count": 131,
+        "max_rad": 0.007195711135864258,
+        "min_command": -1.5971956253051758,
+        "max_command": 0.1978587806224823,
+        "native_range": [
+          -1.5899999141693115,
+          1.5899999141693115
+        ],
+        "actual_q_range_sampled": [
+          -1.5861581563949585,
+          0.19784650206565857
+        ],
+        "peak_sampled_q_limit_excess": 0
+      }
+    },
+    "count_q_samples": 348,
+    "detached_s": 3.4135416666666667,
+    "station_contacts": [
+      "/World/Crop/Context/Coir_slab___slab_02_001/Coir___uneven_bed_002",
+      "/World/Crop/Context/Drain_trough___rolled_lips_001/Bent_sheet_001",
+      "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface"
+    ]
+  }
+}

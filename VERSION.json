@@ -1,8 +1,8 @@
 {
-  "tag": "robot-lkls73-l20-70kg-estimate",
-  "description": "70 kg 估计配重版",
-  "archive": "robot_assets/LinkBot_LKLS73_L20_70kg_estimate.zip",
-  "sha256": "2daf9032b4c34e57356d627f9ae0476e878d3dcc3d952cd68e469b7cf9d89667",
-  "bytes": 38174568,
-  "members": 31
+  "tag": "isaac-physics-validated",
+  "description": "全棚 CPU 物理验收版",
+  "archive": "robot_assets/LinkBot_Greenhouse_Physics_Validated.zip",
+  "sha256": "f130df79a3ff8e46a7b8ad94d83f4de0431a505c946b2f0e18fd48fc0a8ebb5d",
+  "bytes": 407768434,
+  "members": 362
 }

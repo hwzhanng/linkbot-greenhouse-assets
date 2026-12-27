@@ -1,0 +1,15 @@
+{
+  "mass_kg": 70.0,
+  "axes": {
+    "x": {
+      "force_N": 100.0,
+      "tip_motion_mm": 0.23738323145249451,
+      "beam_prediction_mm": 0.22686243488440172
+    },
+    "y": {
+      "force_N": 100.0,
+      "tip_motion_mm": 0.4360742514295486,
+      "beam_prediction_mm": 0.42845482929973483
+    }
+  }
+}

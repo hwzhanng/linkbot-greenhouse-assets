@@ -1,0 +1,30 @@
+{
+  "robot/standalone.usda": {
+    "layers": 2,
+    "files": 0,
+    "unresolved": [],
+    "outside": [],
+    "missing": []
+  },
+  "robot/free_robot.usda": {
+    "layers": 3,
+    "files": 0,
+    "unresolved": [],
+    "outside": [],
+    "missing": []
+  },
+  "robot/compliant_mast.usda": {
+    "layers": 3,
+    "files": 0,
+    "unresolved": [],
+    "outside": [],
+    "missing": []
+  },
+  "physics/scenes/greenhouse_hand_standalone.usda": {
+    "layers": 141,
+    "files": 14,
+    "unresolved": [],
+    "outside": [],
+    "missing": []
+  }
+}
