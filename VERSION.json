@@ -1,8 +1,8 @@
 {
-  "tag": "robot-lkls73-l20",
-  "description": "双臂双手动力学原包",
-  "archive": "robot_assets/LinkBot_LKLS73_L20.zip",
-  "sha256": "935c1f347f2ba69a969865bc101dd3d0f9a5ea1dba31136fd53d6ea51fc52a63",
-  "bytes": 36685850,
-  "members": 24
+  "tag": "robot-isaac-reproduction",
+  "description": "机器人与原始 Isaac 资产复现包",
+  "archive": "robot_assets/LinkBot_Isaac_reproduction.zip",
+  "sha256": "f8c0951e28ab292d91adea50ddf8ecb066c2b63f1130bec94737514f972633e3",
+  "bytes": 899022703,
+  "members": 769
 }
