@@ -1,0 +1,271 @@
+{
+  "R04-P11": {
+    "plant": "R04-P11",
+    "base": [
+      0.04323620654169029,
+      -0.5189305026508129,
+      1.245
+    ],
+    "yaw": 180,
+    "site": [
+      0.7950924038887024,
+      -0.09250810742378235,
+      1.05
+    ],
+    "eye": [
+      0.18009240388870243,
+      0.16249189257621766,
+      1.28
+    ],
+    "basket": [
+      0.3432362065416903,
+      -0.4289305026508129
+    ],
+    "basket_inner_m": [
+      0.32,
+      0.34
+    ],
+    "basket_floor_m": 0.48,
+    "basket_rim_m": 0.76,
+    "initial_joints_rad": {
+      "R1_Joint": -0.8162805980484249,
+      "R2_Joint": -0.235921903782123,
+      "R3_Joint": -0.18055512147693903,
+      "R4_Joint": 2.0328331590989697,
+      "R5_Joint": -0.10060114329840227,
+      "R6_Joint": -1.3022677392275406,
+      "R7_Joint": 0.19784987427476533,
+      "right_hand_thumb_joint0": 0.38000000000000006,
+      "right_hand_thumb_joint1": -0.8799999999999999,
+      "right_hand_thumb_joint2": 0.06955386777870477,
+      "right_hand_thumb_joint3": 0.09514780431205423,
+      "right_hand_index_joint0": 0.13999999999999999,
+      "right_hand_index_joint1": 0.5820344267085531,
+      "right_hand_index_joint2": 0.04835106382978723,
+      "right_hand_middle_joint0": 0.0,
+      "right_hand_middle_joint1": 0.12,
+      "right_hand_middle_joint2": 0.15,
+      "right_hand_ring_joint0": 0.0,
+      "right_hand_ring_joint1": 0.12,
+      "right_hand_ring_joint2": 0.15,
+      "right_hand_little_joint0": 0.0,
+      "right_hand_little_joint1": 0.12,
+      "right_hand_little_joint2": 0.15
+    },
+    "requested_basket": [
+      0.4932362065416903,
+      -0.4289305026508129
+    ],
+    "physics_variant": "load_dependent_probe",
+    "probe_hz": 120,
+    "probe_iterations": 8,
+    "probe_control_hz": 120,
+    "probe_max_depenetration_m_s": 0.5
+  },
+  "R05-P14": {
+    "plant": "R05-P14",
+    "base": [
+      2.6023287947361435,
+      1.6576369142268808,
+      1.245
+    ],
+    "yaw": 0,
+    "site": [
+      2.1631948947906494,
+      1.5219473838806152,
+      1.05
+    ],
+    "eye": [
+      2.778194894790649,
+      1.2669473838806153,
+      1.28
+    ],
+    "basket": [
+      2.5523287947361433,
+      1.0176369142268806
+    ],
+    "basket_inner_m": [
+      0.32,
+      0.34
+    ],
+    "basket_floor_m": 0.48,
+    "basket_rim_m": 0.76,
+    "initial_joints_rad": {},
+    "requested_basket": [
+      2.1523287947361434,
+      1.5676369142268807
+    ],
+    "physics_variant": "load_dependent_probe",
+    "probe_hz": 120,
+    "probe_iterations": 16,
+    "probe_control_hz": 120,
+    "probe_max_depenetration_m_s": 0.5
+  },
+  "R01-P08": {
+    "plant": "R01-P08",
+    "base": [
+      -2.9393591152574,
+      -1.910876945123884,
+      1.245
+    ],
+    "yaw": 0,
+    "site": [
+      -3.6009879112243652,
+      -1.827845573425293,
+      1.05
+    ],
+    "eye": [
+      -2.9859879112243655,
+      -2.082845573425293,
+      1.28
+    ],
+    "basket": [
+      -3.2393591152574004,
+      -1.750876945123884
+    ],
+    "basket_inner_m": [
+      0.32,
+      0.34
+    ],
+    "basket_floor_m": 0.48,
+    "basket_rim_m": 0.76,
+    "initial_joints_rad": {},
+    "requested_basket": [
+      -3.2643591152574003,
+      -1.890876945123884
+    ],
+    "physics_variant": "load_dependent_probe",
+    "probe_hz": 480,
+    "probe_iterations": 32,
+    "probe_control_hz": 120,
+    "probe_max_depenetration_m_s": 0.1,
+    "probe_velocity_iterations": 4
+  },
+  "R06-P18": {
+    "plant": "R06-P18",
+    "base": [
+      2.608185560502223,
+      3.254227801139366,
+      1.245
+    ],
+    "yaw": 180,
+    "site": [
+      3.418201446533203,
+      3.632159471511841,
+      1.05
+    ],
+    "eye": [
+      2.8032014465332034,
+      3.8871594715118407,
+      1.28
+    ],
+    "basket": [
+      2.9081855605022233,
+      3.344227801139366
+    ],
+    "basket_inner_m": [
+      0.32,
+      0.34
+    ],
+    "basket_floor_m": 0.48,
+    "basket_rim_m": 0.76,
+    "initial_joints_rad": {
+      "R1_Joint": -0.8162805980484249,
+      "R2_Joint": -0.235921903782123,
+      "R3_Joint": -0.18055512147693903,
+      "R4_Joint": 2.0328331590989697,
+      "R5_Joint": -0.10060114329840227,
+      "R6_Joint": -1.3022677392275406,
+      "R7_Joint": 0.19784987427476533,
+      "right_hand_thumb_joint0": 0.38000000000000006,
+      "right_hand_thumb_joint1": -0.8799999999999999,
+      "right_hand_thumb_joint2": 0.06955386777870477,
+      "right_hand_thumb_joint3": 0.09514780431205423,
+      "right_hand_index_joint0": 0.13999999999999999,
+      "right_hand_index_joint1": 0.5820344267085531,
+      "right_hand_index_joint2": 0.04835106382978723,
+      "right_hand_middle_joint0": 0.0,
+      "right_hand_middle_joint1": 0.12,
+      "right_hand_middle_joint2": 0.15,
+      "right_hand_ring_joint0": 0.0,
+      "right_hand_ring_joint1": 0.12,
+      "right_hand_ring_joint2": 0.15,
+      "right_hand_little_joint0": 0.0,
+      "right_hand_little_joint1": 0.12,
+      "right_hand_little_joint2": 0.15
+    },
+    "requested_basket": [
+      3.0581855605022232,
+      3.344227801139366
+    ],
+    "physics_variant": "load_dependent_probe",
+    "probe_hz": 480,
+    "probe_iterations": 32,
+    "probe_control_hz": 120,
+    "probe_max_depenetration_m_s": 0.1,
+    "probe_velocity_iterations": 4
+  },
+  "R03-P05": {
+    "plant": "R03-P05",
+    "base": [
+      -0.10567745777752328,
+      -3.1901570967213013,
+      1.245
+    ],
+    "yaw": 0,
+    "site": [
+      -0.9340954720973969,
+      -3.539678692817688,
+      1.05
+    ],
+    "eye": [
+      -0.31909547209739686,
+      -3.794678692817688,
+      1.28
+    ],
+    "basket": [
+      -0.5556774577775233,
+      -3.080157096721301
+    ],
+    "basket_inner_m": [
+      0.32,
+      0.34
+    ],
+    "basket_floor_m": 0.48,
+    "basket_rim_m": 0.76,
+    "initial_joints_rad": {
+      "R1_Joint": -0.8162805980484249,
+      "R2_Joint": -0.235921903782123,
+      "R3_Joint": -0.18055512147693903,
+      "R4_Joint": 2.0328331590989697,
+      "R5_Joint": -0.10060114329840227,
+      "R6_Joint": -1.3022677392275406,
+      "R7_Joint": 0.19784987427476533,
+      "right_hand_thumb_joint0": 0.38000000000000006,
+      "right_hand_thumb_joint1": -0.8799999999999999,
+      "right_hand_thumb_joint2": 0.06955386777870477,
+      "right_hand_thumb_joint3": 0.09514780431205423,
+      "right_hand_index_joint0": 0.13999999999999999,
+      "right_hand_index_joint1": 0.5820344267085531,
+      "right_hand_index_joint2": 0.04835106382978723,
+      "right_hand_middle_joint0": 0.0,
+      "right_hand_middle_joint1": 0.12,
+      "right_hand_middle_joint2": 0.15,
+      "right_hand_ring_joint0": 0.0,
+      "right_hand_ring_joint1": 0.12,
+      "right_hand_ring_joint2": 0.15,
+      "right_hand_little_joint0": 0.0,
+      "right_hand_little_joint1": 0.12,
+      "right_hand_little_joint2": 0.15
+    },
+    "requested_basket": [
+      -0.5556774577775233,
+      -3.280157096721301
+    ],
+    "physics_variant": "load_dependent_probe",
+    "probe_hz": 120,
+    "probe_iterations": 8,
+    "probe_control_hz": 120,
+    "probe_max_depenetration_m_s": 0.5
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "R2_Joint": {
+    "static": {
+      "v0": 0.0,
+      "v1": 0.0,
+      "resistance_Nm": 0.36800000071525574,
+      "expected_sliding_Nm": 0.0,
+      "applied_Nm": 0.36800000071525574
+    },
+    "breakaway": {
+      "v0": 0.0,
+      "v1": 0.003351060673594475,
+      "resistance_Nm": 0.4004683494567871,
+      "expected_sliding_Nm": 0.0,
+      "applied_Nm": 0.6899999976158142
+    },
+    "slow": {
+      "v0": 0.30000001192092896,
+      "v1": 0.2944961488246918,
+      "resistance_Nm": 0.47553375363349915,
+      "expected_sliding_Nm": 0.473624050617218,
+      "applied_Nm": 0.0
+    },
+    "fast": {
+      "v0": 0.800000011920929,
+      "v1": 0.7930281758308411,
+      "resistance_Nm": 0.60236656665802,
+      "expected_sliding_Nm": 0.5982570648193359,
+      "applied_Nm": 0.0
+    },
+    "reverse": {
+      "v0": -0.800000011920929,
+      "v1": -0.7930281758308411,
+      "resistance_Nm": -0.60236656665802,
+      "expected_sliding_Nm": -0.5982570648193359,
+      "applied_Nm": 0.0
+    }
+  },
+  "right_hand_index_joint1": {
+    "static": {
+      "v0": 0.0,
+      "v1": 0.0,
+      "resistance_Nm": 0.0027600000612437725,
+      "expected_sliding_Nm": 0.0,
+      "applied_Nm": 0.0027600000612437725
+    },
+    "breakaway": {
+      "v0": 0.0,
+      "v1": 0.0032231854274868965,
+      "resistance_Nm": 0.0030090194195508957,
+      "expected_sliding_Nm": 0.0,
+      "applied_Nm": 0.0051750000566244125
+    },
+    "slow": {
+      "v0": 0.30000001192092896,
+      "v1": 0.2933166027069092,
+      "resistance_Nm": 0.004491250962018967,
+      "expected_sliding_Nm": 0.0044665830209851265,
+      "applied_Nm": 0.0
+    },
+    "fast": {
+      "v0": 0.800000011920929,
+      "v1": 0.7895912528038025,
+      "resistance_Nm": 0.006994686555117369,
+      "expected_sliding_Nm": 0.006947956047952175,
+      "applied_Nm": 0.0
+    },
+    "reverse": {
+      "v0": -0.800000011920929,
+      "v1": -0.7895912528038025,
+      "resistance_Nm": -0.006994686555117369,
+      "expected_sliding_Nm": -0.006947956047952175,
+      "applied_Nm": 0.0
+    }
+  }
+}

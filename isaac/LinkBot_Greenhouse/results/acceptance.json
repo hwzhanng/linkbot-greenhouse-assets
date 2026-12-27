@@ -1,0 +1,529 @@
+{
+  "population": {
+    "plants": 132,
+    "fruits": 2992,
+    "patches": 77792,
+    "max_sector_stiffness_relative_error": 9.667749423236671e-08,
+    "max_mass_error_kg": 4.384161644832574e-08,
+    "max_dry_pair_error": 1.495580017607523e-07,
+    "unique_dry_friction": 2991,
+    "unique_plate_stiffness": 2992
+  },
+  "whole_reset": [
+    {
+      "triggered": 132,
+      "station_fruits": 36,
+      "station_sectors": 936,
+      "checked_canopy_bodies": 87437,
+      "active_after_reset": 2992,
+      "checked_native_bodies": 88409,
+      "max_pose_error": 0.0,
+      "max_velocity_error": 0.0
+    },
+    {
+      "triggered": 132,
+      "station_fruits": 36,
+      "station_sectors": 936,
+      "checked_canopy_bodies": 87437,
+      "active_after_reset": 2992,
+      "checked_native_bodies": 88409,
+      "max_pose_error": 0.0,
+      "max_velocity_error": 0.0
+    }
+  ],
+  "max_sliding_momentum_residual_Ns": 4.886002279814311e-06,
+  "passed_stems": 168,
+  "max_axial_error_N": 0.02970743179321289,
+  "flat_plate_closure_relative_errors": {
+    "2.45N": {
+      "median": 0.03975010591526207,
+      "p90": 0.22493173250819568,
+      "max": 0.4942442316245159
+    },
+    "10N": {
+      "median": 0.08422700066653993,
+      "p90": 0.2849165645853304,
+      "max": 0.42604977412782685
+    },
+    "20N": {
+      "median": 0.07617903491158085,
+      "p90": 0.2251968402426668,
+      "max": 0.3357918423673132
+    }
+  },
+  "flat_plate_step_size_change_960_vs_1920": {
+    "2.45N": {
+      "median": 0.0064283501042744495,
+      "p90": 0.023147262478605254,
+      "max": 0.05531596384489201
+    },
+    "10N": {
+      "median": 0.0024096938308228455,
+      "p90": 0.017861903279314383,
+      "max": 0.048463010026755016
+    },
+    "20N": {
+      "median": 0.0023574356327344947,
+      "p90": 0.01584768998859915,
+      "max": 0.023147275508079712
+    }
+  },
+  "friction_coupon_max_abs_error": {
+    "static": 0.10386810362750731,
+    "kinetic": 5.245248380986167e-05
+  },
+  "max_loaded_closure_relative_change_960_vs_1920": 0.0037820366159335705,
+  "fields": {
+    "480": {
+      "hz": 480,
+      "steps": 2784,
+      "target": "R02-P03/T02.02",
+      "detached_at_s": null,
+      "fractures": {
+        "AZ_R02_P03_T02_04": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": -0.0010975797194987535,
+          "relative_twist_deg": 23.689760208129883,
+          "tension_N": 15.192045211791992,
+          "limit_N": 15.089486122131348
+        }
+      },
+      "ground": {},
+      "withdrawal": {
+        "detached_before_open": false,
+        "wrist_withdrawal_m": 0.1555461436510086,
+        "fruit_withdrawal_projection_m": -0.01055966503918171,
+        "target_support_s_in_last_0p22s": 0.0,
+        "target_to_grasp_center_p95_m_in_last_0p22s": 0.18241731340253098,
+        "observed_radius_m": 0.03797695352401232,
+        "held_through_withdrawal": false
+      },
+      "hand_loads": {
+        "peak_summed_normal_N": 17.93513983739996,
+        "peak_net_reported_contact_N": 14.006441223335308,
+        "max_equal_opposed_load_proxy_N": 4.622246905531925,
+        "links": {
+          "right_hand_index_link3_pad": {
+            "peak_projected_normal_N": 14.748612149154757,
+            "seconds_above_20N": 0.0,
+            "normal_impulse_Ns": 13.109348764679433
+          },
+          "right_hand_thumb_link4_pad": {
+            "peak_projected_normal_N": 7.378537749527257,
+            "seconds_above_20N": 0.0,
+            "normal_impulse_Ns": 3.127631304555162
+          },
+          "right_hand_index_link3": {
+            "peak_projected_normal_N": 2.575322233602401,
+            "seconds_above_20N": 0.0,
+            "normal_impulse_Ns": 0.018896101365813368
+          }
+        }
+      },
+      "organ_peaks": {
+        "target": {
+          "peak_N": 14.748612149154757,
+          "link": "right_hand_index_link3_pad",
+          "organ": "F_R02_P03_T02_02",
+          "step": 1682
+        },
+        "other_fruit": {
+          "peak_N": 30.42093091208809,
+          "link": "right_hand_thumb_link4_pad",
+          "organ": "F_R02_P03_T02_04",
+          "step": 1526
+        },
+        "stem_branch_leaf": {
+          "peak_N": 25.201988628816494,
+          "link": "right_hand_thumb_link4_pad",
+          "organ": "T_R02_P03_T02",
+          "step": 1521
+        }
+      },
+      "hand_target_normal_impulses_Ns": {
+        "pad": 16.236980069234576,
+        "housing": 0.018896101365813368
+      },
+      "sum_hand_target_tangent_magnitudes_Ns": 12.689447799184073,
+      "summed_anchor_moment_norms_Nms": 2.0781171932187408,
+      "native_limit_write_violations": 0,
+      "clamped_by_axis": {
+        "R2_Joint": {
+          "clamped_steps": 574,
+          "max_requested_excess": 0.05153168737888336
+        }
+      },
+      "sampled_physical_limits": {
+        "max_rotary_pose_excess_rad": 1.560111286380561e-06,
+        "max_pad_pose_excess_m": 0.0
+      },
+      "r2_60Hz": {
+        "peak_projected_native_reaction_Nm": 11.624635696411133,
+        "peak_capped_PD_estimate_Nm": 11.37130355834961
+      },
+      "steps_per_wall_second": 5.967753819403335
+    },
+    "960": {
+      "hz": 960,
+      "steps": 5568,
+      "target": "R02-P03/T02.02",
+      "detached_at_s": 3.5541666666666667,
+      "fractures": {
+        "AZ_R02_P03_T02_02": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": 0.0011194258695468307,
+          "relative_twist_deg": 25.966630935668945,
+          "tension_N": 12.25926685333252,
+          "limit_N": 12.142060279846191
+        },
+        "AZ_R02_P03_T02_04": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": -0.0006758204544894397,
+          "relative_twist_deg": 14.586661338806152,
+          "tension_N": 15.701217651367188,
+          "limit_N": 15.244948387145996
+        },
+        "AZ_R02_P03_T02_06": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": 0.000219882043893449,
+          "relative_twist_deg": 3.9399399757385254,
+          "tension_N": 21.18698501586914,
+          "limit_N": 20.89073371887207
+        }
+      },
+      "ground": {
+        "/World/Crop/Context/Coir_slab___slab_02_001/Coir___uneven_bed_002": {
+          "first_s": 4.455208333333333,
+          "last_s": 4.865625,
+          "normal_impulse_Ns": 2.1673699448991885,
+          "last_hold_window_Ns": 0
+        },
+        "/World/Crop/Context/Drain_trough___rolled_lips_001/Bent_sheet_001": {
+          "first_s": 5.086458333333334,
+          "last_s": 5.205208333333333,
+          "normal_impulse_Ns": 0.7639791228460979,
+          "last_hold_window_Ns": 0.3932192769148906
+        }
+      },
+      "withdrawal": {
+        "detached_before_open": true,
+        "wrist_withdrawal_m": 0.15493133664131165,
+        "fruit_withdrawal_projection_m": 0.8449480533599854,
+        "target_support_s_in_last_0p22s": 0.0,
+        "target_to_grasp_center_p95_m_in_last_0p22s": 0.8723302522042479,
+        "observed_radius_m": 0.03797695352401232,
+        "held_through_withdrawal": false
+      },
+      "hand_loads": {
+        "peak_summed_normal_N": 20.640145114106975,
+        "peak_net_reported_contact_N": 13.741449980696693,
+        "max_equal_opposed_load_proxy_N": 7.941703269667617,
+        "links": {
+          "right_hand_index_link3_pad": {
+            "peak_projected_normal_N": 15.859203525395545,
+            "seconds_above_20N": 0.0,
+            "normal_impulse_Ns": 14.416998157884072
+          },
+          "right_hand_thumb_link4_pad": {
+            "peak_projected_normal_N": 10.91340736216895,
+            "seconds_above_20N": 0.0,
+            "normal_impulse_Ns": 3.3644058535856876
+          },
+          "right_hand_index_link2": {
+            "peak_projected_normal_N": 1.8319233778271349,
+            "seconds_above_20N": 0.0,
+            "normal_impulse_Ns": 0.04538908379241569
+          },
+          "right_hand_index_link3": {
+            "peak_projected_normal_N": 2.540336435917385,
+            "seconds_above_20N": 0.0,
+            "normal_impulse_Ns": 0.03190040899115609
+          }
+        }
+      },
+      "organ_peaks": {
+        "target": {
+          "peak_N": 15.859203525395545,
+          "link": "right_hand_index_link3_pad",
+          "organ": "F_R02_P03_T02_02",
+          "step": 3290
+        },
+        "other_fruit": {
+          "peak_N": 23.661408698468588,
+          "link": "right_hand_thumb_link2",
+          "organ": "F_R02_P03_T02_06",
+          "step": 4088
+        },
+        "stem_branch_leaf": {
+          "peak_N": 217.44807745004806,
+          "link": "right_hand_thumb_link2",
+          "organ": "T_R02_P03_T02",
+          "step": 3783
+        }
+      },
+      "hand_target_normal_impulses_Ns": {
+        "pad": 17.781404011469746,
+        "housing": 0.07728949278357176
+      },
+      "sum_hand_target_tangent_magnitudes_Ns": 12.58911633450601,
+      "summed_anchor_moment_norms_Nms": 1.301653468198144,
+      "native_limit_write_violations": 0,
+      "clamped_by_axis": {
+        "R2_Joint": {
+          "clamped_steps": 1177,
+          "max_requested_excess": 0.05815211683511734
+        }
+      },
+      "sampled_physical_limits": {
+        "max_rotary_pose_excess_rad": 2.7641644351206196e-07,
+        "max_pad_pose_excess_m": 0.0
+      },
+      "r2_60Hz": {
+        "peak_projected_native_reaction_Nm": 8.457351684570312,
+        "peak_capped_PD_estimate_Nm": 9.055974960327148
+      },
+      "steps_per_wall_second": 6.053574636241966
+    },
+    "1920": {
+      "hz": 1920,
+      "steps": 11136,
+      "target": "R02-P03/T02.02",
+      "detached_at_s": 3.3427083333333334,
+      "fractures": {
+        "AZ_R02_P03_T02_02": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": -0.00021717145864386111,
+          "relative_twist_deg": 5.03759241104126,
+          "tension_N": 12.457265853881836,
+          "limit_N": 12.430412292480469
+        },
+        "AZ_R02_P03_T02_04": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": -0.0024001458659768105,
+          "relative_twist_deg": 51.803871154785156,
+          "tension_N": 14.78857707977295,
+          "limit_N": 14.674951553344727
+        }
+      },
+      "ground": {
+        "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface": {
+          "first_s": 3.8385416666666665,
+          "last_s": 3.846875,
+          "normal_impulse_Ns": 1.7772770697843356,
+          "last_hold_window_Ns": 0
+        },
+        "/World/Crop/Context/Drain_trough___rolled_lips_001/Bent_sheet_001": {
+          "first_s": 3.963020833333333,
+          "last_s": 3.9953125,
+          "normal_impulse_Ns": 0.6599344901914199,
+          "last_hold_window_Ns": 0
+        },
+        "/World/Crop/Context/Coir_slab___slab_02_001/Coir___uneven_bed_002": {
+          "first_s": 4.042708333333334,
+          "last_s": 5.799479166666667,
+          "normal_impulse_Ns": 8537.111532270497,
+          "last_hold_window_Ns": 1056.6380407090562
+        }
+      },
+      "withdrawal": {
+        "detached_before_open": true,
+        "wrist_withdrawal_m": 0.15377667546272278,
+        "fruit_withdrawal_projection_m": -0.01857231929898262,
+        "target_support_s_in_last_0p22s": 0.0,
+        "target_to_grasp_center_p95_m_in_last_0p22s": 0.7844296326054679,
+        "observed_radius_m": 0.03797695352401232,
+        "held_through_withdrawal": false
+      },
+      "hand_loads": {
+        "peak_summed_normal_N": 62.00735815859538,
+        "peak_net_reported_contact_N": 64.39215575012493,
+        "max_equal_opposed_load_proxy_N": 3.417897231704568,
+        "links": {
+          "right_hand_index_link3_pad": {
+            "peak_projected_normal_N": 8.444651889191926,
+            "seconds_above_20N": 0.0,
+            "normal_impulse_Ns": 8.73443890574541
+          },
+          "right_hand_thumb_link4_pad": {
+            "peak_projected_normal_N": 4.187034565949261,
+            "seconds_above_20N": 0.0,
+            "normal_impulse_Ns": 0.9916603781145015
+          },
+          "right_hand_index_link3": {
+            "peak_projected_normal_N": 62.00735815859538,
+            "seconds_above_20N": 0.0005208333333333333,
+            "normal_impulse_Ns": 0.4080854732327479
+          }
+        }
+      },
+      "organ_peaks": {
+        "target": {
+          "peak_N": 62.00735815859538,
+          "link": "right_hand_index_link3",
+          "organ": "F_R02_P03_T02_02",
+          "step": 6488
+        },
+        "other_fruit": {
+          "peak_N": 17.446920768990108,
+          "link": "right_hand_thumb_link3",
+          "organ": "F_R02_P03_T02_04",
+          "step": 7062
+        },
+        "stem_branch_leaf": {
+          "peak_N": 313.0068537624015,
+          "link": "right_hand_thumb_link2",
+          "organ": "T_R02_P03_T02",
+          "step": 7943
+        }
+      },
+      "hand_target_normal_impulses_Ns": {
+        "pad": 9.726099283859911,
+        "housing": 0.408085473232748
+      },
+      "sum_hand_target_tangent_magnitudes_Ns": 8.054031347685157,
+      "summed_anchor_moment_norms_Nms": 1.2499292690242658,
+      "native_limit_write_violations": 0,
+      "clamped_by_axis": {
+        "R2_Joint": {
+          "clamped_steps": 2418,
+          "max_requested_excess": 0.06628165394067764
+        }
+      },
+      "sampled_physical_limits": {
+        "max_rotary_pose_excess_rad": 7.962850077092298e-07,
+        "max_pad_pose_excess_m": 0.0
+      },
+      "r2_60Hz": {
+        "peak_projected_native_reaction_Nm": 23.581157684326172,
+        "peak_capped_PD_estimate_Nm": 23.74432373046875
+      },
+      "steps_per_wall_second": 6.478284565288722
+    },
+    "960_repeat": {
+      "hz": 960,
+      "steps": 5568,
+      "target": "R02-P03/T02.02",
+      "detached_at_s": 3.5541666666666667,
+      "fractures": {
+        "AZ_R02_P03_T02_02": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": 0.0011194258695468307,
+          "relative_twist_deg": 25.966630935668945,
+          "tension_N": 12.25926685333252,
+          "limit_N": 12.142060279846191
+        },
+        "AZ_R02_P03_T02_04": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": -0.0006758204544894397,
+          "relative_twist_deg": 14.586661338806152,
+          "tension_N": 15.701217651367188,
+          "limit_N": 15.244948387145996
+        },
+        "AZ_R02_P03_T02_06": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": 0.000219882043893449,
+          "relative_twist_deg": 3.9399399757385254,
+          "tension_N": 21.18698501586914,
+          "limit_N": 20.89073371887207
+        }
+      },
+      "ground": {
+        "/World/Crop/Context/Coir_slab___slab_02_001/Coir___uneven_bed_002": {
+          "first_s": 4.455208333333333,
+          "last_s": 4.865625,
+          "normal_impulse_Ns": 2.1673699448991885,
+          "last_hold_window_Ns": 0
+        },
+        "/World/Crop/Context/Drain_trough___rolled_lips_001/Bent_sheet_001": {
+          "first_s": 5.086458333333334,
+          "last_s": 5.205208333333333,
+          "normal_impulse_Ns": 0.7639791228460979,
+          "last_hold_window_Ns": 0.3932192769148906
+        }
+      },
+      "withdrawal": {
+        "detached_before_open": true,
+        "wrist_withdrawal_m": 0.15493133664131165,
+        "fruit_withdrawal_projection_m": 0.8449480533599854,
+        "target_support_s_in_last_0p22s": 0.0,
+        "target_to_grasp_center_p95_m_in_last_0p22s": 0.8723302522042479,
+        "observed_radius_m": 0.03797695352401232,
+        "held_through_withdrawal": false
+      },
+      "hand_loads": {
+        "peak_summed_normal_N": 20.640145114106975,
+        "peak_net_reported_contact_N": 13.741449980696693,
+        "max_equal_opposed_load_proxy_N": 7.941703269667617,
+        "links": {
+          "right_hand_index_link3_pad": {
+            "peak_projected_normal_N": 15.859203525395545,
+            "seconds_above_20N": 0.0,
+            "normal_impulse_Ns": 14.416998157884072
+          },
+          "right_hand_thumb_link4_pad": {
+            "peak_projected_normal_N": 10.91340736216895,
+            "seconds_above_20N": 0.0,
+            "normal_impulse_Ns": 3.3644058535856876
+          },
+          "right_hand_index_link2": {
+            "peak_projected_normal_N": 1.8319233778271349,
+            "seconds_above_20N": 0.0,
+            "normal_impulse_Ns": 0.04538908379241569
+          },
+          "right_hand_index_link3": {
+            "peak_projected_normal_N": 2.540336435917385,
+            "seconds_above_20N": 0.0,
+            "normal_impulse_Ns": 0.03190040899115609
+          }
+        }
+      },
+      "organ_peaks": {
+        "target": {
+          "peak_N": 15.859203525395545,
+          "link": "right_hand_index_link3_pad",
+          "organ": "F_R02_P03_T02_02",
+          "step": 3290
+        },
+        "other_fruit": {
+          "peak_N": 23.661408698468588,
+          "link": "right_hand_thumb_link2",
+          "organ": "F_R02_P03_T02_06",
+          "step": 4088
+        },
+        "stem_branch_leaf": {
+          "peak_N": 217.44807745004806,
+          "link": "right_hand_thumb_link2",
+          "organ": "T_R02_P03_T02",
+          "step": 3783
+        }
+      },
+      "hand_target_normal_impulses_Ns": {
+        "pad": 17.781404011469746,
+        "housing": 0.07728949278357176
+      },
+      "sum_hand_target_tangent_magnitudes_Ns": 12.58911633450601,
+      "summed_anchor_moment_norms_Nms": 1.301653468198144,
+      "native_limit_write_violations": 0,
+      "clamped_by_axis": {
+        "R2_Joint": {
+          "clamped_steps": 1177,
+          "max_requested_excess": 0.05815211683511734
+        }
+      },
+      "sampled_physical_limits": {
+        "max_rotary_pose_excess_rad": 2.7641644351206196e-07,
+        "max_pad_pose_excess_m": 0.0
+      },
+      "r2_60Hz": {
+        "peak_projected_native_reaction_Nm": 8.457351684570312,
+        "peak_capped_PD_estimate_Nm": 9.055974960327148
+      },
+      "steps_per_wall_second": 6.603315463461294
+    }
+  },
+  "repeat_960_max_absolute_difference": {
+    "q": 0.0,
+    "Fruit": 0.0,
+    "full_command": 0.0
+  }
+}

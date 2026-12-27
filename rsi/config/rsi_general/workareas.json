@@ -1,0 +1,456 @@
+[
+  {
+    "case": "survey/0",
+    "ordinal": "-w01",
+    "request": {
+      "goals": [
+        {
+          "key": "zone",
+          "effect": "observed",
+          "count": 2,
+          "params": {
+            "rect": [
+              0.1953125,
+              0.111328125,
+              0.35,
+              0.412109375
+            ]
+          }
+        },
+        {
+          "key": "ready",
+          "effect": "localized",
+          "count": 2,
+          "within": "zone"
+        }
+      ],
+      "forbid": [
+        "move",
+        "contact",
+        "detach"
+      ]
+    },
+    "change": {
+      "raw_rgbd": true
+    }
+  },
+  {
+    "case": "survey/1416",
+    "ordinal": "-w02",
+    "request": {
+      "goals": [
+        {
+          "key": "depth",
+          "effect": "ranged",
+          "params": {
+            "rect": [
+              0.390625,
+              0.76953125,
+              0.446875,
+              0.845703125
+            ]
+          }
+        },
+        {
+          "key": "zone",
+          "effect": "observed",
+          "count": 2,
+          "after": [
+            "depth"
+          ],
+          "params": {
+            "rect": [
+              0.3484375,
+              0.6328125,
+              0.540625,
+              0.91015625
+            ]
+          }
+        },
+        {
+          "key": "ready",
+          "effect": "localized",
+          "count": 2,
+          "within": "zone"
+        }
+      ],
+      "forbid": [
+        "move",
+        "contact",
+        "detach"
+      ]
+    },
+    "change": {
+      "raw_rgbd": true
+    }
+  },
+  {
+    "case": "survey/1160",
+    "ordinal": "-w03",
+    "request": {
+      "goals": [
+        {
+          "key": "upper",
+          "effect": "observed",
+          "params": {
+            "rect": [
+              0.6109375,
+              0.177734375,
+              0.709375,
+              0.31640625
+            ]
+          }
+        },
+        {
+          "key": "lower",
+          "effect": "observed",
+          "params": {
+            "rect": [
+              0.3265625,
+              0.630859375,
+              0.4546875,
+              0.7890625
+            ]
+          }
+        },
+        {
+          "key": "a",
+          "effect": "localized",
+          "within": "upper"
+        },
+        {
+          "key": "b",
+          "effect": "localized",
+          "within": "lower"
+        }
+      ],
+      "forbid": [
+        "move",
+        "contact",
+        "detach"
+      ]
+    },
+    "change": {
+      "raw_rgbd": true
+    }
+  },
+  {
+    "case": "inspect/144",
+    "ordinal": "-w04",
+    "request": {
+      "goals": [
+        {
+          "key": "zone",
+          "effect": "observed",
+          "params": {
+            "rect": [
+              0.44375,
+              0.697265625,
+              0.559375,
+              0.87109375
+            ]
+          }
+        },
+        {
+          "key": "ready",
+          "effect": "localized",
+          "within": "zone"
+        },
+        {
+          "key": "near",
+          "effect": "approached",
+          "within": "ready",
+          "params": {
+            "standoff_m": 0.315
+          }
+        }
+      ],
+      "forbid": [
+        "contact",
+        "detach"
+      ]
+    },
+    "change": {
+      "raw_rgbd": true
+    }
+  },
+  {
+    "case": "inspect/8",
+    "ordinal": "-w05",
+    "request": {
+      "goals": [
+        {
+          "key": "low",
+          "effect": "observed",
+          "params": {
+            "rect": [
+              0.209375,
+              0.24609375,
+              0.3375,
+              0.396484375
+            ]
+          }
+        },
+        {
+          "key": "high",
+          "effect": "observed",
+          "params": {
+            "rect": [
+              0.203125,
+              0.119140625,
+              0.334375,
+              0.2421875
+            ]
+          }
+        },
+        {
+          "key": "first",
+          "effect": "localized",
+          "within": "low"
+        },
+        {
+          "key": "second",
+          "effect": "localized",
+          "within": "high"
+        },
+        {
+          "key": "visit_low",
+          "effect": "approached",
+          "within": "first",
+          "after": [
+            "second"
+          ],
+          "params": {
+            "standoff_m": 0.27
+          }
+        },
+        {
+          "key": "visit_high",
+          "effect": "approached",
+          "within": "second",
+          "after": [
+            "visit_low"
+          ],
+          "params": {
+            "standoff_m": 0.35
+          }
+        }
+      ],
+      "forbid": [
+        "contact",
+        "detach"
+      ]
+    },
+    "change": {
+      "raw_rgbd": true
+    }
+  },
+  {
+    "case": "inspect/1",
+    "ordinal": "-w06",
+    "request": {
+      "goals": [
+        {
+          "key": "zone",
+          "effect": "observed",
+          "count": 2,
+          "params": {
+            "rect": [
+              0.709375,
+              0.25390625,
+              0.8515625,
+              0.5390625
+            ]
+          }
+        },
+        {
+          "key": "ready",
+          "effect": "localized",
+          "count": 2,
+          "within": "zone"
+        },
+        {
+          "key": "check",
+          "effect": "examined",
+          "within": "ready"
+        }
+      ],
+      "forbid": [
+        "detach"
+      ]
+    },
+    "change": {
+      "raw_rgbd": true
+    }
+  },
+  {
+    "case": "inspect/1",
+    "ordinal": "-w07",
+    "request": {
+      "goals": [
+        {
+          "key": "before",
+          "effect": "ranged",
+          "params": {
+            "rect": [
+              0.7640625,
+              0.423828125,
+              0.809375,
+              0.48046875
+            ]
+          }
+        },
+        {
+          "key": "zone",
+          "effect": "observed",
+          "after": [
+            "before"
+          ],
+          "params": {
+            "rect": [
+              0.7109375,
+              0.380859375,
+              0.85,
+              0.541015625
+            ]
+          }
+        },
+        {
+          "key": "ready",
+          "effect": "localized",
+          "within": "zone"
+        },
+        {
+          "key": "check",
+          "effect": "examined",
+          "within": "ready"
+        },
+        {
+          "key": "after",
+          "effect": "ranged",
+          "after": [
+            "check"
+          ],
+          "params": {
+            "rect": [
+              0.7640625,
+              0.423828125,
+              0.809375,
+              0.48046875
+            ]
+          }
+        }
+      ],
+      "forbid": [
+        "detach"
+      ]
+    },
+    "change": {
+      "raw_rgbd": true
+    }
+  },
+  {
+    "case": "specified/1",
+    "ordinal": "-w08",
+    "request": {
+      "goals": [
+        {
+          "key": "zone",
+          "effect": "observed",
+          "params": {
+            "rect": [
+              0.7109375,
+              0.380859375,
+              0.85,
+              0.541015625
+            ]
+          }
+        },
+        {
+          "key": "ready",
+          "effect": "localized",
+          "within": "zone",
+          "params": {
+            "scope": "marked"
+          }
+        },
+        {
+          "key": "basket",
+          "effect": "deposited",
+          "within": "ready",
+          "params": {
+            "scope": "marked"
+          }
+        }
+      ],
+      "forbid": []
+    },
+    "change": {
+      "raw_rgbd": true
+    }
+  },
+  {
+    "case": "recover/9",
+    "ordinal": "-w09",
+    "request": {
+      "goals": [
+        {
+          "key": "zone",
+          "effect": "observed",
+          "params": {
+            "rect": [
+              0.7078125,
+              0.375,
+              0.85,
+              0.544921875
+            ]
+          }
+        },
+        {
+          "key": "ready",
+          "effect": "localized",
+          "within": "zone"
+        },
+        {
+          "key": "basket",
+          "effect": "deposited",
+          "within": "ready"
+        }
+      ],
+      "forbid": []
+    },
+    "change": {}
+  },
+  {
+    "case": "single/1160",
+    "ordinal": "-w10",
+    "request": {
+      "goals": [
+        {
+          "key": "zone",
+          "effect": "observed",
+          "params": {
+            "rect": [
+              0.6109375,
+              0.177734375,
+              0.709375,
+              0.31640625
+            ]
+          }
+        },
+        {
+          "key": "ready",
+          "effect": "localized",
+          "within": "zone"
+        },
+        {
+          "key": "basket",
+          "effect": "deposited",
+          "within": "ready"
+        }
+      ],
+      "forbid": []
+    },
+    "change": {}
+  }
+]

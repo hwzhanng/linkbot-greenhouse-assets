@@ -1,0 +1,1248 @@
+{
+  "stations": "99c07c7d2ae6f009068e2f982c40d90bbe4eb1371a9a9fc730b1f88dc10f69c3",
+  "asset": "15bed247f2512f889acb76959140c29f2dde68e224b6273e733b38c1fe058d66",
+  "by_station": {
+    "R01-P08": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "R03-P05": [
+      1,
+      9,
+      17,
+      25
+    ],
+    "R04-P11": [
+      2,
+      10,
+      50,
+      26
+    ],
+    "R05-P14": [
+      3,
+      11,
+      19,
+      27
+    ],
+    "R06-P18": [
+      4,
+      12,
+      20,
+      28
+    ],
+    "R01-P11": [
+      5,
+      13,
+      21,
+      29
+    ],
+    "R04-P06": [
+      6,
+      14,
+      22,
+      30
+    ],
+    "R05-P07": [
+      7,
+      15,
+      87,
+      31
+    ],
+    "R03-P08": [
+      128,
+      136,
+      144,
+      152
+    ],
+    "R04-P13": [
+      264,
+      272,
+      280
+    ],
+    "R05-P04": [
+      512,
+      520,
+      528
+    ],
+    "R06-P02": [
+      768,
+      776,
+      784,
+      792
+    ],
+    "R01-P13": [
+      1160,
+      1176
+    ],
+    "R02-P17": [
+      1416,
+      1432
+    ],
+    "R03-P12": [
+      1664,
+      1672,
+      1680,
+      1688
+    ],
+    "R04-P09": [
+      1792,
+      1800,
+      1808,
+      1816
+    ]
+  },
+  "cases": {
+    "0": {
+      "initial": "47744c7793fd286a",
+      "targets": {
+        "specified": [
+          "F_R01_P08_T02_03"
+        ],
+        "occluded": [
+          "F_R01_P08_T02_02"
+        ],
+        "quota": []
+      },
+      "region": [
+        60,
+        152,
+        114,
+        206
+      ]
+    },
+    "8": {
+      "initial": "d7d645d3a3130e2e",
+      "targets": {
+        "specified": [
+          "F_R01_P08_T02_01"
+        ],
+        "occluded": [
+          "F_R01_P08_T02_02"
+        ],
+        "quota": [
+          "F_R01_P08_T02_03"
+        ]
+      },
+      "region": [
+        130,
+        120,
+        216,
+        206
+      ]
+    },
+    "16": {
+      "initial": "24dac26c65f9474e",
+      "targets": {
+        "specified": [
+          "F_R01_P08_T02_02"
+        ],
+        "occluded": [
+          "F_R01_P08_T02_01"
+        ],
+        "quota": [
+          "F_R01_P08_T02_03"
+        ]
+      },
+      "region": [
+        134,
+        121,
+        220,
+        207
+      ]
+    },
+    "24": {
+      "initial": "82605bcb80822c75",
+      "targets": {
+        "specified": [
+          "F_R01_P08_T02_03"
+        ],
+        "occluded": [
+          "F_R01_P08_T02_02"
+        ],
+        "quota": [
+          "F_R01_P08_T02_02",
+          "F_R01_P08_T02_03"
+        ]
+      },
+      "region": [
+        131,
+        67,
+        217,
+        207
+      ]
+    },
+    "1": {
+      "initial": "741114ecef9f363e",
+      "targets": {
+        "specified": [
+          "F_R03_P05_T02_02"
+        ],
+        "occluded": [
+          "F_R03_P05_T02_01"
+        ],
+        "quota": []
+      },
+      "region": [
+        547,
+        272,
+        603,
+        328
+      ]
+    },
+    "9": {
+      "initial": "df37c2a5bd263422",
+      "targets": {
+        "specified": [
+          "F_R03_P05_T02_01"
+        ],
+        "occluded": [
+          "F_R03_P05_T02_01"
+        ],
+        "quota": [
+          "F_R03_P05_T02_02"
+        ]
+      },
+      "region": [
+        465,
+        194,
+        541,
+        270
+      ]
+    },
+    "17": {
+      "initial": "0368b80455470706",
+      "targets": {
+        "specified": [
+          "F_R03_P05_T02_02"
+        ],
+        "occluded": [
+          "F_R03_P05_T02_01"
+        ],
+        "quota": [
+          "F_R03_P05_T02_02"
+        ]
+      },
+      "region": [
+        466,
+        195,
+        542,
+        271
+      ]
+    },
+    "25": {
+      "initial": "fb2bd4139c2a3b6f",
+      "targets": {
+        "specified": [
+          "F_R03_P05_T02_01"
+        ],
+        "occluded": [
+          "F_R03_P05_T02_01"
+        ],
+        "quota": [
+          "F_R03_P05_T02_01",
+          "F_R03_P05_T02_02"
+        ]
+      },
+      "region": [
+        464,
+        145,
+        542,
+        272
+      ]
+    },
+    "2": {
+      "initial": "c53b85e0c6f31f7f",
+      "targets": {
+        "specified": [
+          "F_R04_P11_T02_01"
+        ],
+        "occluded": [
+          "F_R04_P11_T02_02"
+        ],
+        "quota": []
+      },
+      "region": [
+        167,
+        449,
+        217,
+        499
+      ]
+    },
+    "10": {
+      "initial": "ab519c522431ef40",
+      "targets": {
+        "specified": [
+          "F_R04_P11_T02_02"
+        ],
+        "occluded": [
+          "F_R04_P11_T02_02"
+        ],
+        "quota": [
+          "F_R04_P11_T02_02"
+        ]
+      },
+      "region": [
+        495,
+        123,
+        545,
+        173
+      ]
+    },
+    "50": {
+      "initial": "2c26f94bbd89e48f",
+      "targets": {
+        "specified": [
+          "F_R04_P11_T02_01"
+        ],
+        "occluded": [
+          "F_R04_P11_T02_02"
+        ],
+        "quota": [
+          "F_R04_P11_T02_02"
+        ]
+      },
+      "region": [
+        496,
+        124,
+        544,
+        172
+      ]
+    },
+    "26": {
+      "initial": "e41b66a241e39ba3",
+      "targets": {
+        "specified": [
+          "F_R04_P11_T02_02"
+        ],
+        "occluded": [
+          "F_R04_P11_T02_02"
+        ],
+        "quota": [
+          "F_R04_P11_T02_01",
+          "F_R04_P11_T02_02"
+        ]
+      },
+      "region": [
+        444,
+        83,
+        546,
+        173
+      ]
+    },
+    "3": {
+      "initial": "96cff30f2157d0e8",
+      "targets": {
+        "specified": [
+          "F_R05_P14_T01_02"
+        ],
+        "occluded": [
+          "F_R05_P14_T01_01"
+        ],
+        "quota": []
+      },
+      "region": [
+        264,
+        165,
+        308,
+        209
+      ]
+    },
+    "11": {
+      "initial": "fbd25521eccf88a2",
+      "targets": {
+        "specified": [
+          "F_R05_P14_T01_01"
+        ],
+        "occluded": [
+          "F_R05_P14_T01_03"
+        ],
+        "quota": [
+          "F_R05_P14_T01_02"
+        ]
+      },
+      "region": [
+        299,
+        414,
+        365,
+        480
+      ]
+    },
+    "19": {
+      "initial": "5df16302a72ab67d",
+      "targets": {
+        "specified": [
+          "F_R05_P14_T01_03"
+        ],
+        "occluded": [
+          "F_R05_P14_T02_01"
+        ],
+        "quota": [
+          "F_R05_P14_T01_02"
+        ]
+      },
+      "region": [
+        299,
+        415,
+        365,
+        481
+      ]
+    },
+    "27": {
+      "initial": "1786c1e2c038772b",
+      "targets": {
+        "specified": [
+          "F_R05_P14_T01_03"
+        ],
+        "occluded": [
+          "F_R05_P14_T01_01"
+        ],
+        "quota": [
+          "F_R05_P14_T01_01",
+          "F_R05_P14_T01_02"
+        ]
+      },
+      "region": [
+        291,
+        372,
+        365,
+        481
+      ]
+    },
+    "4": {
+      "initial": "c6f7a37a187959b5",
+      "targets": {
+        "specified": [
+          "F_R06_P18_T02_02"
+        ],
+        "occluded": [
+          "F_R06_P18_T02_03"
+        ],
+        "quota": []
+      },
+      "region": [
+        502,
+        346,
+        568,
+        412
+      ]
+    },
+    "12": {
+      "initial": "e96351e2af06dcd9",
+      "targets": {
+        "specified": [
+          "F_R06_P18_T02_04"
+        ],
+        "occluded": [
+          "F_R06_P18_T02_01"
+        ],
+        "quota": [
+          "F_R06_P18_T02_04"
+        ]
+      },
+      "region": [
+        419,
+        306,
+        485,
+        372
+      ]
+    },
+    "20": {
+      "initial": "99d5137d5a3ebdfe",
+      "targets": {
+        "specified": [
+          "F_R06_P18_T02_03"
+        ],
+        "occluded": [
+          "F_R06_P18_T02_03"
+        ],
+        "quota": [
+          "F_R06_P18_T02_04"
+        ]
+      },
+      "region": [
+        419,
+        306,
+        485,
+        372
+      ]
+    },
+    "28": {
+      "initial": "c1fce3cca70be549",
+      "targets": {
+        "specified": [
+          "F_R06_P18_T02_01"
+        ],
+        "occluded": [
+          "F_R06_P18_T02_01"
+        ],
+        "quota": [
+          "F_R06_P18_T02_02",
+          "F_R06_P18_T02_04"
+        ]
+      },
+      "region": [
+        381,
+        239,
+        485,
+        375
+      ]
+    },
+    "5": {
+      "initial": "be42df5771251230",
+      "targets": {
+        "specified": [
+          "F_R01_P11_T02_01"
+        ],
+        "occluded": [
+          "F_R01_P11_T02_01"
+        ],
+        "quota": []
+      },
+      "region": [
+        83,
+        215,
+        135,
+        267
+      ]
+    },
+    "13": {
+      "initial": "ec369da3e664f028",
+      "targets": {
+        "specified": [
+          "F_R01_P11_T02_02"
+        ],
+        "occluded": [
+          "F_R01_P11_T02_02"
+        ],
+        "quota": [
+          "F_R01_P11_T02_01"
+        ]
+      },
+      "region": [
+        148,
+        146,
+        216,
+        214
+      ]
+    },
+    "21": {
+      "initial": "3cd85bd0338e3b94",
+      "targets": {
+        "specified": [
+          "F_R01_P11_T02_01"
+        ],
+        "occluded": [
+          "F_R01_P11_T02_01"
+        ],
+        "quota": [
+          "F_R01_P11_T02_01"
+        ]
+      },
+      "region": [
+        149,
+        148,
+        217,
+        216
+      ]
+    },
+    "29": {
+      "initial": "39e43bcd734a0ac6",
+      "targets": {
+        "specified": [
+          "F_R01_P11_T02_01"
+        ],
+        "occluded": [
+          "F_R01_P11_T02_01"
+        ],
+        "quota": [
+          "F_R01_P11_T02_01",
+          "F_R01_P11_T02_02"
+        ]
+      },
+      "region": [
+        113,
+        146,
+        218,
+        224
+      ]
+    },
+    "6": {
+      "initial": "f29ccc3b3827e04e",
+      "targets": {
+        "specified": [
+          "F_R04_P06_T02_02"
+        ],
+        "occluded": [
+          "F_R04_P06_T01_04"
+        ],
+        "quota": []
+      },
+      "region": [
+        157,
+        397,
+        213,
+        453
+      ]
+    },
+    "14": {
+      "initial": "a5afca54146a8cdc",
+      "targets": {
+        "specified": [
+          "F_R04_P06_T01_04"
+        ],
+        "occluded": [
+          "F_R04_P06_T01_02"
+        ],
+        "quota": [
+          "F_R04_P06_T02_02"
+        ]
+      },
+      "region": [
+        435,
+        30,
+        491,
+        86
+      ]
+    },
+    "22": {
+      "initial": "538ba755ea06274b",
+      "targets": {
+        "specified": [
+          "F_R04_P06_T01_03"
+        ],
+        "occluded": [
+          "F_R04_P06_T01_04"
+        ],
+        "quota": [
+          "F_R04_P06_T02_02"
+        ]
+      },
+      "region": [
+        437,
+        28,
+        495,
+        86
+      ]
+    },
+    "30": {
+      "initial": "c3e0d5c678214e5f",
+      "targets": {
+        "specified": [
+          "F_R04_P06_T02_02"
+        ],
+        "occluded": [
+          "F_R04_P06_T01_03"
+        ],
+        "quota": [
+          "F_R04_P06_T01_03",
+          "F_R04_P06_T01_04"
+        ]
+      },
+      "region": [
+        213,
+        336,
+        335,
+        394
+      ]
+    },
+    "7": {
+      "initial": "4afa30b43d5af495",
+      "targets": {
+        "specified": [
+          "F_R05_P07_T01_04"
+        ],
+        "occluded": [
+          "F_R05_P07_T01_01"
+        ],
+        "quota": []
+      },
+      "region": [
+        168,
+        175,
+        208,
+        215
+      ]
+    },
+    "15": {
+      "initial": "aeb6e9707d1d96b5",
+      "targets": {
+        "specified": [
+          "F_R05_P07_T01_02"
+        ],
+        "occluded": [
+          "F_R05_P07_T01_01"
+        ],
+        "quota": [
+          "F_R05_P07_T01_04"
+        ]
+      },
+      "region": [
+        275,
+        431,
+        333,
+        489
+      ]
+    },
+    "87": {
+      "initial": "59c0b164646c219b",
+      "targets": {
+        "specified": [
+          "F_R05_P07_T01_03"
+        ],
+        "occluded": [
+          "F_R05_P07_T01_03"
+        ],
+        "quota": [
+          "F_R05_P07_T01_04"
+        ]
+      },
+      "region": [
+        275,
+        432,
+        333,
+        490
+      ]
+    },
+    "31": {
+      "initial": "0e4b02a2d1de824b",
+      "targets": {
+        "specified": [
+          "F_R05_P07_T01_01"
+        ],
+        "occluded": [
+          "F_R05_P07_T01_01"
+        ],
+        "quota": [
+          "F_R05_P07_T01_02",
+          "F_R05_P07_T01_04"
+        ]
+      },
+      "region": [
+        263,
+        360,
+        333,
+        489
+      ]
+    },
+    "128": {
+      "initial": "0169c236d9534a62",
+      "targets": {
+        "specified": [
+          "F_R03_P08_T01_01"
+        ],
+        "occluded": [
+          "F_R03_P08_T01_01"
+        ],
+        "quota": []
+      },
+      "region": [
+        447,
+        294,
+        519,
+        366
+      ]
+    },
+    "136": {
+      "initial": "9ec93f52f87cd30c",
+      "targets": {
+        "specified": [
+          "F_R03_P08_T02_01"
+        ],
+        "occluded": [
+          "F_R03_P08_T02_01"
+        ],
+        "quota": [
+          "F_R03_P08_T02_01"
+        ]
+      },
+      "region": [
+        434,
+        214,
+        492,
+        272
+      ]
+    },
+    "144": {
+      "initial": "a1d3fc17c41f56f0",
+      "targets": {
+        "specified": [
+          "F_R03_P08_T02_02"
+        ],
+        "occluded": [
+          "F_R03_P08_T01_01"
+        ],
+        "quota": [
+          "F_R03_P08_T02_01"
+        ]
+      },
+      "region": [
+        431,
+        211,
+        495,
+        275
+      ]
+    },
+    "152": {
+      "initial": "849193f7386f5ca2",
+      "targets": {
+        "specified": [
+          "F_R03_P08_T01_01"
+        ],
+        "occluded": [
+          "F_R03_P08_T02_01"
+        ],
+        "quota": [
+          "F_R03_P08_T02_01",
+          "F_R03_P08_T02_02"
+        ]
+      },
+      "region": [
+        355,
+        212,
+        494,
+        325
+      ]
+    },
+    "264": {
+      "initial": "8e689ac81f7dcb00",
+      "targets": {
+        "specified": [
+          "F_R04_P13_T02_03"
+        ],
+        "occluded": [
+          "F_R04_P13_T02_03"
+        ],
+        "quota": [
+          "F_R04_P13_T02_02"
+        ]
+      },
+      "region": [
+        251,
+        220,
+        331,
+        300
+      ]
+    },
+    "272": {
+      "initial": "b626ae5d4a02baba",
+      "targets": {
+        "specified": [
+          "F_R04_P13_T02_02"
+        ],
+        "occluded": [
+          "F_R04_P13_T02_02"
+        ],
+        "quota": [
+          "F_R04_P13_T02_02"
+        ]
+      },
+      "region": [
+        249,
+        221,
+        327,
+        299
+      ]
+    },
+    "280": {
+      "initial": "b19af1f8c6c24bb7",
+      "targets": {
+        "specified": [
+          "F_R04_P13_T02_01"
+        ],
+        "occluded": [
+          "F_R04_P13_T02_01"
+        ],
+        "quota": [
+          "F_R04_P13_T02_02",
+          "F_R04_P13_T02_03"
+        ]
+      },
+      "region": [
+        250,
+        219,
+        456,
+        359
+      ]
+    },
+    "512": {
+      "initial": "f609142ca238e96d",
+      "targets": {
+        "specified": [
+          "F_R05_P04_T02_03"
+        ],
+        "occluded": [
+          "F_R05_P04_T02_03"
+        ],
+        "quota": []
+      },
+      "region": [
+        71,
+        266,
+        119,
+        314
+      ]
+    },
+    "520": {
+      "initial": "605f17cad0878f3f",
+      "targets": {
+        "specified": [
+          "F_R05_P04_T01_02"
+        ],
+        "occluded": [
+          "F_R05_P04_T01_02"
+        ],
+        "quota": [
+          "F_R05_P04_T02_03"
+        ]
+      },
+      "region": [
+        127,
+        246,
+        207,
+        326
+      ]
+    },
+    "528": {
+      "initial": "1b3c6ec564975614",
+      "targets": {
+        "specified": [
+          "F_R05_P04_T02_03"
+        ],
+        "occluded": [
+          "F_R05_P04_T02_03"
+        ],
+        "quota": [
+          "F_R05_P04_T02_03"
+        ]
+      },
+      "region": [
+        122,
+        246,
+        200,
+        324
+      ]
+    },
+    "768": {
+      "initial": "eeb3286b7861eadb",
+      "targets": {
+        "specified": [
+          "F_R06_P02_T01_02"
+        ],
+        "occluded": [
+          "F_R06_P02_T02_02"
+        ],
+        "quota": []
+      },
+      "region": [
+        213,
+        192,
+        245,
+        224
+      ]
+    },
+    "776": {
+      "initial": "8fb23b588e6fd72b",
+      "targets": {
+        "specified": [
+          "F_R06_P02_T01_04"
+        ],
+        "occluded": [
+          "F_R06_P02_T01_03"
+        ],
+        "quota": [
+          "F_R06_P02_T01_04"
+        ]
+      },
+      "region": [
+        360,
+        436,
+        426,
+        502
+      ]
+    },
+    "784": {
+      "initial": "4f2d980789fd65ee",
+      "targets": {
+        "specified": [
+          "F_R06_P02_T02_02"
+        ],
+        "occluded": [
+          "F_R06_P02_T01_01"
+        ],
+        "quota": [
+          "F_R06_P02_T01_04"
+        ]
+      },
+      "region": [
+        361,
+        434,
+        427,
+        500
+      ]
+    },
+    "792": {
+      "initial": "3e5f80536be16191",
+      "targets": {
+        "specified": [
+          "F_R06_P02_T01_03"
+        ],
+        "occluded": [
+          "F_R06_P02_T02_01"
+        ],
+        "quota": [
+          "F_R06_P02_T01_03",
+          "F_R06_P02_T01_04"
+        ]
+      },
+      "region": [
+        360,
+        373,
+        426,
+        502
+      ]
+    },
+    "1160": {
+      "initial": "ffd7c252316e052d",
+      "targets": {
+        "specified": [
+          "F_R01_P13_T02_02"
+        ],
+        "occluded": [
+          "F_R01_P13_T01_02"
+        ],
+        "quota": [
+          "F_R01_P13_T01_04"
+        ]
+      },
+      "region": [
+        187,
+        417,
+        243,
+        473
+      ]
+    },
+    "1176": {
+      "initial": "00d54234310d52fa",
+      "targets": {
+        "specified": [
+          "F_R01_P13_T01_04"
+        ],
+        "occluded": [
+          "F_R01_P13_T01_02"
+        ],
+        "quota": [
+          "F_R01_P13_T01_02",
+          "F_R01_P13_T01_04"
+        ]
+      },
+      "region": [
+        188,
+        337,
+        285,
+        472
+      ]
+    },
+    "1416": {
+      "initial": "9012491a82cd422e",
+      "targets": {
+        "specified": [
+          "F_R02_P17_T01_01"
+        ],
+        "occluded": [
+          "F_R02_P17_T01_01"
+        ],
+        "quota": [
+          "F_R02_P17_T01_02"
+        ]
+      },
+      "region": [
+        238,
+        384,
+        300,
+        446
+      ]
+    },
+    "1432": {
+      "initial": "54328439819eac22",
+      "targets": {
+        "specified": [
+          "F_R02_P17_T01_04"
+        ],
+        "occluded": [
+          "F_R02_P17_T01_04"
+        ],
+        "quota": [
+          "F_R02_P17_T01_02",
+          "F_R02_P17_T01_04"
+        ]
+      },
+      "region": [
+        238,
+        383,
+        322,
+        512
+      ]
+    },
+    "1664": {
+      "initial": "489690767178d93f",
+      "targets": {
+        "specified": [
+          "F_R03_P12_T01_01"
+        ],
+        "occluded": [
+          "F_R03_P12_T02_03"
+        ],
+        "quota": []
+      },
+      "region": [
+        552,
+        279,
+        622,
+        349
+      ]
+    },
+    "1672": {
+      "initial": "bcb9941835ea2634",
+      "targets": {
+        "specified": [
+          "F_R03_P12_T02_02"
+        ],
+        "occluded": [
+          "F_R03_P12_T02_03"
+        ],
+        "quota": [
+          "F_R03_P12_T02_02"
+        ]
+      },
+      "region": [
+        484,
+        223,
+        532,
+        271
+      ]
+    },
+    "1680": {
+      "initial": "fc57185fb66dfe18",
+      "targets": {
+        "specified": [
+          "F_R03_P12_T02_01"
+        ],
+        "occluded": [
+          "F_R03_P12_T02_03"
+        ],
+        "quota": [
+          "F_R03_P12_T02_02"
+        ]
+      },
+      "region": [
+        484,
+        224,
+        532,
+        272
+      ]
+    },
+    "1688": {
+      "initial": "8f035fbff927065a",
+      "targets": {
+        "specified": [
+          "F_R03_P12_T02_03"
+        ],
+        "occluded": [
+          "F_R03_P12_T02_03"
+        ],
+        "quota": [
+          "F_R03_P12_T02_01",
+          "F_R03_P12_T02_02"
+        ]
+      },
+      "region": [
+        433,
+        181,
+        532,
+        270
+      ]
+    },
+    "1792": {
+      "initial": "99be522354fae371",
+      "targets": {
+        "specified": [
+          "F_R04_P09_T02_01"
+        ],
+        "occluded": [
+          "F_R04_P09_T02_01"
+        ],
+        "quota": []
+      },
+      "region": [
+        130,
+        175,
+        168,
+        213
+      ]
+    },
+    "1800": {
+      "initial": "94d62d5ae700f20b",
+      "targets": {
+        "specified": [
+          "F_R04_P09_T02_02"
+        ],
+        "occluded": [
+          "F_R04_P09_T02_02"
+        ],
+        "quota": [
+          "F_R04_P09_T02_01"
+        ]
+      },
+      "region": [
+        148,
+        71,
+        206,
+        129
+      ]
+    },
+    "1808": {
+      "initial": "eaeeec1630a88943",
+      "targets": {
+        "specified": [
+          "F_R04_P09_T01_04"
+        ],
+        "occluded": [
+          "F_R04_P09_T01_04"
+        ],
+        "quota": [
+          "F_R04_P09_T02_01"
+        ]
+      },
+      "region": [
+        150,
+        73,
+        206,
+        129
+      ]
+    },
+    "1816": {
+      "initial": "3ddaa7e50d79db97",
+      "targets": {
+        "specified": [
+          "F_R04_P09_T01_01"
+        ],
+        "occluded": [
+          "F_R04_P09_T01_01"
+        ],
+        "quota": [
+          "F_R04_P09_T02_01",
+          "F_R04_P09_T02_02"
+        ]
+      },
+      "region": [
+        150,
+        73,
+        263,
+        151
+      ]
+    }
+  },
+  "seed_stride": 8
+}

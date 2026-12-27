@@ -1,0 +1,238 @@
+{
+  "openusd": "0.25.5",
+  "trees": {
+    "isaac/LinkBot_Greenhouse": {
+      "layers": 152,
+      "external_files": 14,
+      "unresolved": [],
+      "outside": [],
+      "sibling_layers": [],
+      "entries": {
+        "physics/scenes/greenhouse.usda": {
+          "layers": 4,
+          "assets": 14
+        },
+        "physics/scenes/greenhouse_hand.usda": {
+          "layers": 140,
+          "assets": 14
+        },
+        "physics/scenes/greenhouse_hand_standalone.usda": {
+          "layers": 141,
+          "assets": 14
+        },
+        "physics/scenes/greenhouse_rigid.usda": {
+          "layers": 4,
+          "assets": 14
+        },
+        "robot/compliant_mast.usda": {
+          "layers": 3,
+          "assets": 0
+        },
+        "robot/free_robot.usda": {
+          "layers": 3,
+          "assets": 0
+        },
+        "robot/standalone.usda": {
+          "layers": 2,
+          "assets": 0
+        },
+        "physics/scenes/fruit_library.usdc": {
+          "layers": 1,
+          "assets": 0
+        },
+        "physics/scenes/plant.usdc": {
+          "layers": 1,
+          "assets": 0
+        },
+        "robot/LinkBot_GPU.usdc": {
+          "layers": 1,
+          "assets": 0
+        }
+      }
+    },
+    "source/physics": {
+      "layers": 145,
+      "external_files": 14,
+      "unresolved": [],
+      "outside": [],
+      "sibling_layers": [],
+      "entries": {
+        "scenes/greenhouse.usda": {
+          "layers": 4,
+          "assets": 14
+        },
+        "scenes/greenhouse_hand.usda": {
+          "layers": 139,
+          "assets": 14
+        },
+        "scenes/greenhouse_hand_standalone.usda": {
+          "layers": 140,
+          "assets": 14
+        },
+        "scenes/greenhouse_rigid.usda": {
+          "layers": 4,
+          "assets": 14
+        },
+        "scenes/fruit_library.usdc": {
+          "layers": 1,
+          "assets": 0
+        },
+        "scenes/plant.usdc": {
+          "layers": 1,
+          "assets": 0
+        }
+      }
+    },
+    "robot_assets/corrected": {
+      "layers": 152,
+      "external_files": 14,
+      "unresolved": [],
+      "outside": [],
+      "sibling_layers": [],
+      "entries": {
+        "physics/scenes/greenhouse.usda": {
+          "layers": 4,
+          "assets": 14
+        },
+        "physics/scenes/greenhouse_hand.usda": {
+          "layers": 140,
+          "assets": 14
+        },
+        "physics/scenes/greenhouse_hand_standalone.usda": {
+          "layers": 141,
+          "assets": 14
+        },
+        "physics/scenes/greenhouse_rigid.usda": {
+          "layers": 4,
+          "assets": 14
+        },
+        "robot/compliant_mast.usda": {
+          "layers": 3,
+          "assets": 0
+        },
+        "robot/free_robot.usda": {
+          "layers": 3,
+          "assets": 0
+        },
+        "robot/standalone.usda": {
+          "layers": 2,
+          "assets": 0
+        },
+        "physics/scenes/fruit_library.usdc": {
+          "layers": 1,
+          "assets": 0
+        },
+        "physics/scenes/plant.usdc": {
+          "layers": 1,
+          "assets": 0
+        },
+        "robot/LinkBot_GPU.usdc": {
+          "layers": 1,
+          "assets": 0
+        }
+      }
+    },
+    "robot_assets/dynamic": {
+      "layers": 21,
+      "external_files": 0,
+      "unresolved": [],
+      "outside": [],
+      "sibling_layers": [
+        "robot_assets/rebuilt/convex_geometry.usdc",
+        "robot_assets/rebuilt/shells.usdc"
+      ],
+      "entries": {
+        "linkbot.usda": {
+          "layers": 6,
+          "assets": 0
+        },
+        "precision.usda": {
+          "layers": 8,
+          "assets": 0
+        },
+        "reflected.usda": {
+          "layers": 4,
+          "assets": 0
+        },
+        "reflected_high.usda": {
+          "layers": 4,
+          "assets": 0
+        },
+        "robot.usda": {
+          "layers": 4,
+          "assets": 0
+        },
+        "robot_physics.usda": {
+          "layers": 6,
+          "assets": 0
+        },
+        "standalone.usda": {
+          "layers": 2,
+          "assets": 0
+        },
+        "LinkBot.usdc": {
+          "layers": 1,
+          "assets": 0
+        },
+        "LinkBot_SI.usdc": {
+          "layers": 1,
+          "assets": 0
+        },
+        "digit_skin.usdc": {
+          "layers": 10,
+          "assets": 0
+        },
+        "exterior.usdc": {
+          "layers": 1,
+          "assets": 0
+        },
+        "finite_tip.usdc": {
+          "layers": 2,
+          "assets": 0
+        },
+        "housing.usdc": {
+          "layers": 7,
+          "assets": 0
+        },
+        "rounded.usdc": {
+          "layers": 5,
+          "assets": 0
+        },
+        "skin.usdc": {
+          "layers": 6,
+          "assets": 0
+        }
+      }
+    },
+    "robot_assets/mass70": {
+      "layers": 2,
+      "external_files": 0,
+      "unresolved": [],
+      "outside": [],
+      "sibling_layers": [],
+      "entries": {
+        "standalone.usda": {
+          "layers": 2,
+          "assets": 0
+        }
+      }
+    },
+    "robot_assets/rebuilt": {
+      "layers": 5,
+      "external_files": 0,
+      "unresolved": [],
+      "outside": [],
+      "sibling_layers": [],
+      "entries": {
+        "robot_contact.usda": {
+          "layers": 3,
+          "assets": 0
+        },
+        "robot_convex_candidate.usda": {
+          "layers": 3,
+          "assets": 0
+        }
+      }
+    }
+  }
+}

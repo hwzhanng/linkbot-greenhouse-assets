@@ -1,0 +1,652 @@
+{
+  "source_commit": "68be8f2c77ea82f97b6414f2e22d15a684bedf4b",
+  "archive": "robot_assets/LinkBot_Greenhouse_GPU_ContactCandidate_20261203.zip",
+  "sha256": "15bed247f2512f889acb76959140c29f2dde68e224b6273e733b38c1fe058d66",
+  "design_version": "greenhouse-6p4s-v1",
+  "sensor_hz": 120,
+  "sorting_surfaces_m": {
+    "infeed": [
+      -1.023,
+      -0.355,
+      -0.569,
+      0.355,
+      0.946
+    ],
+    "rollers": [
+      -0.58,
+      -0.279,
+      -0.292,
+      0.279,
+      0.945
+    ],
+    "mat": [
+      -0.29,
+      -0.326,
+      0.36,
+      0.266,
+      0.934
+    ],
+    "G1": [
+      0.424,
+      -0.386,
+      1.018,
+      -0.148,
+      0.932
+    ],
+    "G2": [
+      0.424,
+      -0.119,
+      1.018,
+      0.119,
+      0.946
+    ],
+    "G3": [
+      0.424,
+      0.148,
+      1.018,
+      0.386,
+      0.96
+    ]
+  },
+  "mat": [
+    [
+      0.11,
+      -0.21,
+      0.982
+    ],
+    [
+      0.26,
+      -0.055,
+      0.982
+    ],
+    [
+      0.26,
+      0.09,
+      0.982
+    ]
+  ],
+  "layouts": [
+    {
+      "id": "P01",
+      "title": "单果补单",
+      "station": "R01-P13",
+      "reset": "single/1160",
+      "signature": "57e0326adec0e738577fcc384e3cc41811ab4b55dab96ea1a4f1f7769402e180",
+      "setup": {
+        "plant": "R01-P13",
+        "base": [
+          -2.8242492651939393,
+          0.9242093676328659,
+          1.245
+        ],
+        "yaw": 0,
+        "site": [
+          -3.425982713699341,
+          0.790658175945282,
+          1.05
+        ],
+        "eye": [
+          -2.810982713699341,
+          0.5356581759452821,
+          1.28
+        ],
+        "basket": [
+          -3.0342492651939392,
+          0.7842093676328659
+        ],
+        "basket_inner_m": [
+          0.32,
+          0.34
+        ],
+        "basket_floor_m": 0.48,
+        "basket_rim_m": 0.76,
+        "initial_joints_rad": {
+          "R1_Joint": -0.8162805980484249,
+          "R2_Joint": -0.235921903782123,
+          "R3_Joint": -0.18055512147693903,
+          "R4_Joint": 2.0328331590989697,
+          "R5_Joint": -0.10060114329840227,
+          "R6_Joint": -1.3022677392275406,
+          "R7_Joint": 0.19784987427476533
+        },
+        "physics_variant": "load_dependent_probe",
+        "probe_hz": 480,
+        "probe_control_hz": 120,
+        "probe_iterations": 32,
+        "probe_velocity_iterations": 4,
+        "probe_max_depenetration_m_s": 0.1,
+        "requested_basket": [
+          -3.184249265193939,
+          0.8342093676328659
+        ]
+      },
+      "physics_hz": 480,
+      "layer": "physics/scenes/hand_contact_ae5db84061a4/R01-P13.usdc"
+    },
+    {
+      "id": "P02",
+      "title": "指定果取样",
+      "station": "R03-P05",
+      "reset": "specified/1",
+      "signature": "7aa2fc172dbd850445a9d18ded400328dfa302f752e159c49e8a31d0c0e6ef91",
+      "setup": {
+        "plant": "R03-P05",
+        "base": [
+          -0.10567745777752328,
+          -3.1901570967213013,
+          1.245
+        ],
+        "yaw": 0,
+        "site": [
+          -0.9340954720973969,
+          -3.539678692817688,
+          1.05
+        ],
+        "eye": [
+          -0.31909547209739686,
+          -3.794678692817688,
+          1.28
+        ],
+        "basket": [
+          -0.5556774577775233,
+          -3.080157096721301
+        ],
+        "basket_inner_m": [
+          0.32,
+          0.34
+        ],
+        "basket_floor_m": 0.48,
+        "basket_rim_m": 0.76,
+        "initial_joints_rad": {
+          "R1_Joint": -0.8162805980484249,
+          "R2_Joint": -0.235921903782123,
+          "R3_Joint": -0.18055512147693903,
+          "R4_Joint": 2.0328331590989697,
+          "R5_Joint": -0.10060114329840227,
+          "R6_Joint": -1.3022677392275406,
+          "R7_Joint": 0.19784987427476533
+        },
+        "requested_basket": [
+          -0.5556774577775233,
+          -3.280157096721301
+        ],
+        "physics_variant": "load_dependent_probe",
+        "probe_hz": 120,
+        "probe_iterations": 8,
+        "probe_control_hz": 120,
+        "probe_max_depenetration_m_s": 0.5
+      },
+      "physics_hz": 120,
+      "layer": "physics/scenes/hand_contact_ae5db84061a4/R03-P05.usdc"
+    },
+    {
+      "id": "P03",
+      "title": "留样采收",
+      "station": "R01-P08",
+      "reset": "single/0",
+      "signature": "44fc827e89edcb4ece208e2eaa908818592b265775ee3e14f387a518cdbbdf5a",
+      "setup": {
+        "plant": "R01-P08",
+        "base": [
+          -2.9393591152574,
+          -1.910876945123884,
+          1.245
+        ],
+        "yaw": 0,
+        "site": [
+          -3.6009879112243652,
+          -1.827845573425293,
+          1.05
+        ],
+        "eye": [
+          -2.9859879112243655,
+          -2.082845573425293,
+          1.28
+        ],
+        "basket": [
+          -3.2393591152574004,
+          -1.750876945123884
+        ],
+        "basket_inner_m": [
+          0.32,
+          0.34
+        ],
+        "basket_floor_m": 0.48,
+        "basket_rim_m": 0.76,
+        "initial_joints_rad": {},
+        "requested_basket": [
+          -3.2643591152574003,
+          -1.890876945123884
+        ],
+        "physics_variant": "load_dependent_probe",
+        "probe_hz": 480,
+        "probe_iterations": 32,
+        "probe_control_hz": 120,
+        "probe_max_depenetration_m_s": 0.1,
+        "probe_velocity_iterations": 4
+      },
+      "physics_hz": 480,
+      "layer": "physics/scenes/hand_contact_ae5db84061a4/R01-P08.usdc"
+    },
+    {
+      "id": "P04",
+      "title": "连续采收",
+      "station": "R02-P17",
+      "reset": "double/1416",
+      "signature": "1a83ded91ac18342c5725d7d856e6bf74743bf20af13349b71a09ae854a7889c",
+      "setup": {
+        "plant": "R02-P17",
+        "base": [
+          -2.9330092096328735,
+          2.7749312853813173,
+          1.245
+        ],
+        "yaw": 180,
+        "site": [
+          -2.303297996520996,
+          2.9401068687438965,
+          1.05
+        ],
+        "eye": [
+          -2.918297996520996,
+          3.1951068687438964,
+          1.28
+        ],
+        "basket": [
+          -2.7230092096328735,
+          2.864931285381317
+        ],
+        "basket_inner_m": [
+          0.32,
+          0.34
+        ],
+        "basket_floor_m": 0.48,
+        "basket_rim_m": 0.76,
+        "initial_joints_rad": {
+          "R1_Joint": -0.8162805980484249,
+          "R2_Joint": -0.235921903782123,
+          "R3_Joint": -0.18055512147693903,
+          "R4_Joint": 2.0328331590989697,
+          "R5_Joint": -0.10060114329840227,
+          "R6_Joint": -1.3022677392275406,
+          "R7_Joint": 0.19784987427476533
+        },
+        "physics_variant": "load_dependent_probe",
+        "probe_hz": 480,
+        "probe_control_hz": 120,
+        "probe_iterations": 32,
+        "probe_velocity_iterations": 4,
+        "probe_max_depenetration_m_s": 0.1,
+        "requested_basket": [
+          -2.5730092096328736,
+          2.864931285381317
+        ]
+      },
+      "physics_hz": 480,
+      "layer": "physics/scenes/hand_contact_ae5db84061a4/R02-P17.usdc"
+    },
+    {
+      "id": "P05",
+      "title": "限区补货",
+      "station": "R05-P04",
+      "reset": "quota/528",
+      "signature": "45635368904f1c093c8d344be2daefd6c9d1381cfea458f04e03cc6a588bfea8",
+      "setup": {
+        "plant": "R05-P04",
+        "base": [
+          2.751233341693878,
+          -3.82501784324646,
+          1.245
+        ],
+        "yaw": 0,
+        "site": [
+          2.1286351680755615,
+          -3.9262475967407227,
+          1.05
+        ],
+        "eye": [
+          2.7436351680755613,
+          -4.1812475967407225,
+          1.28
+        ],
+        "basket": [
+          2.4912333416938783,
+          -4.11501784324646
+        ],
+        "basket_inner_m": [
+          0.32,
+          0.34
+        ],
+        "basket_floor_m": 0.48,
+        "basket_rim_m": 0.76,
+        "initial_joints_rad": {
+          "R1_Joint": -0.8162805980484249,
+          "R2_Joint": -0.235921903782123,
+          "R3_Joint": -0.18055512147693903,
+          "R4_Joint": 2.0328331590989697,
+          "R5_Joint": -0.10060114329840227,
+          "R6_Joint": -1.3022677392275406,
+          "R7_Joint": 0.19784987427476533
+        },
+        "physics_variant": "load_dependent_probe",
+        "probe_hz": 480,
+        "probe_control_hz": 120,
+        "probe_iterations": 32,
+        "probe_velocity_iterations": 4,
+        "probe_max_depenetration_m_s": 0.1,
+        "requested_basket": [
+          2.3912333416938782,
+          -3.91501784324646
+        ]
+      },
+      "physics_hz": 480,
+      "layer": "physics/scenes/hand_contact_ae5db84061a4/R05-P04.usdc"
+    },
+    {
+      "id": "P06",
+      "title": "分穗抽样",
+      "station": "R01-P08",
+      "reset": "double/8",
+      "signature": "1c9ec9d64bf4fbdd5bb54ce8513fd9c37bae42a5be625a42cd319f72fc6f7586",
+      "setup": {
+        "plant": "R01-P08",
+        "base": [
+          -2.9393591152574,
+          -1.910876945123884,
+          1.245
+        ],
+        "yaw": 0,
+        "site": [
+          -3.6009879112243652,
+          -1.827845573425293,
+          1.05
+        ],
+        "eye": [
+          -2.9859879112243655,
+          -2.082845573425293,
+          1.28
+        ],
+        "basket": [
+          -3.2393591152574004,
+          -1.750876945123884
+        ],
+        "basket_inner_m": [
+          0.32,
+          0.34
+        ],
+        "basket_floor_m": 0.48,
+        "basket_rim_m": 0.76,
+        "initial_joints_rad": {},
+        "requested_basket": [
+          -3.2643591152574003,
+          -1.890876945123884
+        ],
+        "physics_variant": "load_dependent_probe",
+        "probe_hz": 480,
+        "probe_iterations": 32,
+        "probe_control_hz": 120,
+        "probe_max_depenetration_m_s": 0.1,
+        "probe_velocity_iterations": 4
+      },
+      "physics_hz": 480,
+      "layer": "physics/scenes/hand_contact_ae5db84061a4/R01-P08.usdc"
+    },
+    {
+      "id": "S01",
+      "title": "来料挑选",
+      "station": "TS-01",
+      "reset": "TS-01/A",
+      "signature": "f7cc2dc2c0cad7d77efe11eeb00619650e6c9a36234dc391952287bab62c5574",
+      "setup": {
+        "base": [
+          -0.42,
+          -0.56,
+          1.245
+        ],
+        "yaw": -90,
+        "eye": [
+          -0.455,
+          -0.49,
+          2.085
+        ],
+        "site": [
+          -0.455,
+          0,
+          0.965
+        ]
+      },
+      "physics_hz": 240,
+      "layer": "physics/scenes/sorting.usdc",
+      "initial_inventory": {
+        "TS_F001": "infeed",
+        "TS_F002": "infeed",
+        "TS_F003": "infeed",
+        "TS_F004": "infeed",
+        "TS_F005": "infeed",
+        "TS_F006": "infeed",
+        "TS_F007": "infeed",
+        "TS_F008": "infeed",
+        "TS_F009": "infeed",
+        "TS_F010": "infeed",
+        "TS_F011": "infeed",
+        "TS_F012": "infeed",
+        "TS_F013": "infeed",
+        "TS_F014": "infeed",
+        "TS_F015": "infeed",
+        "TS_F016": "infeed",
+        "TS_F017": "infeed",
+        "TS_F018": "infeed",
+        "TS_F019": "infeed",
+        "TS_F020": "rollers",
+        "TS_F021": "mat",
+        "TS_F022": "G1",
+        "TS_F023": "G1",
+        "TS_F024": "G1",
+        "TS_F025": "G1",
+        "TS_F026": "G1",
+        "TS_F027": "G1",
+        "TS_F028": "G2",
+        "TS_F029": "G2",
+        "TS_F030": "G2",
+        "TS_F031": "G2",
+        "TS_F032": "G3",
+        "TS_F033": "G3",
+        "TS_F034": "G3",
+        "TS_F035": "G3",
+        "TS_F036": "G3"
+      }
+    },
+    {
+      "id": "S02",
+      "title": "三档分级",
+      "station": "TS-01",
+      "reset": "TS-01/B",
+      "signature": "54a09cd5b0fe1ed03cca30ac4a26c4bcf1171d5022d172d616d8e05480a0b916",
+      "setup": {
+        "base": [
+          0.36,
+          -0.54,
+          1.245
+        ],
+        "yaw": -90,
+        "eye": [
+          0.515,
+          -0.49,
+          2.085
+        ],
+        "site": [
+          0.515,
+          0,
+          0.965
+        ]
+      },
+      "physics_hz": 240,
+      "layer": "physics/scenes/sorting.usdc",
+      "initial_inventory": {
+        "TS_F001": "infeed",
+        "TS_F002": "infeed",
+        "TS_F003": "infeed",
+        "TS_F004": "infeed",
+        "TS_F005": "infeed",
+        "TS_F006": "infeed",
+        "TS_F007": "infeed",
+        "TS_F008": "infeed",
+        "TS_F009": "infeed",
+        "TS_F010": "infeed",
+        "TS_F011": "infeed",
+        "TS_F012": "infeed",
+        "TS_F013": "infeed",
+        "TS_F014": "infeed",
+        "TS_F015": "infeed",
+        "TS_F016": "infeed",
+        "TS_F017": "infeed",
+        "TS_F018": "infeed",
+        "TS_F019": "infeed",
+        "TS_F020": "rollers",
+        "TS_F022": "G1",
+        "TS_F023": "G1",
+        "TS_F024": "mat",
+        "TS_F025": "G1",
+        "TS_F026": "G1",
+        "TS_F027": "G1",
+        "TS_F028": "mat",
+        "TS_F029": "G2",
+        "TS_F030": "G2",
+        "TS_F031": "G2",
+        "TS_F032": "G3",
+        "TS_F033": "G3",
+        "TS_F034": "G3",
+        "TS_F035": "G3",
+        "TS_F036": "mat"
+      }
+    },
+    {
+      "id": "S03",
+      "title": "错筐返工",
+      "station": "TS-01",
+      "reset": "TS-01/B",
+      "signature": "d09b16e58ca241358dbc4022561ffb7470e042a3e23ec3f605c8eb5b48e0a1ef",
+      "setup": {
+        "base": [
+          0.36,
+          -0.54,
+          1.245
+        ],
+        "yaw": -90,
+        "eye": [
+          0.515,
+          -0.49,
+          2.085
+        ],
+        "site": [
+          0.515,
+          0,
+          0.965
+        ]
+      },
+      "physics_hz": 240,
+      "layer": "physics/scenes/sorting.usdc",
+      "initial_inventory": {
+        "TS_F001": "infeed",
+        "TS_F002": "infeed",
+        "TS_F003": "infeed",
+        "TS_F004": "infeed",
+        "TS_F005": "infeed",
+        "TS_F006": "infeed",
+        "TS_F007": "infeed",
+        "TS_F008": "infeed",
+        "TS_F009": "infeed",
+        "TS_F010": "infeed",
+        "TS_F011": "infeed",
+        "TS_F012": "infeed",
+        "TS_F013": "infeed",
+        "TS_F014": "infeed",
+        "TS_F015": "infeed",
+        "TS_F016": "infeed",
+        "TS_F017": "infeed",
+        "TS_F018": "infeed",
+        "TS_F019": "infeed",
+        "TS_F020": "rollers",
+        "TS_F022": "G1",
+        "TS_F023": "G1",
+        "TS_F024": "G2",
+        "TS_F025": "G1",
+        "TS_F026": "G1",
+        "TS_F027": "G1",
+        "TS_F028": "G1",
+        "TS_F029": "G2",
+        "TS_F030": "G2",
+        "TS_F031": "G2",
+        "TS_F032": "G3",
+        "TS_F033": "G3",
+        "TS_F034": "G3",
+        "TS_F035": "G3",
+        "TS_F036": "G3"
+      }
+    },
+    {
+      "id": "S04",
+      "title": "按单配货",
+      "station": "TS-01",
+      "reset": "TS-01/B",
+      "signature": "d528c1bbc7fcbc7dfc8f0335a00587b4dd2f76fe6eb694cc3e90954a756bdb67",
+      "setup": {
+        "base": [
+          0.36,
+          -0.54,
+          1.245
+        ],
+        "yaw": -90,
+        "eye": [
+          0.515,
+          -0.49,
+          2.085
+        ],
+        "site": [
+          0.515,
+          0,
+          0.965
+        ]
+      },
+      "physics_hz": 240,
+      "layer": "physics/scenes/sorting.usdc",
+      "initial_inventory": {
+        "TS_F001": "infeed",
+        "TS_F002": "infeed",
+        "TS_F003": "infeed",
+        "TS_F004": "infeed",
+        "TS_F005": "infeed",
+        "TS_F006": "infeed",
+        "TS_F007": "infeed",
+        "TS_F008": "infeed",
+        "TS_F009": "infeed",
+        "TS_F010": "infeed",
+        "TS_F011": "infeed",
+        "TS_F012": "infeed",
+        "TS_F013": "infeed",
+        "TS_F014": "infeed",
+        "TS_F015": "infeed",
+        "TS_F016": "infeed",
+        "TS_F017": "infeed",
+        "TS_F018": "infeed",
+        "TS_F019": "infeed",
+        "TS_F020": "rollers",
+        "TS_F022": "G1",
+        "TS_F023": "G1",
+        "TS_F024": "G1",
+        "TS_F025": "G1",
+        "TS_F026": "G1",
+        "TS_F027": "G1",
+        "TS_F028": "G2",
+        "TS_F029": "G2",
+        "TS_F030": "G2",
+        "TS_F031": "G2",
+        "TS_F032": "G3",
+        "TS_F033": "G3",
+        "TS_F034": "G3",
+        "TS_F035": "G3",
+        "TS_F036": "G3"
+      }
+    }
+  ]
+}

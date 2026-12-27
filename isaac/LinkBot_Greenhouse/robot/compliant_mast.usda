@@ -1,0 +1,1666 @@
+#usda 1.0
+(
+    defaultPrim = "Robot"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Robot" (
+    prepend references = @LinkBot_Tomato.usdc@
+)
+{
+    over "Joints"
+    {
+        over "Mount" (
+            active = false
+        )
+        {
+        }
+
+        def PhysicsJoint "MastFlexure" (
+            prepend apiSchemas = ["PhysicsDriveAPI:transX", "PhysicsDriveAPI:transY", "PhysicsDriveAPI:transZ", "PhysicsDriveAPI:rotX", "PhysicsDriveAPI:rotY", "PhysicsDriveAPI:rotZ"]
+        )
+        {
+            float drive:rotX:physics:damping = 12.985108
+            float drive:rotX:physics:stiffness = 1642.9958
+            uniform token drive:rotX:physics:type = "force"
+            float drive:rotY:physics:damping = 17.84501
+            float drive:rotY:physics:stiffness = 3102.9795
+            uniform token drive:rotY:physics:type = "force"
+            float drive:rotZ:physics:damping = 11.328868
+            float drive:rotZ:physics:stiffness = 1250.5996
+            uniform token drive:rotZ:physics:type = "force"
+            float drive:transX:physics:damping = 8103.1436
+            float drive:transX:physics:stiffness = 1763183
+            uniform token drive:transX:physics:type = "force"
+            float drive:transY:physics:damping = 5896.3374
+            float drive:transY:physics:stiffness = 933587.3
+            uniform token drive:transY:physics:type = "force"
+            float drive:transZ:physics:damping = 76485.72
+            float drive:transZ:physics:stiffness = 157090910
+            uniform token drive:transZ:physics:type = "force"
+            rel physics:body0 = </Robot/PedestalCarrier>
+            rel physics:body1 = </Robot/base_link>
+            bool physics:collisionEnabled = 0
+            uniform bool physics:excludeFromArticulation = 1
+            point3f physics:localPos0 = (0.00047156028, 9.313226e-10, -0.58)
+            point3f physics:localPos1 = (0.00047156028, 9.313226e-10, -0.58)
+        }
+    }
+
+    def Xform "PedestalCarrier" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.0021464229, -0.0016834735, -0.95114976)
+        float3 physics:diagonalInertia = (1.8261005, 4.4564624, 4.464639)
+        bool physics:kinematicEnabled = 1
+        float physics:mass = 50.748398
+        quatf physics:principalAxes = (0.22117856, 0.6835248, 0.22797622, -0.6571916)
+
+        def Xform "BaseCollisions" (
+            prepend references = @base_support.usdc@
+        )
+        {
+            over "Frame_26" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_194" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_195" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_196" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_197" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_198" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_199" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_200" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_201" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_202" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_203" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_204" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_205" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_206" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_207" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_208" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_209" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_210" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_211" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_212" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_213" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_214" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_215" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_216" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_217" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_218" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_219" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_220" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_221" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_222" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_223" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_224" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_225" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_226" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_227" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_228" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_229" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_230" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_231" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_232" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_233" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_234" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_235" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_236" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_237" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_238" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_239" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_240" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_241" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_242" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_243" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_244" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_245" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_246" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_247" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_248" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_249" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_250" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_251" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_252" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_253" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_254" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_255" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_256" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_257" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_258" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_259" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_260" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_261" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_262" (
+                active = false
+            )
+            {
+            }
+        }
+    }
+
+    over "base_link" (
+        prepend apiSchemas = ["PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.02297156, 0.015000001, -0.30499998)
+        float3 physics:diagonalInertia = (0.0055633066, 0.14554943, 0.14768916)
+        float physics:mass = 5.7059555
+        quatf physics:principalAxes = (-0.5, 0.5, 0.5, 0.5)
+
+        def Xform "BaseCollisions" (
+            prepend references = @base_support.usdc@
+        )
+        {
+            over "Frame_0" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_1" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_2" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_3" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_4" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_5" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_6" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_7" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_8" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_9" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_10" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_11" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_12" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_13" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_14" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_15" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_16" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_17" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_18" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_19" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_20" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_21" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_22" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_23" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_24" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_25" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_27" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_28" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_29" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_30" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_31" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_32" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_33" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_34" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_35" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_36" (
+                active = false
+            )
+            {
+            }
+
+            over "Tread_37" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_38" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_39" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_40" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_41" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_42" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_43" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_44" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_45" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_46" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_47" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_48" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_49" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_50" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_51" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_52" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_53" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_54" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_55" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_56" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_57" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_58" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_59" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_60" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_61" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_62" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_63" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_64" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_65" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_66" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_67" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_68" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_69" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_70" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_71" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_72" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_73" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_74" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_75" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_76" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_77" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_78" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_79" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_80" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_81" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_82" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_83" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_84" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_85" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_86" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_87" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_88" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_89" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_90" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_91" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_92" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_93" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_94" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_95" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_96" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_97" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_98" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_99" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_100" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_101" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_102" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_103" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_104" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_105" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_106" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_107" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_108" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_109" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_110" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_111" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_112" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_113" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_114" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_115" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_116" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_117" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_118" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_119" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_120" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_121" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_122" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_123" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_124" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_125" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_126" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_127" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_128" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_129" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_130" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_131" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_132" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_133" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_134" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_135" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_136" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_137" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_138" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_139" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_140" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_141" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_142" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_143" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_144" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_145" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_146" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_147" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_148" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_149" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_150" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_151" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_152" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_153" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_154" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_155" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_156" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_157" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_158" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_159" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_160" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_161" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_162" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_163" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_164" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_165" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_166" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_167" (
+                active = false
+            )
+            {
+            }
+
+            over "Tread_168" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_169" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_170" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_171" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_172" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_173" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_174" (
+                active = false
+            )
+            {
+            }
+
+            over "Tread_175" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_176" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_177" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_178" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_179" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_180" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_181" (
+                active = false
+            )
+            {
+            }
+
+            over "Tread_182" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_183" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_184" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_185" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_186" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_187" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_188" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_189" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_190" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_191" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_192" (
+                active = false
+            )
+            {
+            }
+
+            over "Frame_193" (
+                active = false
+            )
+            {
+            }
+        }
+    }
+
+    over "StaticPedestal" (
+        active = false
+    )
+    {
+    }
+}
+

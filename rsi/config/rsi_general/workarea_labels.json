@@ -1,0 +1,108 @@
+{
+  "W01": {
+    "plant": "R01-P08",
+    "title": "双果测径与间距",
+    "instruction": "测量画面左上果簇中两颗成熟番茄的直径和三维中心距。确认两颗均可达，保持双臂静止。",
+    "results": [
+      {
+        "goal": "zone",
+        "field": "diameter",
+        "reduce": "all",
+        "unit": "mm"
+      },
+      {
+        "goal": "zone",
+        "field": "spacing",
+        "reduce": "all",
+        "unit": "mm"
+      }
+    ]
+  },
+  "W02": {
+    "plant": "R02-P17",
+    "title": "下层果簇测距",
+    "instruction": "测量下层小窗口的光轴深度，再定位周围两颗可达成熟果并给出世界坐标高度。保持双臂静止。",
+    "results": [
+      {
+        "goal": "depth",
+        "field": "depth",
+        "reduce": "all",
+        "unit": "mm"
+      },
+      {
+        "goal": "ready",
+        "field": "z",
+        "reduce": "all",
+        "unit": "mm"
+      }
+    ]
+  },
+  "W03": {
+    "plant": "R01-P13",
+    "title": "上下果层定位",
+    "instruction": "在上、下两个窗口各定位一颗可达成熟果，分别报告世界坐标高度。保持双臂静止。",
+    "results": [
+      {
+        "goal": "a",
+        "field": "z",
+        "reduce": "all",
+        "unit": "mm"
+      },
+      {
+        "goal": "b",
+        "field": "z",
+        "reduce": "all",
+        "unit": "mm"
+      }
+    ]
+  },
+  "W04": {
+    "plant": "R03-P08",
+    "title": "低位无接触巡检",
+    "instruction": "定位下层成熟果，将手部参考点移至距果心 315 毫米处，再回到起点。全程不得接触果实。"
+  },
+  "W05": {
+    "plant": "R01-P08",
+    "title": "双点顺序巡检",
+    "instruction": "先靠近下窗果实至 270 毫米并返回，再靠近上窗另一颗至 350 毫米并返回。全程不得接触果实。"
+  },
+  "W06": {
+    "plant": "R03-P05",
+    "title": "果簇触检与撤回",
+    "instruction": "定位两颗可达成熟果，自选一颗保持有效接触后撤回。两颗都要留在枝上。"
+  },
+  "W07": {
+    "plant": "R03-P05",
+    "title": "触检前后深度复测",
+    "instruction": "先测量小窗深度，再接触大窗内的成熟果。待手部撤回后，复测同一小窗的深度，果实须留在枝上。",
+    "results": [
+      {
+        "goal": "before",
+        "field": "depth",
+        "reduce": "all",
+        "unit": "mm"
+      },
+      {
+        "goal": "after",
+        "field": "depth",
+        "reduce": "all",
+        "unit": "mm"
+      }
+    ]
+  },
+  "W08": {
+    "plant": "R03-P05",
+    "title": "标记果精准采收",
+    "instruction": "只采收窗口内场景标记的那颗成熟果。带果撤出，放入本工位收集篮并松手离开。"
+  },
+  "W09": {
+    "plant": "R03-P05",
+    "title": "空抓恢复采收",
+    "instruction": "从空抓扰动恢复，重新观测并定位窗口内成熟果，采收一颗并稳定放入收集篮。"
+  },
+  "W10": {
+    "plant": "R01-P13",
+    "title": "高位自主择手采收",
+    "instruction": "从上层窄窗选择一颗成熟果，自主择手采收，带果撤出并稳定放入收集篮。"
+  }
+}

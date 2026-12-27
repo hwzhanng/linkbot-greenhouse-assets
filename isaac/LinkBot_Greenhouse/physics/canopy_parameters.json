@@ -1,0 +1,46 @@
+{
+  "fruit_density_kg_m3": {
+    "Immature": 825,
+    "Mature green": 825,
+    "Breaker": 905,
+    "Turning": 985,
+    "Pink": 1002.5,
+    "Red": 1020,
+    "Deep red": 1020
+  },
+  "petiole_density_kg_m3": 1019.6,
+  "blade_density_kg_m3": 575.9,
+  "young_shoot_density_kg_m3": 960.5,
+  "blade_thickness_m": 0.00025,
+  "petiole_E_Pa": 148600000,
+  "shoot_E_Pa": 17000000,
+  "pedicel_E_Pa": 3815000,
+  "abscission_tensile_strength_Pa": 1441000,
+  "abscission_bending_strength_Pa": 4317000,
+  "abscission_diameter_unscaled_m": 0.00645,
+  "source_distal_tip_radius_m": 0.00185,
+  "damping_ratio": {
+    "Leaf": 0.2,
+    "Branch": 0.25,
+    "Pedicel": 0.22,
+    "Truss": 0.7
+  },
+  "contact_static_friction": 0.305,
+  "contact_dynamic_friction": 0.24,
+  "restitution": 0.04,
+  "contact_offset_m": 0.0005,
+  "rest_offset_m": 0,
+  "gravity_m_s2": 9.81,
+  "solver_position_iterations": 24,
+  "solver_velocity_iterations": 6,
+  "pedicel_rotation_limit_deg": 100,
+  "station_contact_static_friction": {
+    "metal": 0.249,
+    "rubber": 0.305,
+    "polymer": 0.28
+  },
+  "sliding_to_static_ratio": 0.8,
+  "flex_zone_diameters": 0.5,
+  "truss_lateral_limit_deg": 15,
+  "truss_collar_diameters": 1.0
+}

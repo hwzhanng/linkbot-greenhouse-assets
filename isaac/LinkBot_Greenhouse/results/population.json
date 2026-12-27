@@ -1,0 +1,10 @@
+{
+  "plants": 132,
+  "fruits": 2992,
+  "patches": 77792,
+  "max_sector_stiffness_relative_error": 9.667749423236671e-08,
+  "max_mass_error_kg": 4.384161644832574e-08,
+  "max_dry_pair_error": 1.495580017607523e-07,
+  "unique_dry_friction": 2991,
+  "unique_plate_stiffness": 2992
+}

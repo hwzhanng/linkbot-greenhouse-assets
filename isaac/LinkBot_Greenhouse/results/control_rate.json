@@ -1,0 +1,8 @@
+{
+  "max_errors": {
+    "fruit_poses": 0.0,
+    "joints": 0.0
+  },
+  "attached_equal": true,
+  "steps": 32
+}

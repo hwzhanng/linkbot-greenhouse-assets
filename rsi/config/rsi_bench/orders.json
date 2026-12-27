@@ -1,0 +1,145 @@
+{
+  "version": "greenhouse-6p4s-v1",
+  "design_sha256": "b94381b0b73c7d0688a6d96cdeb51506cbc6d9fc95074e3d19c7a78c4674214c",
+  "sensor_hz": 120,
+  "settle_s": 0.25,
+  "sorting_sha256": "0ebf3e7c9b2947812abb15497746c751fddc5661989399a399f67ed1f2d88239",
+  "grades": {
+    "G1": [
+      "Red",
+      "Deep red"
+    ],
+    "G2": [
+      "Breaker",
+      "Turning",
+      "Pink"
+    ],
+    "G3": [
+      "Immature",
+      "Mature green"
+    ]
+  },
+  "orders": [
+    {
+      "id": "P01",
+      "title": "单果补单",
+      "instruction": "补一颗成熟番茄到篮里，自己选果和手臂。",
+      "station": "R01-P13",
+      "reset_reference": "single/1160",
+      "type": "harvest",
+      "count": 1,
+      "limit_ticks": 3600
+    },
+    {
+      "id": "P02",
+      "title": "指定果取样",
+      "instruction": "把巡检员圈出的那颗成熟果单独采入样品篮。",
+      "station": "R03-P05",
+      "reset_reference": "specified/1",
+      "type": "marked",
+      "count": 1,
+      "limit_ticks": 3600
+    },
+    {
+      "id": "P03",
+      "title": "留样采收",
+      "instruction": "上穗挂牌果留在株上，采同穗另一颗成熟果入篮。",
+      "station": "R01-P08",
+      "reset_reference": "single/0",
+      "type": "reserve",
+      "count": 1,
+      "truss": "T02",
+      "protect": "T02_03",
+      "limit_ticks": 3600
+    },
+    {
+      "id": "P04",
+      "title": "连续采收",
+      "instruction": "这一单要两颗成熟果，连续装入同一个篮子。",
+      "station": "R02-P17",
+      "reset_reference": "double/1416",
+      "type": "successive",
+      "count": 2,
+      "limit_ticks": 7200
+    },
+    {
+      "id": "P05",
+      "title": "限区补货",
+      "instruction": "只收指定果区，最多两颗。不够就报实收和缺口，不得跨区补。",
+      "station": "R05-P04",
+      "reset_reference": "quota/528",
+      "type": "quota",
+      "count": 2,
+      "limit_ticks": 7200
+    },
+    {
+      "id": "P06",
+      "title": "分穗抽样",
+      "instruction": "上穗和下穗各取一颗成熟果，送入样品篮。",
+      "station": "R01-P08",
+      "reset_reference": "double/8",
+      "type": "stratified",
+      "count": 2,
+      "trusses": [
+        "T02",
+        "T01"
+      ],
+      "limit_ticks": 7200
+    },
+    {
+      "id": "S01",
+      "title": "来料挑选",
+      "instruction": "从混装来料盘挑出两颗红熟果，送上检查垫待检。",
+      "station": "TS-01",
+      "reset_reference": "TS-01/A",
+      "type": "select",
+      "count": 2,
+      "source": "infeed",
+      "dest": "mat",
+      "grades": {
+        "G1": 2
+      },
+      "limit_ticks": 10800
+    },
+    {
+      "id": "S02",
+      "title": "三档分级",
+      "instruction": "把检查垫上的一批番茄分入红熟、转色、青果三个筐，清空检查垫。",
+      "station": "TS-01",
+      "reset_reference": "TS-01/B",
+      "type": "grade",
+      "count": 3,
+      "source": "mat",
+      "limit_ticks": 10800
+    },
+    {
+      "id": "S03",
+      "title": "错筐返工",
+      "instruction": "查出红熟筐和转色筐里放错的果实，放回正确的筐。",
+      "station": "TS-01",
+      "reset_reference": "TS-01/B",
+      "type": "repair",
+      "count": 2,
+      "bins": [
+        "G1",
+        "G2"
+      ],
+      "limit_ticks": 10800
+    },
+    {
+      "id": "S04",
+      "title": "按单配货",
+      "instruction": "从成品筐配两颗红熟果和一颗转色果，集中放在检查垫等候交接。",
+      "station": "TS-01",
+      "reset_reference": "TS-01/B",
+      "type": "pack",
+      "count": 3,
+      "dest": "mat",
+      "grades": {
+        "G1": 2,
+        "G2": 1
+      },
+      "limit_ticks": 10800
+    }
+  ]
+}

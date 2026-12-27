@@ -1,0 +1,40 @@
+{
+  "source_commit": "be70bb422e9b6587c41fd0f3ed64cba85c5f9f39",
+  "platform": "Isaac Sim 5.1.0 / Isaac Lab 2.3.2, CPU PhysX TGS",
+  "units": {
+    "distance": "m",
+    "mass": "kg",
+    "rotary_control": "rad",
+    "force": "N",
+    "torque": "N m"
+  },
+  "estimated_assembly_mass_kg": 70,
+  "robot_rigid_links": 69,
+  "robot_dof": 66,
+  "active_controls": 46,
+  "native_colliders_in_composition": 164524,
+  "inputs_sha256": {
+    "robot/LinkBot_Tomato.usdc": "4b4427395d44bd4ff6256776f33defa1c3e5b68c613cd88fab1426255e8e97b4",
+    "robot/free_robot.usda": "3eeeb9f8498c8fb3a4a9d8aa304fd65d49ea63ce7d5f28d4bcf888ed4aa7f3bb",
+    "robot/compliant_mast.usda": "6dd8ec53984da3a58e452911914a685f1671561483ddeb4fbb99392caff2a2c2",
+    "robot/base_support.usdc": "89142bf8ad6e53d299558713b355c314c0c37627d992de123c4f586b5565d4ff",
+    "robot/standalone.usda": "4852cdbe671f1968b88fa1ff7bd11359cecbc881e9196f5665d4631830dd9631",
+    "robot/parameters.json": "c022f572cb47ebad8754752d55c63d0c6f26fe4b18352a03bd77cc8f928be002",
+    "physics/scenes/greenhouse_hand.usda": "dfc10ecef67c825eb38073ca6f99d6fb1a8ae79820c68198af5aeba3f778863e",
+    "physics/scenes/harvest_contact.usdc": "adf64033f0ff502fe319fe64e0b5563f7994b567ecf955a268dbe61f49dfcfa0",
+    "physics/fruit_elasticity.json": "48beddcb91a5cd188c9359071ac289c48bfd79126649876de5507092e612d76e",
+    "physics/harvest_parameters.json": "182d0764fd3718dac4e006f3cbdc6f8f818c131ef97c94fcd8473ff69571956f",
+    "physics/substrate.py": "8367656be77ece848821a75841bf956603ad9ccc361b925641f58e1729f2b749",
+    "physics/hand_greenhouse.py": "43206a797466d5e758fbc2f7e1aa6d79a362b7fa8b665b032c757c884f375cd3",
+    "physics/canopy_fracture.py": "8e2e7676d8006387f106540af9cfb2cb23132c4eeb8cf8ffc570b98d8384c8b4",
+    "physics/crop_recontact.py": "254155836247159f0cfe6e709b969c95a1e629c5c183ee7a7d8964abc2a67f30",
+    "physics/fruit_history.py": "2d73a9f5e441630bba1482694400f20e13a9e826c3038be30a3f3a91607a7393",
+    "physics/fruit_contact.py": "81f86b7f4b1526285346d63424dcd7db47d2755ed197eb4ed4a40253e905f24c",
+    "physics/harvest_context.py": "f7da62f3f72675eed672f3c1386d0bbe20444274066d6c09f300aa2ba1a7d3e7",
+    "physics/stem_response.py": "b095649def4a357ab350254444c12defbe3c45fef1e30669a9a45dae1be371da",
+    "robot/workcell.py": "bfec621b01dd5675589c870f943208f7498cf0f89ba4bd430ceb02e20cb53347",
+    "robot/greenhouse_robot.py": "5e8057d97b26f6f3cd12b9d4ae5f2de2f7e5605cb6feaee07fa8dcab65f0bbc6",
+    "robot/robot.py": "080b7c97b22936accb63610ef7001ebd661dd22deaf256f2152cbed3d798e1da"
+  },
+  "candidate_scope": "Three contact runtime modules updated. Parent acceptance files describe the parent release."
+}
