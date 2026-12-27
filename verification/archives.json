@@ -1,0 +1,75 @@
+{
+  "source/农业机器人/LinkAgent_番茄温室资产与预览.zip": {
+    "size": 147747059,
+    "sha256": "b6cd759a970337b3f17e3e946c26a8fb72eb51760aaf53bb2df3cca862cc1e70",
+    "files": 11
+  },
+  "robot_assets/LinkBot_Greenhouse_GPU.zip": {
+    "size": 415086000,
+    "sha256": "c4321fb7c25b465821ae847875d37ac74e3f756a5fa71aed8f1ee5139b0c7683",
+    "files": 364,
+    "manifest_inputs": 21,
+    "manifest_differences": [
+      "physics/hand_greenhouse.py",
+      "physics/canopy_fracture.py",
+      "physics/fruit_history.py",
+      "physics/harvest_context.py",
+      "robot/robot.py"
+    ]
+  },
+  "robot_assets/LinkBot_Greenhouse_GPU_20261203.zip": {
+    "size": 415086014,
+    "sha256": "b30344ec5f0ae488e2dd2cf0f0932d44f5a29e96fb96a0297b8fc7c1a059a834",
+    "files": 364,
+    "manifest_inputs": 21,
+    "manifest_differences": [
+      "physics/hand_greenhouse.py",
+      "physics/canopy_fracture.py",
+      "physics/fruit_history.py",
+      "physics/harvest_context.py",
+      "robot/robot.py"
+    ]
+  },
+  "robot_assets/LinkBot_Greenhouse_GPU_20261203b.zip": {
+    "size": 415086023,
+    "sha256": "280caf19942f2ea9f533fe793a2e16fb9bdddd333c65fcc2e84985348bffd9d4",
+    "files": 364,
+    "manifest_inputs": 21,
+    "manifest_differences": [
+      "physics/hand_greenhouse.py",
+      "physics/canopy_fracture.py",
+      "physics/fruit_history.py",
+      "physics/harvest_context.py",
+      "robot/robot.py"
+    ]
+  },
+  "robot_assets/LinkBot_Greenhouse_GPU_ContactCandidate_20261203.zip": {
+    "size": 410988631,
+    "sha256": "15bed247f2512f889acb76959140c29f2dde68e224b6273e733b38c1fe058d66",
+    "files": 364,
+    "manifest_inputs": 21,
+    "manifest_differences": []
+  },
+  "robot_assets/LinkBot_Greenhouse_Physics_Validated.zip": {
+    "size": 407768434,
+    "sha256": "f130df79a3ff8e46a7b8ad94d83f4de0431a505c946b2f0e18fd48fc0a8ebb5d",
+    "files": 362,
+    "manifest_inputs": 21,
+    "manifest_differences": []
+  },
+  "robot_assets/LinkBot_Isaac_reproduction.zip": {
+    "size": 899022703,
+    "sha256": "f8c0951e28ab292d91adea50ddf8ecb066c2b63f1130bec94737514f972633e3",
+    "files": 769
+  },
+  "robot_assets/LinkBot_LKLS73_L20.zip": {
+    "size": 36685850,
+    "sha256": "935c1f347f2ba69a969865bc101dd3d0f9a5ea1dba31136fd53d6ea51fc52a63",
+    "files": 24
+  },
+  "robot_assets/LinkBot_LKLS73_L20_70kg_estimate.zip": {
+    "size": 38174568,
+    "sha256": "2daf9032b4c34e57356d627f9ae0476e878d3dcc3d952cd68e469b7cf9d89667",
+    "files": 31
+  }
+}
