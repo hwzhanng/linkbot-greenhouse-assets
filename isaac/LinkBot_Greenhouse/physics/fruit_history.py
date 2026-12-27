@@ -50,13 +50,15 @@ class FruitHistory:
             spring.append(P.DriveAPI(j.GetPrim(), "transX").GetStiffnessAttr().Get())
             stages.append(TISSUE[records[key]["maturity"]])
 
+        self.view_device = cores.get_transforms().device
+        compute_device = torch.device(sim.cfg.device)
         def tensor(x):
             return torch.as_tensor(
-                np.asarray(x), dtype=torch.float32, device=cores.get_transforms().device
+                np.asarray(x), dtype=torch.float32, device=compute_device
             )
 
         self.owner = torch.tensor(
-            ids, dtype=torch.long, device=cores.get_transforms().device
+            ids, dtype=torch.long, device=compute_device
         )
         self.offset = tensor(reference)
         self.axis = tensor(axes)
@@ -65,11 +67,11 @@ class FruitHistory:
         self.fraction, self.tau, self.yield_strain = tensor(stages).T
         self.delay = torch.zeros_like(self.k)
         self.set_m = torch.zeros_like(self.k)
-        self.com = cores.get_coms()[:, :3].clone()
+        self.com = cores.get_coms()[:, :3].to(self.k.device).clone()
         self.core_ids = torch.arange(
-            len(names), dtype=torch.int32, device=self.k.device
+            len(names), dtype=torch.int32, device=self.view_device
         )
-        self.patch_ids = torch.arange(len(ids), dtype=torch.int32, device=self.k.device)
+        self.patch_ids = torch.arange(len(ids), dtype=torch.int32, device=self.view_device)
         self._decay_dt = None
 
     def response(self, compression, dt):
@@ -87,8 +89,8 @@ class FruitHistory:
         return -self.k * (self.fraction * self.delay + self.set_m)
 
     def step(self, dt):
-        core = self.cores.get_transforms()
-        pp = self.patches.get_transforms()[:, :3]
+        core = self.cores.get_transforms().to(self.k.device)
+        pp = self.patches.get_transforms()[:, :3].to(self.k.device)
         q = core[self.owner, 3:]
         axis = rotate(q, self.axis)
         neutral = core[self.owner, :3] + rotate(q, self.offset)
@@ -101,8 +103,8 @@ class FruitHistory:
         cf.index_add_(0, self.owner, -force)
         ct.index_add_(0, self.owner, torch.linalg.cross(pp - com[self.owner], -force))
         self.patches.apply_forces_and_torques_at_position(
-            force.contiguous(), None, None, self.patch_ids, True
+            force.contiguous().to(self.view_device), None, None, self.patch_ids, True
         )
         self.cores.apply_forces_and_torques_at_position(
-            cf, ct, None, self.core_ids, True
+            cf.to(self.view_device), ct.to(self.view_device), None, self.core_ids, True
         )

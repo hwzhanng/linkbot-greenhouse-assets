@@ -140,7 +140,7 @@ def baked_visual_data(stage, asset, fruit_ids):
 
 
 class CanopyInteraction:
-    """Run once per physics step of a CPU Isaac Lab SimulationContext, after its reset."""
+    """Run once per physics step of an Isaac Lab SimulationContext, after its reset."""
 
     def __init__(self, sim, asset="/World/Crop"):
         self.sim = sim
@@ -190,15 +190,13 @@ class CanopyInteraction:
             for kind in ("Fruit", "Truss", "Pedicel", "Branch", "Leaf")
         }
         device = views["Fruit"].get_transforms().device
-        if device.type != "cpu":
-            raise ValueError("The whole-canopy contact callback requires CPU PhysX.")
         records = read("build/canopy_organs.json")
         values = read("build/canopy_physics_values.json")
         active = shell_paths(
             asset, (path.rsplit("/", 1)[-1] for path in views["Fruit"].prim_paths)
         )
         self.fracture = CanopyFracture(
-            sim.stage, context, views["Fruit"], views["Truss"], records, values
+            sim.stage, context, views["Fruit"], views["Truss"], records, values, compute_device=sim.cfg.device
         )
         self.flexure = TrussFlexure(
             sim.stage,

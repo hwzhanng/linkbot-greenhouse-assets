@@ -13,11 +13,12 @@ def rotate(q, v):
 
 
 class CanopyFracture:
-    def __init__(self, stage, context, fruit, truss, records, values):
+    def __init__(self, stage, context, fruit, truss, records, values, compute_device=None):
         self.stage, self.context, self.fruit, self.truss = stage, context, fruit, truss
         self.keys = [p.rsplit("/", 1)[-1] for p in fruit.prim_paths]
         tk = {p.rsplit("/", 1)[-1]: i for i, p in enumerate(truss.prim_paths)}
-        device = fruit.get_transforms().device
+        self.view_device = fruit.get_transforms().device
+        device = compute_device or self.view_device
         ped = ["P_" + k[2:] for k in self.keys]
         self.truss_ids = torch.tensor(
             [tk[records[k]["parent"]] for k in ped], device=device
@@ -82,7 +83,7 @@ class CanopyFracture:
         self.kt = self.torque_limit / tensor(
             np.deg2rad([MODEL["torsion_reference_deg"][s] for s in maturity])
         )
-        self.rows = torch.arange(len(ped), dtype=torch.int32, device=device)
+        self.rows = torch.arange(len(ped), dtype=torch.int32, device=self.view_device)
         self.angles = tensor(MODEL["twist_degree"])
         self.forces = tensor(MODEL["tensile_N"])
         self.prev = torch.zeros_like(self.k)
@@ -96,8 +97,8 @@ class CanopyFracture:
             self.active[idx] = False
 
     def update(self, support=None, dt=None):
-        fp = self.fruit.get_transforms()
-        tp = self.truss.get_transforms()[self.truss_ids]
+        fp = self.fruit.get_transforms().to(self.active.device)
+        tp = self.truss.get_transforms().to(self.active.device)[self.truss_ids]
         fq = fp[:, 3:]
         tq = tp[:, 3:]
         # Conjugate(truss) * fruit, resolved about the unloaded material tangent.
@@ -159,7 +160,7 @@ class CanopyFracture:
             changes.append((name, float(moment[i]), float(angle[i])))
         reaction = rotate(tq, self.tangent) * (torsion * self.active)[:, None]
         self.fruit.apply_forces_and_torques_at_position(
-            None, -reaction.contiguous(), None, self.rows, True
+            None, (-reaction).contiguous().to(self.view_device), None, self.rows, True
         )
         if support is not None:
             impulse = (dt * reaction).cpu().numpy()

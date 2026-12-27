@@ -1,8 +1,8 @@
 {
-  "tag": "isaac-physics-validated",
-  "description": "全棚 CPU 物理验收版",
-  "archive": "robot_assets/LinkBot_Greenhouse_Physics_Validated.zip",
-  "sha256": "f130df79a3ff8e46a7b8ad94d83f4de0431a505c946b2f0e18fd48fc0a8ebb5d",
-  "bytes": 407768434,
-  "members": 362
+  "tag": "isaac-gpu",
+  "description": "全棚 GPU 初版",
+  "archive": "robot_assets/LinkBot_Greenhouse_GPU.zip",
+  "sha256": "c4321fb7c25b465821ae847875d37ac74e3f756a5fa71aed8f1ee5139b0c7683",
+  "bytes": 415086000,
+  "members": 364
 }

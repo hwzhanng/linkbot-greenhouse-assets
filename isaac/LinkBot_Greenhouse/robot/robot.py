@@ -12,11 +12,13 @@ ACTIVE = tuple(k for k, v in PARAMETERS["joints"].items() if v["mimic"] is None)
 
 
 def spawn(stage, path="/World/Robot", position=(0.0, 0.0, 0.0), yaw_degrees=0.0):
+    gpu = os.environ.get("LINKBOT_PHYSICS_DEVICE", "cpu").startswith("cuda")
+    file_name = "LinkBot_GPU.usdc" if gpu else "LinkBot_Tomato.usdc"
     root = UsdGeom.Xform.Define(stage, path)
     root.GetPrim().GetReferences().AddReference(
         str(
             Path(
-                os.environ.get("LINKBOT_ASSET", HERE / "LinkBot_Tomato.usdc")
+                os.environ.get("LINKBOT_ASSET", HERE / file_name)
             ).resolve()
         )
     )
