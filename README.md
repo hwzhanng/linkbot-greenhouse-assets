@@ -16,6 +16,29 @@
 | 查看机器人 | [standalone.usda](isaac/LinkBot_Greenhouse/robot/standalone.usda) · [CPU/GPU 模型及参数](isaac/LinkBot_Greenhouse/robot/) | 双臂双手本体、关节、安装、支撑及摩擦参数 |
 | 接入当前农业 RSI | [原始 ContactCandidate 包](robot_assets/LinkBot_Greenhouse_GPU_ContactCandidate_20261203.zip) · [工位索引](rsi/layouts.json) | 6 个采摘订单、4 个分拣订单使用的场景与复位配置 |
 
+## 版本索引
+
+所有版本均已纳入 `main` 历史。点击标签可浏览对应交付快照。每个标签根目录的 `VERSION.json` 记录原包路径、字节数和 SHA-256。五个 Isaac 温室版本使用相同的展开目录，便于直接比较 [CPU 到现用版的变动](https://github.com/hwzhanng/linkbot-greenhouse-assets/compare/isaac-physics-validated...isaac-gpu-contact-candidate-20261203)。
+
+| Git 标签 | 内容 | 原始发布包 |
+| --- | --- | --- |
+| [isaac-gpu-contact-candidate-20261203](https://github.com/hwzhanng/linkbot-greenhouse-assets/tree/isaac-gpu-contact-candidate-20261203) | 现用 GPU 接触版 | [LinkBot_Greenhouse_GPU_ContactCandidate_20261203.zip](robot_assets/LinkBot_Greenhouse_GPU_ContactCandidate_20261203.zip) |
+| [isaac-gpu-20261203b](https://github.com/hwzhanng/linkbot-greenhouse-assets/tree/isaac-gpu-20261203b) | GPU 更新版 20261203b | [LinkBot_Greenhouse_GPU_20261203b.zip](robot_assets/LinkBot_Greenhouse_GPU_20261203b.zip) |
+| [isaac-gpu-20261203](https://github.com/hwzhanng/linkbot-greenhouse-assets/tree/isaac-gpu-20261203) | GPU 视觉更新版 | [LinkBot_Greenhouse_GPU_20261203.zip](robot_assets/LinkBot_Greenhouse_GPU_20261203.zip) |
+| [isaac-gpu](https://github.com/hwzhanng/linkbot-greenhouse-assets/tree/isaac-gpu) | 全棚 GPU 初版 | [LinkBot_Greenhouse_GPU.zip](robot_assets/LinkBot_Greenhouse_GPU.zip) |
+| [isaac-physics-validated](https://github.com/hwzhanng/linkbot-greenhouse-assets/tree/isaac-physics-validated) | 全棚 CPU 物理验收版 | [LinkBot_Greenhouse_Physics_Validated.zip](robot_assets/LinkBot_Greenhouse_Physics_Validated.zip) |
+| [robot-lkls73-l20-70kg-estimate](https://github.com/hwzhanng/linkbot-greenhouse-assets/tree/robot-lkls73-l20-70kg-estimate) | 70 kg 估计配重版 | [LinkBot_LKLS73_L20_70kg_estimate.zip](robot_assets/LinkBot_LKLS73_L20_70kg_estimate.zip) |
+| [robot-isaac-reproduction](https://github.com/hwzhanng/linkbot-greenhouse-assets/tree/robot-isaac-reproduction) | 机器人与原始 Isaac 资产复现包 | [LinkBot_Isaac_reproduction.zip](robot_assets/LinkBot_Isaac_reproduction.zip) |
+| [robot-lkls73-l20](https://github.com/hwzhanng/linkbot-greenhouse-assets/tree/robot-lkls73-l20) | 双臂双手动力学原包 | [LinkBot_LKLS73_L20.zip](robot_assets/LinkBot_LKLS73_L20.zip) |
+| [blender-20261121](https://github.com/hwzhanng/linkbot-greenhouse-assets/tree/blender-20261121) | Blender 全棚、分离工程、素材与原始交付包 | [LinkAgent_番茄温室资产与预览.zip](source/农业机器人/LinkAgent_番茄温室资产与预览.zip) |
+
+只需要某一版时，直接指定标签进行浅克隆。
+
+```bash
+git lfs install
+git clone --depth 1 --branch isaac-gpu-contact-candidate-20261203 https://github.com/hwzhanng/linkbot-greenhouse-assets.git greenhouse-contact
+```
+
 ## 下载
 
 大文件使用 **Git LFS**。建议用 Git 克隆，网页的 Download ZIP 可能只包含指针。全量资产检出约 7.50 GB，另需 Git 和 LFS 缓存空间。
