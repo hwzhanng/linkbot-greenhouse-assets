@@ -1,0 +1,82 @@
+{
+  "blender": "5.2.1 LTS",
+  "files": [
+    {
+      "path": "source/农业机器人/LinkAgent_Tomato_Greenhouse.blend",
+      "scenes": {
+        "01 | Greenhouse": 15047,
+        "02 | Single vine": 147,
+        "03 | Picking workspace": 15047,
+        "04 | Sorting workstation": 328,
+        "05 | Harvest and sorting": 15050
+      },
+      "meshes": 5289,
+      "objects": 15203,
+      "file_images": 20,
+      "packed_images": 20,
+      "linked_files": 0,
+      "missing_images": [],
+      "missing_libraries": [],
+      "plants": 132,
+      "fruit_bodies": 2992,
+      "distinct_fruit_ids": 2992
+    },
+    {
+      "path": "source/农业机器人/assets/LA-017_Tomato_Plant.blend",
+      "scenes": {
+        "02 | Single vine": 147
+      },
+      "meshes": 136,
+      "objects": 147,
+      "file_images": 8,
+      "packed_images": 8,
+      "linked_files": 0,
+      "missing_images": [],
+      "missing_libraries": []
+    },
+    {
+      "path": "source/农业机器人/assets/Tomato_Fruit_Library.blend",
+      "scenes": {
+        "Fruit | ripening series": 33
+      },
+      "meshes": 29,
+      "objects": 33,
+      "file_images": 0,
+      "packed_images": 0,
+      "linked_files": 0,
+      "missing_images": [],
+      "missing_libraries": []
+    },
+    {
+      "path": "source/农业机器人/assets/Tomato_Sorting_Workstation.blend",
+      "scenes": {
+        "04 | Sorting workstation": 328
+      },
+      "meshes": 210,
+      "objects": 328,
+      "file_images": 1,
+      "packed_images": 1,
+      "linked_files": 0,
+      "missing_images": [],
+      "missing_libraries": []
+    },
+    {
+      "path": "source/农业机器人/.build/pre-sorting-master.blend",
+      "scenes": {
+        "01 | Greenhouse": 14664,
+        "02 | Single vine": 147,
+        "03 | Picking workspace": 14664
+      },
+      "meshes": 5022,
+      "objects": 14811,
+      "file_images": 19,
+      "packed_images": 19,
+      "linked_files": 0,
+      "missing_images": [],
+      "missing_libraries": [],
+      "plants": 132,
+      "fruit_bodies": 2992,
+      "distinct_fruit_ids": 2992
+    }
+  ]
+}
