@@ -1,0 +1,85 @@
+{
+  "asset_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870",
+  "solver": "1",
+  "site": "R02-P03",
+  "fruit_count": 27,
+  "target": "F_R02_P03_T02_02",
+  "id": "R02-P03/T02.02",
+  "hz": 960,
+  "steps": 5568,
+  "filtered_control": false,
+  "tactile_force_control": false,
+  "tactile_sphere_tracking": true,
+  "fruit_contact_stiffness_N_m": 0.0,
+  "force_retreat_at_s": null,
+  "measured_detection": {
+    "center": [
+      -2.248835229572063,
+      -4.443473075404175,
+      1.1695015816218723
+    ],
+    "radius": 0.03797695352401232,
+    "uv": [
+      220.15731879376892,
+      41.6223435850726
+    ],
+    "radius_px": 36.901774114748214,
+    "hue": 3.0,
+    "saturation": 241.0,
+    "visible_red": 0.3398784478728378,
+    "foreground_occlusion": 0.6012155212716223,
+    "eye": [
+      -2.78,
+      -4.6400000000000015,
+      0.9709999999999999
+    ],
+    "score": 0.26847218312111
+  },
+  "detached_at_s": 3.6166666666666667,
+  "fractures": {
+    "AZ_R02_P03_T02_02": {
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.00036058714613318443,
+      "relative_twist_deg": 8.364317893981934,
+      "tension_N": 12.538214683532715,
+      "limit_N": 12.384576797485352
+    }
+  },
+  "ground_contacts": [
+    "/World/Crop/Context/Drain_trough___rolled_lips_001/Bent_sheet_001",
+    "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface"
+  ],
+  "actor_impulses_Ns": {
+    "P_R02_P03_T02_04": 2.2078290481282568,
+    "T_R02_P03_T02": 0.4862170082952489,
+    "F_R02_P03_T02_04": 4.458378568666387,
+    "F_R02_P03_T02_02": 19.071330251590283,
+    "F_R02_P03_T02_01": 0.11565364834931927,
+    "F_R02_P03_T02_03": 0.09806336772259351,
+    "F_R02_P03_T02_06": 1.2690411676879507
+  },
+  "target_surface_torque_impulse_Nms": 0.7931655482276755,
+  "rearmed": 6,
+  "first_fruit_xyz": [
+    -2.243077278137207,
+    -4.43914270401001,
+    1.1635650396347046
+  ],
+  "last_fruit_xyz": [
+    -1.206797480583191,
+    -3.906589984893799,
+    0.0387522354722023
+  ],
+  "peak_target_displacement_mm": 1624.2541074752808,
+  "physics_steps_s": 6.801231534761792,
+  "physics_p95_ms": 167.64870305050863,
+  "memory_start": {
+    "rss_max_MiB": 5165.265625,
+    "process_gpu": "655"
+  },
+  "memory_end": {
+    "rss_max_MiB": 5278.94921875,
+    "process_gpu": "655"
+  },
+  "contact_rows": 6227
+}

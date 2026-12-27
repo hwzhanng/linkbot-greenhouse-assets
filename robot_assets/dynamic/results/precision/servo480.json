@@ -1,0 +1,38 @@
+[
+  {
+    "joint": "L1_Joint",
+    "limit_Nm": 80.0,
+    "peak_speed_rad_s": 1.4998208284378052,
+    "max_drive_estimate_Nm": 64.42426300048828,
+    "saturation_s": 0.0,
+    "net_actuator_work_J": 4.558912150065104,
+    "error_rms_rad": 0.040033597499132156
+  },
+  {
+    "joint": "R4_Joint",
+    "limit_Nm": 36.0,
+    "peak_speed_rad_s": 1.4990805387496948,
+    "max_drive_estimate_Nm": 30.821443557739258,
+    "saturation_s": 0.0,
+    "net_actuator_work_J": 2.5202728271484376,
+    "error_rms_rad": 0.03885344788432121
+  },
+  {
+    "joint": "left_hand_index_joint1",
+    "limit_Nm": 0.6000000238418579,
+    "peak_speed_rad_s": 3.152101993560791,
+    "max_drive_estimate_Nm": 0.6000000238418579,
+    "saturation_s": 0.0125,
+    "net_actuator_work_J": 0.08898589611053467,
+    "error_rms_rad": 0.023552849888801575
+  },
+  {
+    "joint": "right_hand_index_joint1",
+    "limit_Nm": 0.6000000238418579,
+    "peak_speed_rad_s": 3.152099132537842,
+    "max_drive_estimate_Nm": 0.6000000238418579,
+    "saturation_s": 0.010416666666666666,
+    "net_actuator_work_J": 0.08944799900054931,
+    "error_rms_rad": 0.022809285670518875
+  }
+]

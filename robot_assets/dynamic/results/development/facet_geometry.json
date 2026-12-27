@@ -1,0 +1,932 @@
+{
+  "base_link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 408,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.00011920928955078125,
+      "max_mm": 0.0001341104507446289
+    }
+  },
+  "L1_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 696,
+      "miss": 0,
+      "extra": 6,
+      "p95_mm": 3.100185189396143,
+      "max_mm": 59.820350259542465
+    }
+  },
+  "L2_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 652,
+      "miss": 0,
+      "extra": 10,
+      "p95_mm": 2.4235025048255876,
+      "max_mm": 74.23297129571438
+    }
+  },
+  "L3_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 746,
+      "miss": 0,
+      "extra": 2,
+      "p95_mm": 2.0422926172614098,
+      "max_mm": 193.6946175992489
+    }
+  },
+  "L4_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 574,
+      "miss": 0,
+      "extra": 12,
+      "p95_mm": 2.0258326083421823,
+      "max_mm": 60.00000052154064
+    }
+  },
+  "L5_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 648,
+      "miss": 0,
+      "extra": 10,
+      "p95_mm": 2.54608858376741,
+      "max_mm": 48.171620815992355
+    }
+  },
+  "L6_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 766,
+      "miss": 0,
+      "extra": 4,
+      "p95_mm": 2.5000846944749355,
+      "max_mm": 75.37746988236904
+    }
+  },
+  "L7_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 546,
+      "miss": 0,
+      "extra": 26,
+      "p95_mm": 0.3504334017634392,
+      "max_mm": 8.854581043124199
+    }
+  },
+  "L8_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 588,
+      "miss": 0,
+      "extra": 100,
+      "p95_mm": 0.0021029263734817505,
+      "max_mm": 0.003896653652191162
+    }
+  },
+  "R1_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 690,
+      "miss": 0,
+      "extra": 8,
+      "p95_mm": 3.0000384896993637,
+      "max_mm": 60.00066176056862
+    }
+  },
+  "R2_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 646,
+      "miss": 0,
+      "extra": 12,
+      "p95_mm": 2.376377582550049,
+      "max_mm": 74.2456316947937
+    }
+  },
+  "R3_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 752,
+      "miss": 0,
+      "extra": 2,
+      "p95_mm": 3.9112408645451024,
+      "max_mm": 135.15588454902172
+    }
+  },
+  "R4_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 576,
+      "miss": 0,
+      "extra": 10,
+      "p95_mm": 1.8868478946387768,
+      "max_mm": 20.8633691072464
+    }
+  },
+  "R5_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 648,
+      "miss": 0,
+      "extra": 10,
+      "p95_mm": 2.693501021713017,
+      "max_mm": 43.499983847141266
+    }
+  },
+  "R6_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 758,
+      "miss": 0,
+      "extra": 6,
+      "p95_mm": 2.1995229646563503,
+      "max_mm": 76.21624134480953
+    }
+  },
+  "R7_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 536,
+      "miss": 0,
+      "extra": 26,
+      "p95_mm": 0.3595692105591297,
+      "max_mm": 8.854329586029053
+    }
+  },
+  "R8_Link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 588,
+      "miss": 0,
+      "extra": 106,
+      "p95_mm": 0.004718080163002014,
+      "max_mm": 0.00926293432712555
+    }
+  },
+  "right_hand_base_link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 602,
+      "miss": 0,
+      "extra": 2,
+      "p95_mm": 0.941651128232479,
+      "max_mm": 65.68652763962746
+    }
+  },
+  "right_hand_thumb_link0": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 554,
+      "miss": 0,
+      "extra": 8,
+      "p95_mm": 2.4999989196658134,
+      "max_mm": 32.85787254571915
+    }
+  },
+  "right_hand_thumb_link1": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 534,
+      "miss": 0,
+      "extra": 26,
+      "p95_mm": 4.495581425726412,
+      "max_mm": 26.914600282907486
+    }
+  },
+  "right_hand_thumb_link2": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 738,
+      "miss": 0,
+      "extra": 4,
+      "p95_mm": 1.5731297433376303,
+      "max_mm": 50.98024196922779
+    }
+  },
+  "right_hand_thumb_link3": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 648,
+      "miss": 20,
+      "extra": 18,
+      "p95_mm": 4.0787840262055335,
+      "max_mm": 18.419375643134117
+    }
+  },
+  "right_hand_thumb_link4": {
+    "pad_center_ray": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.0452570617198943,
+      "max_mm": 0.1915767788887024
+    },
+    "pad_center_sweep": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 11.764360591769217,
+      "max_mm": 12.113586068153381
+    },
+    "pad_edge_ray": {
+      "rays": 508,
+      "common": 401,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.45750290155410767,
+      "max_mm": 8.026188239455223
+    },
+    "pad_edge_sweep": {
+      "rays": 508,
+      "common": 250,
+      "miss": 0,
+      "extra": 239,
+      "p95_mm": 10.612523648887871,
+      "max_mm": 12.773659080266953
+    },
+    "whole_ray": {
+      "rays": 864,
+      "common": 674,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.236713793128729,
+      "max_mm": 4.374206066131592
+    }
+  },
+  "right_hand_index_link0": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 518,
+      "miss": 16,
+      "extra": 12,
+      "p95_mm": 1.5959408134221966,
+      "max_mm": 10.366944596171379
+    }
+  },
+  "right_hand_index_link1": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 666,
+      "miss": 0,
+      "extra": 30,
+      "p95_mm": 2.048130612820387,
+      "max_mm": 33.29647704958916
+    }
+  },
+  "right_hand_index_link2": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 576,
+      "miss": 8,
+      "extra": 26,
+      "p95_mm": 2.1691247820854187,
+      "max_mm": 13.290468603372574
+    }
+  },
+  "right_hand_index_link3": {
+    "pad_center_ray": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.23449398577213282,
+      "max_mm": 0.2623051404953003
+    },
+    "pad_center_sweep": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 11.150901764631271,
+      "max_mm": 11.274667456746101
+    },
+    "pad_edge_ray": {
+      "rays": 508,
+      "common": 405,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.03931298851966858,
+      "max_mm": 3.2668188214302063
+    },
+    "pad_edge_sweep": {
+      "rays": 508,
+      "common": 357,
+      "miss": 0,
+      "extra": 128,
+      "p95_mm": 11.370053514838219,
+      "max_mm": 12.353204190731049
+    },
+    "whole_ray": {
+      "rays": 864,
+      "common": 694,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.1318572089076044,
+      "max_mm": 8.619925007224083
+    }
+  },
+  "right_hand_middle_link0": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 518,
+      "miss": 16,
+      "extra": 22,
+      "p95_mm": 1.477616187185048,
+      "max_mm": 12.636231258511543
+    }
+  },
+  "right_hand_middle_link1": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 666,
+      "miss": 0,
+      "extra": 30,
+      "p95_mm": 2.047986723482609,
+      "max_mm": 33.29651430249214
+    }
+  },
+  "right_hand_middle_link2": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 576,
+      "miss": 8,
+      "extra": 34,
+      "p95_mm": 2.4365619756281376,
+      "max_mm": 11.741792783141136
+    }
+  },
+  "right_hand_middle_link3": {
+    "pad_center_ray": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.2333175390958786,
+      "max_mm": 0.2564266324043274
+    },
+    "pad_center_sweep": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 11.150901764631271,
+      "max_mm": 11.274667456746101
+    },
+    "pad_edge_ray": {
+      "rays": 508,
+      "common": 405,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.041507184505462646,
+      "max_mm": 3.271874040365219
+    },
+    "pad_edge_sweep": {
+      "rays": 508,
+      "common": 357,
+      "miss": 0,
+      "extra": 128,
+      "p95_mm": 11.370053514838219,
+      "max_mm": 12.353204190731049
+    },
+    "whole_ray": {
+      "rays": 864,
+      "common": 694,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.12714806944131857,
+      "max_mm": 8.619925007224083
+    }
+  },
+  "right_hand_ring_link0": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 516,
+      "miss": 18,
+      "extra": 20,
+      "p95_mm": 1.495338510721922,
+      "max_mm": 12.636231258511543
+    }
+  },
+  "right_hand_ring_link1": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 666,
+      "miss": 0,
+      "extra": 30,
+      "p95_mm": 2.0497222431004047,
+      "max_mm": 33.293988555669785
+    }
+  },
+  "right_hand_ring_link2": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 576,
+      "miss": 8,
+      "extra": 26,
+      "p95_mm": 2.1691247820854187,
+      "max_mm": 13.290468603372574
+    }
+  },
+  "right_hand_ring_link3": {
+    "pad_center_ray": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.23474432528018943,
+      "max_mm": 0.26816874742507935
+    },
+    "pad_center_sweep": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 11.150876432657242,
+      "max_mm": 11.27464696764946
+    },
+    "pad_edge_ray": {
+      "rays": 508,
+      "common": 405,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.0488538295030591,
+      "max_mm": 3.2669194042682648
+    },
+    "pad_edge_sweep": {
+      "rays": 508,
+      "common": 357,
+      "miss": 0,
+      "extra": 128,
+      "p95_mm": 11.370067298412323,
+      "max_mm": 12.353165075182915
+    },
+    "whole_ray": {
+      "rays": 864,
+      "common": 694,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.13064304366707818,
+      "max_mm": 8.619928732514381
+    }
+  },
+  "right_hand_little_link0": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 518,
+      "miss": 16,
+      "extra": 12,
+      "p95_mm": 1.5959408134221966,
+      "max_mm": 10.366944596171379
+    }
+  },
+  "right_hand_little_link1": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 666,
+      "miss": 0,
+      "extra": 30,
+      "p95_mm": 2.050381153821945,
+      "max_mm": 33.29402953386307
+    }
+  },
+  "right_hand_little_link2": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 576,
+      "miss": 8,
+      "extra": 26,
+      "p95_mm": 2.1691247820854187,
+      "max_mm": 13.290468603372574
+    }
+  },
+  "right_hand_little_link3": {
+    "pad_center_ray": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.2332989126443863,
+      "max_mm": 0.2564080059528351
+    },
+    "pad_center_sweep": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 11.15090474486351,
+      "max_mm": 11.274687945842743
+    },
+    "pad_edge_ray": {
+      "rays": 508,
+      "common": 405,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.050105154514312744,
+      "max_mm": 3.277018666267395
+    },
+    "pad_edge_sweep": {
+      "rays": 508,
+      "common": 357,
+      "miss": 0,
+      "extra": 128,
+      "p95_mm": 11.370039731264114,
+      "max_mm": 12.353165075182915
+    },
+    "whole_ray": {
+      "rays": 864,
+      "common": 694,
+      "miss": 0,
+      "extra": 2,
+      "p95_mm": 0.13191094622015972,
+      "max_mm": 8.619928732514381
+    }
+  },
+  "left_hand_base_link": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 608,
+      "miss": 0,
+      "extra": 2,
+      "p95_mm": 0.9259622544050202,
+      "max_mm": 58.530524373054504
+    }
+  },
+  "left_hand_thumb_link0": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 552,
+      "miss": 0,
+      "extra": 16,
+      "p95_mm": 6.181340105831611,
+      "max_mm": 38.23443502187729
+    }
+  },
+  "left_hand_thumb_link1": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 532,
+      "miss": 8,
+      "extra": 18,
+      "p95_mm": 4.194757435470818,
+      "max_mm": 21.92097343504429
+    }
+  },
+  "left_hand_thumb_link2": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 738,
+      "miss": 0,
+      "extra": 4,
+      "p95_mm": 1.1767905205488203,
+      "max_mm": 50.610652193427086
+    }
+  },
+  "left_hand_thumb_link3": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 656,
+      "miss": 20,
+      "extra": 12,
+      "p95_mm": 5.112013313919306,
+      "max_mm": 15.757912769913673
+    }
+  },
+  "left_hand_thumb_link4": {
+    "pad_center_ray": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.04247725009918212,
+      "max_mm": 0.19499100744724274
+    },
+    "pad_center_sweep": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 11.686226725578308,
+      "max_mm": 11.955372989177704
+    },
+    "pad_edge_ray": {
+      "rays": 508,
+      "common": 401,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.280085951089859,
+      "max_mm": 7.818529382348061
+    },
+    "pad_edge_sweep": {
+      "rays": 508,
+      "common": 249,
+      "miss": 0,
+      "extra": 239,
+      "p95_mm": 10.603710636496544,
+      "max_mm": 13.065660372376442
+    },
+    "whole_ray": {
+      "rays": 864,
+      "common": 712,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.2671149559319018,
+      "max_mm": 4.644600674510002
+    }
+  },
+  "left_hand_index_link0": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 518,
+      "miss": 16,
+      "extra": 22,
+      "p95_mm": 1.2713141739368437,
+      "max_mm": 12.63621635735035
+    }
+  },
+  "left_hand_index_link1": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 666,
+      "miss": 0,
+      "extra": 26,
+      "p95_mm": 2.163777593523264,
+      "max_mm": 32.989054918289185
+    }
+  },
+  "left_hand_index_link2": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 574,
+      "miss": 10,
+      "extra": 34,
+      "p95_mm": 2.381655480712655,
+      "max_mm": 15.165762975811958
+    }
+  },
+  "left_hand_index_link3": {
+    "pad_center_ray": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.22831298410892484,
+      "max_mm": 0.250987708568573
+    },
+    "pad_center_sweep": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 11.152787879109383,
+      "max_mm": 11.518668383359909
+    },
+    "pad_edge_ray": {
+      "rays": 508,
+      "common": 405,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.06224773824214918,
+      "max_mm": 3.8344860076904297
+    },
+    "pad_edge_sweep": {
+      "rays": 508,
+      "common": 355,
+      "miss": 0,
+      "extra": 130,
+      "p95_mm": 11.411742679774761,
+      "max_mm": 12.173512950539589
+    },
+    "whole_ray": {
+      "rays": 864,
+      "common": 694,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.12694504112005237,
+      "max_mm": 8.619910106062889
+    }
+  },
+  "left_hand_middle_link0": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 518,
+      "miss": 16,
+      "extra": 22,
+      "p95_mm": 1.2713141739368437,
+      "max_mm": 12.63621635735035
+    }
+  },
+  "left_hand_middle_link1": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 666,
+      "miss": 0,
+      "extra": 26,
+      "p95_mm": 2.079710830003023,
+      "max_mm": 32.99281373620033
+    }
+  },
+  "left_hand_middle_link2": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 574,
+      "miss": 10,
+      "extra": 34,
+      "p95_mm": 2.381655480712655,
+      "max_mm": 15.165762975811958
+    }
+  },
+  "left_hand_middle_link3": {
+    "pad_center_ray": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.2313334494829177,
+      "max_mm": 0.262480229139328
+    },
+    "pad_center_sweep": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 11.152787879109383,
+      "max_mm": 11.518668383359909
+    },
+    "pad_edge_ray": {
+      "rays": 508,
+      "common": 405,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.05411580204963675,
+      "max_mm": 3.8237273693084717
+    },
+    "pad_edge_sweep": {
+      "rays": 508,
+      "common": 355,
+      "miss": 0,
+      "extra": 130,
+      "p95_mm": 11.411742679774761,
+      "max_mm": 12.173514813184738
+    },
+    "whole_ray": {
+      "rays": 864,
+      "common": 694,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.12734578922390938,
+      "max_mm": 8.619910106062889
+    }
+  },
+  "left_hand_ring_link0": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 518,
+      "miss": 16,
+      "extra": 22,
+      "p95_mm": 1.2713141739368437,
+      "max_mm": 12.63621635735035
+    }
+  },
+  "left_hand_ring_link1": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 666,
+      "miss": 0,
+      "extra": 26,
+      "p95_mm": 2.1653836593031883,
+      "max_mm": 32.989054918289185
+    }
+  },
+  "left_hand_ring_link2": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 574,
+      "miss": 10,
+      "extra": 34,
+      "p95_mm": 2.381655480712655,
+      "max_mm": 15.165762975811958
+    }
+  },
+  "left_hand_ring_link3": {
+    "pad_center_ray": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.2313334494829177,
+      "max_mm": 0.262480229139328
+    },
+    "pad_center_sweep": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 11.152787879109383,
+      "max_mm": 11.518668383359909
+    },
+    "pad_edge_ray": {
+      "rays": 508,
+      "common": 405,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.053950399160385,
+      "max_mm": 3.8237273693084717
+    },
+    "pad_edge_sweep": {
+      "rays": 508,
+      "common": 355,
+      "miss": 0,
+      "extra": 130,
+      "p95_mm": 11.411742679774761,
+      "max_mm": 12.173514813184738
+    },
+    "whole_ray": {
+      "rays": 864,
+      "common": 694,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.1268570311367512,
+      "max_mm": 8.619910106062889
+    }
+  },
+  "left_hand_little_link0": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 518,
+      "miss": 16,
+      "extra": 22,
+      "p95_mm": 1.2713141739368437,
+      "max_mm": 12.63621635735035
+    }
+  },
+  "left_hand_little_link1": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 666,
+      "miss": 0,
+      "extra": 26,
+      "p95_mm": 2.0781047642230988,
+      "max_mm": 32.989054918289185
+    }
+  },
+  "left_hand_little_link2": {
+    "whole_ray": {
+      "rays": 864,
+      "common": 574,
+      "miss": 10,
+      "extra": 34,
+      "p95_mm": 2.381655480712655,
+      "max_mm": 15.165762975811958
+    }
+  },
+  "left_hand_little_link3": {
+    "pad_center_ray": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.2313334494829177,
+      "max_mm": 0.262480229139328
+    },
+    "pad_center_sweep": {
+      "rays": 117,
+      "common": 117,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 11.152787879109383,
+      "max_mm": 11.518668383359909
+    },
+    "pad_edge_ray": {
+      "rays": 508,
+      "common": 405,
+      "miss": 0,
+      "extra": 0,
+      "p95_mm": 0.05369260907173138,
+      "max_mm": 3.8237273693084717
+    },
+    "pad_edge_sweep": {
+      "rays": 508,
+      "common": 355,
+      "miss": 0,
+      "extra": 130,
+      "p95_mm": 11.411742679774761,
+      "max_mm": 12.173514813184738
+    },
+    "whole_ray": {
+      "rays": 864,
+      "common": 694,
+      "miss": 0,
+      "extra": 2,
+      "p95_mm": 0.1268570311367512,
+      "max_mm": 8.619910106062889
+    }
+  }
+}

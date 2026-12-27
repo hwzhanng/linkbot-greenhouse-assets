@@ -1,0 +1,828 @@
+{
+  "hz": 480,
+  "endpoint_screens": [
+    {
+      "joint": "L1_Joint",
+      "endpoint": "lower_rad",
+      "requested": -2.91,
+      "after_one_step": -2.909987688064575,
+      "pairs": {}
+    },
+    {
+      "joint": "L1_Joint",
+      "endpoint": "upper_rad",
+      "requested": 2.91,
+      "after_one_step": 2.9099862575531006,
+      "pairs": {}
+    },
+    {
+      "joint": "L2_Joint",
+      "endpoint": "lower_rad",
+      "requested": -0.07,
+      "after_one_step": -0.06999725848436356,
+      "pairs": {}
+    },
+    {
+      "joint": "L2_Joint",
+      "endpoint": "upper_rad",
+      "requested": 3.2,
+      "after_one_step": 3.200000047683716,
+      "pairs": {}
+    },
+    {
+      "joint": "L3_Joint",
+      "endpoint": "lower_rad",
+      "requested": -2.69,
+      "after_one_step": -2.690000057220459,
+      "pairs": {}
+    },
+    {
+      "joint": "L3_Joint",
+      "endpoint": "upper_rad",
+      "requested": 2.69,
+      "after_one_step": 2.690000057220459,
+      "pairs": {}
+    },
+    {
+      "joint": "L4_Joint",
+      "endpoint": "lower_rad",
+      "requested": -2.05,
+      "after_one_step": -2.0499484539031982,
+      "pairs": {}
+    },
+    {
+      "joint": "L4_Joint",
+      "endpoint": "upper_rad",
+      "requested": 2.05,
+      "after_one_step": 2.049948215484619,
+      "pairs": {}
+    },
+    {
+      "joint": "L5_Joint",
+      "endpoint": "lower_rad",
+      "requested": -2.69,
+      "after_one_step": -2.690000057220459,
+      "pairs": {}
+    },
+    {
+      "joint": "L5_Joint",
+      "endpoint": "upper_rad",
+      "requested": 2.69,
+      "after_one_step": 2.690000057220459,
+      "pairs": {}
+    },
+    {
+      "joint": "L6_Joint",
+      "endpoint": "lower_rad",
+      "requested": -1.59,
+      "after_one_step": -1.5899320840835571,
+      "pairs": {}
+    },
+    {
+      "joint": "L6_Joint",
+      "endpoint": "upper_rad",
+      "requested": 1.59,
+      "after_one_step": 1.589932918548584,
+      "pairs": {}
+    },
+    {
+      "joint": "L7_Joint",
+      "endpoint": "lower_rad",
+      "requested": -1.59,
+      "after_one_step": -1.5900449752807617,
+      "pairs": {
+        "Surface / left_hand_middle_link2": -0.004376165568828583,
+        "Surface / left_hand_little_link1": -0.001674736849963665,
+        "Surface / left_hand_little_link0": -0.0005829526926390827,
+        "Surface / left_hand_base_link": -0.005509428679943085,
+        "Surface / left_hand_little_link2": -0.001472581410780549,
+        "Surface / left_hand_index_link2": -0.0005214153788983822,
+        "Surface / left_hand_ring_link2": -0.00047480431385338306,
+        "Surface / left_hand_middle_link3": -0.007690051570534706
+      }
+    },
+    {
+      "joint": "L7_Joint",
+      "endpoint": "upper_rad",
+      "requested": 1.59,
+      "after_one_step": 1.5899159908294678,
+      "pairs": {}
+    },
+    {
+      "joint": "R1_Joint",
+      "endpoint": "lower_rad",
+      "requested": -2.91,
+      "after_one_step": -2.909987211227417,
+      "pairs": {}
+    },
+    {
+      "joint": "R1_Joint",
+      "endpoint": "upper_rad",
+      "requested": 2.91,
+      "after_one_step": 2.9099864959716797,
+      "pairs": {}
+    },
+    {
+      "joint": "R2_Joint",
+      "endpoint": "lower_rad",
+      "requested": -3.2,
+      "after_one_step": -3.200000047683716,
+      "pairs": {}
+    },
+    {
+      "joint": "R2_Joint",
+      "endpoint": "upper_rad",
+      "requested": 0.07,
+      "after_one_step": 0.06999645382165909,
+      "pairs": {}
+    },
+    {
+      "joint": "R3_Joint",
+      "endpoint": "lower_rad",
+      "requested": -2.69,
+      "after_one_step": -2.690000057220459,
+      "pairs": {}
+    },
+    {
+      "joint": "R3_Joint",
+      "endpoint": "upper_rad",
+      "requested": 2.69,
+      "after_one_step": 2.690000057220459,
+      "pairs": {}
+    },
+    {
+      "joint": "R4_Joint",
+      "endpoint": "lower_rad",
+      "requested": -2.05,
+      "after_one_step": -2.049948215484619,
+      "pairs": {}
+    },
+    {
+      "joint": "R4_Joint",
+      "endpoint": "upper_rad",
+      "requested": 2.05,
+      "after_one_step": 2.049948215484619,
+      "pairs": {}
+    },
+    {
+      "joint": "R5_Joint",
+      "endpoint": "lower_rad",
+      "requested": -2.69,
+      "after_one_step": -2.690000057220459,
+      "pairs": {}
+    },
+    {
+      "joint": "R5_Joint",
+      "endpoint": "upper_rad",
+      "requested": 2.69,
+      "after_one_step": 2.690000057220459,
+      "pairs": {}
+    },
+    {
+      "joint": "R6_Joint",
+      "endpoint": "lower_rad",
+      "requested": -1.59,
+      "after_one_step": -1.5899330377578735,
+      "pairs": {}
+    },
+    {
+      "joint": "R6_Joint",
+      "endpoint": "upper_rad",
+      "requested": 1.59,
+      "after_one_step": 1.589933156967163,
+      "pairs": {}
+    },
+    {
+      "joint": "R7_Joint",
+      "endpoint": "lower_rad",
+      "requested": -1.59,
+      "after_one_step": -1.5899187326431274,
+      "pairs": {}
+    },
+    {
+      "joint": "R7_Joint",
+      "endpoint": "upper_rad",
+      "requested": 1.59,
+      "after_one_step": 1.5885517597198486,
+      "pairs": {
+        "Surface / right_hand_little_link2": -0.0032455474138259888,
+        "Surface / right_hand_little_link1": -0.0016300168354064226,
+        "Surface / right_hand_little_link0": -0.0013126609846949577,
+        "Surface / right_hand_base_link": -0.006999386008828878,
+        "Surface / right_hand_index_link2": -0.0026137877721339464,
+        "Surface / right_hand_thumb_link3": -0.0049184150993824005,
+        "Surface / right_hand_index_link1": -0.0004620144027285278,
+        "Surface / right_hand_ring_link2": -0.002571379067376256,
+        "Surface / right_hand_middle_link2": -0.00048154278192669153,
+        "Surface / right_hand_middle_link1": -0.0042109135538339615,
+        "Surface / right_hand_ring_link1": -0.0014333217404782772
+      }
+    },
+    {
+      "joint": "right_hand_thumb_joint0",
+      "endpoint": "lower_rad",
+      "requested": -0.49,
+      "after_one_step": -0.489856094121933,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_thumb_joint0",
+      "endpoint": "upper_rad",
+      "requested": 1.05,
+      "after_one_step": 1.0499999523162842,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_thumb_joint1",
+      "endpoint": "lower_rad",
+      "requested": -1.45,
+      "after_one_step": -1.449870228767395,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_thumb_joint1",
+      "endpoint": "upper_rad",
+      "requested": 0.0,
+      "after_one_step": 7.967299708866449e-09,
+      "pairs": {
+        "right_hand_base_link / right_hand_thumb_link2": -0.0016697626560926437,
+        "right_hand_thumb_link0 / right_hand_thumb_link2": -7.08044390194118e-05
+      }
+    },
+    {
+      "joint": "right_hand_thumb_joint2",
+      "endpoint": "lower_rad",
+      "requested": 0.0,
+      "after_one_step": -1.6532094804233566e-08,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_thumb_joint2",
+      "endpoint": "upper_rad",
+      "requested": 0.84,
+      "after_one_step": 0.8399998545646667,
+      "pairs": {
+        "right_hand_base_link / right_hand_thumb_link2": -0.0005977573455311358
+      }
+    },
+    {
+      "joint": "right_hand_thumb_joint3",
+      "endpoint": "lower_rad",
+      "requested": 0.04094594594594594,
+      "after_one_step": 0.04094594717025757,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_thumb_joint3",
+      "endpoint": "upper_rad",
+      "requested": 1.2481531531531531,
+      "after_one_step": 1.2480993270874023,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_index_joint0",
+      "endpoint": "lower_rad",
+      "requested": -0.26,
+      "after_one_step": -0.2599579095840454,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_index_joint0",
+      "endpoint": "upper_rad",
+      "requested": 0.26,
+      "after_one_step": 0.25922977924346924,
+      "pairs": {
+        "right_hand_index_link1 / right_hand_middle_link1": -0.0014273332199081779,
+        "right_hand_index_link2 / right_hand_middle_link2": -0.0020082455594092607,
+        "right_hand_index_link3 / right_hand_middle_link2": -0.007264511194080114,
+        "right_hand_index_link3 / right_hand_middle_link3_pad": -0.004426885396242142,
+        "right_hand_index_link3 / right_hand_middle_link3": -0.007618230767548084,
+        "right_hand_index_link3_pad / right_hand_middle_link3_pad": -0.0008996464312076569,
+        "right_hand_index_link2 / right_hand_middle_link3": -0.0034241280518472195,
+        "right_hand_index_link2 / right_hand_middle_link1": -0.0015290026785805821
+      }
+    },
+    {
+      "joint": "right_hand_index_joint1",
+      "endpoint": "lower_rad",
+      "requested": 0.0,
+      "after_one_step": 1.756289114140941e-09,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_index_joint1",
+      "endpoint": "upper_rad",
+      "requested": 1.66,
+      "after_one_step": 1.6570651531219482,
+      "pairs": {
+        "right_hand_base_link / right_hand_index_link1": -0.0008248503436334431
+      }
+    },
+    {
+      "joint": "right_hand_index_joint2",
+      "endpoint": "lower_rad",
+      "requested": 0.04835106382978723,
+      "after_one_step": 0.04835199937224388,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_index_joint2",
+      "endpoint": "upper_rad",
+      "requested": 1.36,
+      "after_one_step": 1.3599282503128052,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_middle_joint0",
+      "endpoint": "lower_rad",
+      "requested": -0.26,
+      "after_one_step": -0.2600001394748688,
+      "pairs": {
+        "right_hand_index_link2 / right_hand_middle_link2": -0.001983863301575184,
+        "right_hand_index_link2 / right_hand_middle_link1": -0.001108707394450903,
+        "right_hand_index_link3 / right_hand_middle_link2": -0.007356416899710894,
+        "right_hand_index_link1 / right_hand_middle_link1": -0.0015723221004009247,
+        "right_hand_index_link2 / right_hand_middle_link3": -0.00693900790065527,
+        "right_hand_index_link3 / right_hand_middle_link3": -0.00750302616506815,
+        "right_hand_index_link2 / right_hand_middle_link3_pad": -0.0003654826432466507,
+        "right_hand_index_link3_pad / right_hand_middle_link3_pad": -0.0005908927414566278,
+        "right_hand_index_link3 / right_hand_middle_link3_pad": -0.004738903138786554,
+        "right_hand_index_link1 / right_hand_middle_link2": -0.0010154100600630045
+      }
+    },
+    {
+      "joint": "right_hand_middle_joint0",
+      "endpoint": "upper_rad",
+      "requested": 0.26,
+      "after_one_step": 0.2606697678565979,
+      "pairs": {
+        "right_hand_middle_link1 / right_hand_ring_link1": -0.001150947529822588,
+        "right_hand_middle_link2 / right_hand_ring_link2": -0.001987551571801305,
+        "right_hand_middle_link1 / right_hand_ring_link2": -0.0015412867069244385,
+        "right_hand_middle_link2 / right_hand_ring_link1": -0.0014129996998235583,
+        "right_hand_middle_link2 / right_hand_ring_link3": -0.006831987760961056,
+        "right_hand_middle_link3 / right_hand_ring_link3": -0.009967523626983166,
+        "right_hand_middle_link3 / right_hand_ring_link2": -0.007947932928800583,
+        "right_hand_middle_link3_pad / right_hand_ring_link3_pad": -0.0030151214450597763,
+        "right_hand_middle_link3_pad / right_hand_ring_link3": -0.0023033861070871353,
+        "right_hand_middle_link3_pad / right_hand_ring_link2": -0.0009690243750810623,
+        "right_hand_middle_link2 / right_hand_ring_link3_pad": -0.00039869872853159904
+      }
+    },
+    {
+      "joint": "right_hand_middle_joint1",
+      "endpoint": "lower_rad",
+      "requested": 0.0,
+      "after_one_step": 1.3264086495823335e-09,
+      "pairs": {
+        "right_hand_base_link / right_hand_middle_link1": 0.0
+      }
+    },
+    {
+      "joint": "right_hand_middle_joint1",
+      "endpoint": "upper_rad",
+      "requested": 1.66,
+      "after_one_step": 1.6598507165908813,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_middle_joint2",
+      "endpoint": "lower_rad",
+      "requested": 0.04835106382978723,
+      "after_one_step": 0.048351991921663284,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_middle_joint2",
+      "endpoint": "upper_rad",
+      "requested": 1.36,
+      "after_one_step": 1.3599283695220947,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_ring_joint0",
+      "endpoint": "lower_rad",
+      "requested": -0.26,
+      "after_one_step": -0.25957009196281433,
+      "pairs": {
+        "right_hand_middle_link1 / right_hand_ring_link1": -0.0014768089167773724,
+        "right_hand_middle_link2 / right_hand_ring_link2": -0.0020676436834037304,
+        "right_hand_middle_link1 / right_hand_ring_link2": -0.0019239101093262434,
+        "right_hand_middle_link2 / right_hand_ring_link3_pad": -0.0009032017551362514,
+        "right_hand_middle_link2 / right_hand_ring_link3": -0.008980788290500641,
+        "right_hand_middle_link3_pad / right_hand_ring_link3": -0.0020075419452041388,
+        "right_hand_middle_link3 / right_hand_ring_link3": -0.00998865719884634,
+        "right_hand_middle_link3_pad / right_hand_ring_link3_pad": -0.0032992346677929163,
+        "right_hand_middle_link3 / right_hand_ring_link2": -0.0024405268486589193
+      }
+    },
+    {
+      "joint": "right_hand_ring_joint0",
+      "endpoint": "upper_rad",
+      "requested": 0.26,
+      "after_one_step": 0.26163384318351746,
+      "pairs": {
+        "right_hand_little_link2 / right_hand_ring_link2": -0.0019249061588197947,
+        "right_hand_little_link1 / right_hand_ring_link1": -0.0010773180983960629,
+        "right_hand_little_link2 / right_hand_ring_link1": -0.001180528663098812,
+        "right_hand_little_link3 / right_hand_ring_link2": -0.007079386152327061,
+        "right_hand_little_link3 / right_hand_ring_link3_pad": -0.0033718144986778498,
+        "right_hand_little_link3_pad / right_hand_ring_link3_pad": -0.0019469517283141613,
+        "right_hand_little_link2 / right_hand_ring_link3": -0.0061539397574961185,
+        "right_hand_little_link3 / right_hand_ring_link3": -0.008766453713178635
+      }
+    },
+    {
+      "joint": "right_hand_ring_joint1",
+      "endpoint": "lower_rad",
+      "requested": 0.0,
+      "after_one_step": 9.13041475758547e-10,
+      "pairs": {
+        "right_hand_base_link / right_hand_ring_link1": 0.0
+      }
+    },
+    {
+      "joint": "right_hand_ring_joint1",
+      "endpoint": "upper_rad",
+      "requested": 1.66,
+      "after_one_step": 1.658601999282837,
+      "pairs": {
+        "right_hand_ring_link2 / right_hand_thumb_link3": -0.003236041869968176,
+        "right_hand_base_link / right_hand_ring_link1": -0.0005255400901660323,
+        "right_hand_ring_link3 / right_hand_thumb_link3": -0.00851905345916748,
+        "right_hand_ring_link3_pad / right_hand_thumb_link3": -0.0041601634584367275,
+        "right_hand_ring_link2 / right_hand_thumb_link4_pad": -0.006640817504376173,
+        "right_hand_ring_link2 / right_hand_thumb_link4": -0.0063543859869241714,
+        "right_hand_ring_link3 / right_hand_thumb_link4": -0.0018728505820035934
+      }
+    },
+    {
+      "joint": "right_hand_ring_joint2",
+      "endpoint": "lower_rad",
+      "requested": 0.04835106382978723,
+      "after_one_step": 0.04835209622979164,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_ring_joint2",
+      "endpoint": "upper_rad",
+      "requested": 1.36,
+      "after_one_step": 1.3599283695220947,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_little_joint0",
+      "endpoint": "lower_rad",
+      "requested": -0.26,
+      "after_one_step": -0.2595735192298889,
+      "pairs": {
+        "right_hand_little_link2 / right_hand_ring_link2": -0.0018117156578227878,
+        "right_hand_little_link1 / right_hand_ring_link1": -0.001764544053003192,
+        "right_hand_little_link2 / right_hand_ring_link1": -0.0016310947248712182,
+        "right_hand_little_link3_pad / right_hand_ring_link2": 0.0,
+        "right_hand_little_link3_pad / right_hand_ring_link3_pad": -0.0022222627885639668,
+        "right_hand_little_link3 / right_hand_ring_link2": -0.008228950202465057,
+        "right_hand_little_link3 / right_hand_ring_link3_pad": -0.003069547237828374,
+        "right_hand_little_link3 / right_hand_ring_link3": -0.008370849303901196
+      }
+    },
+    {
+      "joint": "right_hand_little_joint0",
+      "endpoint": "upper_rad",
+      "requested": 0.26,
+      "after_one_step": 0.25995877385139465,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_little_joint1",
+      "endpoint": "lower_rad",
+      "requested": 0.0,
+      "after_one_step": 4.883750626127892e-10,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_little_joint1",
+      "endpoint": "upper_rad",
+      "requested": 1.66,
+      "after_one_step": 1.6557965278625488,
+      "pairs": {
+        "right_hand_little_link2 / right_hand_thumb_link4_pad": -0.010215564630925655,
+        "right_hand_base_link / right_hand_little_link1": -0.0010475879535079002
+      }
+    },
+    {
+      "joint": "right_hand_little_joint2",
+      "endpoint": "lower_rad",
+      "requested": 0.04835106382978723,
+      "after_one_step": 0.048352211713790894,
+      "pairs": {}
+    },
+    {
+      "joint": "right_hand_little_joint2",
+      "endpoint": "upper_rad",
+      "requested": 1.36,
+      "after_one_step": 1.3571910858154297,
+      "pairs": {
+        "right_hand_little_link3 / right_hand_thumb_link4": -0.007861897349357605,
+        "right_hand_little_link3_pad / right_hand_thumb_link4": -0.008232442662119865
+      }
+    },
+    {
+      "joint": "left_hand_thumb_joint0",
+      "endpoint": "lower_rad",
+      "requested": -1.05,
+      "after_one_step": -1.0499416589736938,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_thumb_joint0",
+      "endpoint": "upper_rad",
+      "requested": 0.49,
+      "after_one_step": 0.4899143874645233,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_thumb_joint1",
+      "endpoint": "lower_rad",
+      "requested": 0.0,
+      "after_one_step": 0.0008326313691213727,
+      "pairs": {
+        "left_hand_thumb_link0 / left_hand_thumb_link2": -0.00022793062089476734
+      }
+    },
+    {
+      "joint": "left_hand_thumb_joint1",
+      "endpoint": "upper_rad",
+      "requested": 1.45,
+      "after_one_step": 1.4499948024749756,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_thumb_joint2",
+      "endpoint": "lower_rad",
+      "requested": 0.0,
+      "after_one_step": 0.00012442126171663404,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_thumb_joint2",
+      "endpoint": "upper_rad",
+      "requested": 0.84,
+      "after_one_step": 0.8399999737739563,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_thumb_joint3",
+      "endpoint": "lower_rad",
+      "requested": 0.04094594594594594,
+      "after_one_step": 0.0409654900431633,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_thumb_joint3",
+      "endpoint": "upper_rad",
+      "requested": 1.2481531531531531,
+      "after_one_step": 1.2480871677398682,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_index_joint0",
+      "endpoint": "lower_rad",
+      "requested": -0.26,
+      "after_one_step": -0.259512722492218,
+      "pairs": {
+        "left_hand_index_link2 / left_hand_middle_link2": -0.0015370239270851016,
+        "left_hand_index_link2 / left_hand_middle_link3_pad": -0.0010961927473545074,
+        "left_hand_index_link3 / left_hand_middle_link2": -0.008589855395257473,
+        "left_hand_index_link2 / left_hand_middle_link3": -0.0018031657673418522,
+        "left_hand_index_link3 / left_hand_middle_link3": -0.002002597786486149,
+        "left_hand_index_link3 / left_hand_middle_link3_pad": -0.002826120238751173
+      }
+    },
+    {
+      "joint": "left_hand_index_joint0",
+      "endpoint": "upper_rad",
+      "requested": 0.26,
+      "after_one_step": 0.2599627673625946,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_index_joint1",
+      "endpoint": "lower_rad",
+      "requested": 0.0,
+      "after_one_step": -1.3551664235222916e-09,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_index_joint1",
+      "endpoint": "upper_rad",
+      "requested": 1.66,
+      "after_one_step": 1.6599572896957397,
+      "pairs": {
+        "left_hand_base_link / left_hand_index_link1": -0.0008387716370634735,
+        "left_hand_index_link3 / left_hand_thumb_link3": -0.007602418307214975,
+        "left_hand_index_link3_pad / left_hand_thumb_link3": -0.008382845669984818,
+        "left_hand_index_link3 / left_hand_thumb_link4": -0.004796156194061041,
+        "left_hand_index_link3 / left_hand_thumb_link4_pad": -0.007991693913936615
+      }
+    },
+    {
+      "joint": "left_hand_index_joint2",
+      "endpoint": "lower_rad",
+      "requested": 0.04835106382978723,
+      "after_one_step": 0.04835106059908867,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_index_joint2",
+      "endpoint": "upper_rad",
+      "requested": 1.36,
+      "after_one_step": 1.3599692583084106,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_middle_joint0",
+      "endpoint": "lower_rad",
+      "requested": -0.26,
+      "after_one_step": -0.25999802350997925,
+      "pairs": {
+        "left_hand_middle_link2 / left_hand_ring_link2": -0.001214049058035016,
+        "left_hand_middle_link3 / left_hand_ring_link2": -0.007318298332393169,
+        "left_hand_middle_link3_pad / left_hand_ring_link2": -0.0009977743029594421,
+        "left_hand_middle_link2 / left_hand_ring_link3": -0.004613516386598349,
+        "left_hand_middle_link3_pad / left_hand_ring_link3_pad": -0.0007186955772340298,
+        "left_hand_middle_link3_pad / left_hand_ring_link3": -0.0021169683896005154,
+        "left_hand_middle_link3 / left_hand_ring_link3": -0.003591276938095689
+      }
+    },
+    {
+      "joint": "left_hand_middle_joint0",
+      "endpoint": "upper_rad",
+      "requested": 0.26,
+      "after_one_step": 0.2599999010562897,
+      "pairs": {
+        "left_hand_index_link2 / left_hand_middle_link2": -0.0021927226334810257,
+        "left_hand_index_link1 / left_hand_middle_link2": -0.0010809283703565598,
+        "left_hand_index_link1 / left_hand_middle_link1": -0.0007954562897793949,
+        "left_hand_index_link3 / left_hand_middle_link3_pad": -0.005191355012357235,
+        "left_hand_index_link2 / left_hand_middle_link3_pad": -0.005769514944404364,
+        "left_hand_index_link3_pad / left_hand_middle_link3_pad": -0.000555157195776701,
+        "left_hand_index_link2 / left_hand_middle_link3": -0.007099807262420654,
+        "left_hand_index_link3 / left_hand_middle_link3": -0.008527634665369987,
+        "left_hand_index_link3 / left_hand_middle_link2": -0.006789805833250284
+      }
+    },
+    {
+      "joint": "left_hand_middle_joint1",
+      "endpoint": "lower_rad",
+      "requested": 0.0,
+      "after_one_step": -5.443855144449117e-09,
+      "pairs": {
+        "left_hand_base_link / left_hand_middle_link1": -4.299270221963525e-05
+      }
+    },
+    {
+      "joint": "left_hand_middle_joint1",
+      "endpoint": "upper_rad",
+      "requested": 1.66,
+      "after_one_step": 1.6598533391952515,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_middle_joint2",
+      "endpoint": "lower_rad",
+      "requested": 0.04835106382978723,
+      "after_one_step": 0.04835106059908867,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_middle_joint2",
+      "endpoint": "upper_rad",
+      "requested": 1.36,
+      "after_one_step": 1.3599697351455688,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_ring_joint0",
+      "endpoint": "lower_rad",
+      "requested": -0.26,
+      "after_one_step": -0.25948065519332886,
+      "pairs": {
+        "left_hand_little_link2 / left_hand_ring_link2": -0.0009969399543479085,
+        "left_hand_little_link3 / left_hand_ring_link2": -0.0008518882095813751,
+        "left_hand_little_link2 / left_hand_ring_link3": -0.0005453713238239288,
+        "left_hand_little_link3 / left_hand_ring_link3_pad": -0.0022717746905982494
+      }
+    },
+    {
+      "joint": "left_hand_ring_joint0",
+      "endpoint": "upper_rad",
+      "requested": 0.26,
+      "after_one_step": 0.260000079870224,
+      "pairs": {
+        "left_hand_middle_link2 / left_hand_ring_link2": -0.0018182231578975916,
+        "left_hand_middle_link1 / left_hand_ring_link2": -0.0004947531269863248,
+        "left_hand_middle_link1 / left_hand_ring_link1": -0.0010898769833147526,
+        "left_hand_middle_link3 / left_hand_ring_link2": -0.005132266785949469,
+        "left_hand_middle_link3_pad / left_hand_ring_link2": -0.0012511357199400663,
+        "left_hand_middle_link2 / left_hand_ring_link1": 0.0,
+        "left_hand_middle_link2 / left_hand_ring_link3": -0.007341065444052219,
+        "left_hand_middle_link3_pad / left_hand_ring_link3": -0.007800826337188482,
+        "left_hand_middle_link3 / left_hand_ring_link3": -0.0059107509441673756
+      }
+    },
+    {
+      "joint": "left_hand_ring_joint1",
+      "endpoint": "lower_rad",
+      "requested": 0.0,
+      "after_one_step": -9.83236070339899e-09,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_ring_joint1",
+      "endpoint": "upper_rad",
+      "requested": 1.66,
+      "after_one_step": 1.6583651304244995,
+      "pairs": {
+        "left_hand_base_link / left_hand_ring_link1": -0.0003989755059592426
+      }
+    },
+    {
+      "joint": "left_hand_ring_joint2",
+      "endpoint": "lower_rad",
+      "requested": 0.04835106382978723,
+      "after_one_step": 0.04835106059908867,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_ring_joint2",
+      "endpoint": "upper_rad",
+      "requested": 1.36,
+      "after_one_step": 1.3599697351455688,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_little_joint0",
+      "endpoint": "lower_rad",
+      "requested": -0.26,
+      "after_one_step": -0.2599670886993408,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_little_joint0",
+      "endpoint": "upper_rad",
+      "requested": 0.26,
+      "after_one_step": 0.25962215662002563,
+      "pairs": {
+        "left_hand_little_link2 / left_hand_ring_link2": -0.0018824277212843299,
+        "left_hand_little_link3 / left_hand_ring_link2": -0.0032737813889980316,
+        "left_hand_little_link1 / left_hand_ring_link1": -0.0010898266918957233,
+        "left_hand_little_link2 / left_hand_ring_link3_pad": -0.0005009098676964641,
+        "left_hand_little_link2 / left_hand_ring_link3": -0.0011001704260706902,
+        "left_hand_little_link3 / left_hand_ring_link3": -0.0012980778701603413,
+        "left_hand_little_link3 / left_hand_ring_link3_pad": -0.004364867694675922
+      }
+    },
+    {
+      "joint": "left_hand_little_joint1",
+      "endpoint": "lower_rad",
+      "requested": 0.0,
+      "after_one_step": -1.440528230034488e-08,
+      "pairs": {
+        "left_hand_base_link / left_hand_little_link1": 0.0
+      }
+    },
+    {
+      "joint": "left_hand_little_joint1",
+      "endpoint": "upper_rad",
+      "requested": 1.66,
+      "after_one_step": 1.6599515676498413,
+      "pairs": {
+        "left_hand_base_link / left_hand_little_link1": -0.0011156836990267038
+      }
+    },
+    {
+      "joint": "left_hand_little_joint2",
+      "endpoint": "lower_rad",
+      "requested": 0.04835106382978723,
+      "after_one_step": 0.04835106059908867,
+      "pairs": {}
+    },
+    {
+      "joint": "left_hand_little_joint2",
+      "endpoint": "upper_rad",
+      "requested": 1.36,
+      "after_one_step": 1.3599697351455688,
+      "pairs": {}
+    }
+  ],
+  "continuous_seconds": 1.6,
+  "continuous_contacts": {
+    "right_hand_base_link / right_hand_middle_link1": 0.0,
+    "left_hand_index_link3_pad / left_hand_thumb_link4": -7.260693564603571e-06,
+    "right_hand_base_link / right_hand_thumb_link2": -2.7996589778922498e-05,
+    "right_hand_index_link3 / right_hand_middle_link2": 0.0,
+    "right_hand_index_link3 / right_hand_middle_link3_pad": -7.087504491209984e-05,
+    "right_hand_index_link3 / right_hand_middle_link3": 0.0
+  }
+}

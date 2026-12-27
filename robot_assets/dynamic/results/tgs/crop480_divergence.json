@@ -1,0 +1,39 @@
+{
+  "step": 4,
+  "time": 0.008333333333333333,
+  "largest": [
+    [
+      "right_hand_thumb_link4_compliance",
+      "-0.58548355"
+    ],
+    [
+      "right_hand_thumb_joint2",
+      "-2.0541353"
+    ],
+    [
+      "right_hand_middle_joint3",
+      "-2.6864939"
+    ],
+    [
+      "right_hand_thumb_joint3",
+      "-3.7485495"
+    ],
+    [
+      "right_hand_thumb_joint0",
+      "6.0906415"
+    ],
+    [
+      "right_hand_middle_joint2",
+      "6.106986"
+    ],
+    [
+      "right_hand_middle_joint1",
+      "8.5119"
+    ],
+    [
+      "right_hand_thumb_joint4",
+      "-151.49615"
+    ]
+  ],
+  "recent": []
+}

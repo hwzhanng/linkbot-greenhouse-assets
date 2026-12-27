@@ -1,0 +1,75 @@
+{
+  "asset_sha256": "e2a2dd6757f5424acf5b3011af4b09a2253ed8f689d8bb4e2802f4020b21f216",
+  "solver": "1",
+  "site": "R02-P03",
+  "fruit_count": 27,
+  "target": "F_R02_P03_T02_02",
+  "id": "R02-P03/T02.02",
+  "hz": 480,
+  "steps": 2784,
+  "filtered_control": false,
+  "measured_detection": {
+    "center": [
+      -2.248835229572063,
+      -4.443473075404175,
+      1.1695015816218723
+    ],
+    "radius": 0.03797695352401232,
+    "uv": [
+      220.15731879376892,
+      41.6223435850726
+    ],
+    "radius_px": 36.901774114748214,
+    "hue": 3.0,
+    "saturation": 241.0,
+    "visible_red": 0.3398784478728378,
+    "foreground_occlusion": 0.6012155212716223,
+    "eye": [
+      -2.78,
+      -4.6400000000000015,
+      0.9709999999999999
+    ],
+    "score": 0.26847218312111
+  },
+  "detached_at_s": 3.5229166666666667,
+  "fractures": {
+    "AZ_R02_P03_T02_02": {
+      "mechanism": "bending",
+      "torsion_Nm": -0.002386827254667878,
+      "relative_twist_deg": 55.365760803222656,
+      "tension_N": 0.0,
+      "limit_N": 11.817632675170898
+    }
+  },
+  "ground_contacts": [],
+  "actor_impulses_Ns": {
+    "P_R02_P03_T02_04": 3.10546330326414,
+    "F_R02_P03_T02_02": 4830.699277738639,
+    "F_R02_P03_T02_04": 0.9465766769660056,
+    "F_R02_P03_T02_06": 31.737659316966173
+  },
+  "target_surface_torque_impulse_Nms": 90.8386488847212,
+  "rearmed": 6,
+  "first_fruit_xyz": [
+    -2.243077278137207,
+    -4.43914270401001,
+    1.163464903831482
+  ],
+  "last_fruit_xyz": [
+    -2.1261444091796875,
+    -4.330193996429443,
+    1.1008570194244385
+  ],
+  "peak_target_displacement_mm": 179.4888973236084,
+  "physics_steps_s": 4.96366402877955,
+  "physics_p95_ms": 280.17067434830096,
+  "memory_start": {
+    "rss_max_MiB": 6865.28125,
+    "process_gpu": "655"
+  },
+  "memory_end": {
+    "rss_max_MiB": 6971.9765625,
+    "process_gpu": "655"
+  },
+  "contact_rows": 6165
+}
