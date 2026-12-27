@@ -1,0 +1,30 @@
+{
+  "reason": "Freed memory for complete production USD simulations. Partial exploratory trials retained in their original logs.",
+  "jobs": [
+    {
+      "pid": 346560,
+      "mode": "bench",
+      "hz": "480",
+      "run": "precision"
+    },
+    {
+      "pid": 362176,
+      "mode": "crop",
+      "hz": "480",
+      "run": "tip_exterior"
+    },
+    {
+      "pid": 368362,
+      "mode": "control",
+      "hz": "960",
+      "run": "precision"
+    },
+    {
+      "pid": 385746,
+      "run": "product",
+      "hz": 1920,
+      "mode": "crop",
+      "reason": "Detailed segmented CAD fingertip already failed field load-range checks at 480 and 960 Hz. Optional 1920 Hz repetition stopped to prioritize the continuous-envelope production controller and native simulations; partial run is not an outcome."
+    }
+  ]
+}

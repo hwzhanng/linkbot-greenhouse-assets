@@ -1,0 +1,642 @@
+[
+  {
+    "link": "right_hand_thumb_link4",
+    "material": "DragonSkin30",
+    "N": 2.0,
+    "direction": 1,
+    "normal_N": 1.9926493314146265,
+    "delta_mm": 0.16606663085200304,
+    "predicted_mm": 0.16666666666666666,
+    "static": 1.1486790982273138,
+    "kinetic": 0.9358651226390187,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.157378656482707,
+    "static_window_ms": {
+      "20": 1.1531397774846648,
+      "40": 1.1486790982273138,
+      "80": 1.1395348207338707
+    }
+  },
+  {
+    "link": "right_hand_thumb_link4",
+    "material": "DragonSkin30",
+    "N": 10.0,
+    "direction": 1,
+    "normal_N": 10.009609959608207,
+    "delta_mm": 0.8341138439675782,
+    "predicted_mm": 0.8333333333333334,
+    "static": 1.1308602548064157,
+    "kinetic": 0.9358191372470382,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.139535379633372,
+    "static_window_ms": {
+      "20": 1.1353141867637597,
+      "40": 1.1308602548064157,
+      "80": 1.1217192431986567
+    }
+  },
+  {
+    "link": "right_hand_index_link3",
+    "material": "DragonSkin30",
+    "N": 2.0,
+    "direction": 1,
+    "normal_N": 1.9926585748883112,
+    "delta_mm": 0.16606923626975778,
+    "predicted_mm": 0.16666666666666666,
+    "static": 1.1355469177477078,
+    "kinetic": 0.9358621448717044,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 7.450580596923828e-06,
+    "static_instant": 1.144204291623245,
+    "static_window_ms": {
+      "20": 1.1399950111130648,
+      "40": 1.1355469177477078,
+      "80": 1.1264057512530337
+    }
+  },
+  {
+    "link": "right_hand_index_link3",
+    "material": "DragonSkin30",
+    "N": 10.0,
+    "direction": 1,
+    "normal_N": 10.009543588556395,
+    "delta_mm": 0.8341088616774858,
+    "predicted_mm": 0.8333333333333334,
+    "static": 1.1407032767277607,
+    "kinetic": 0.9358529206636858,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 7.450580596923828e-06,
+    "static_instant": 1.1493698482148298,
+    "static_window_ms": {
+      "20": 1.1451558648890297,
+      "40": 1.1407032767277607,
+      "80": 1.1315626821928502
+    }
+  },
+  {
+    "link": "right_hand_middle_link3",
+    "material": "DragonSkin30",
+    "N": 2.0,
+    "direction": 1,
+    "normal_N": 1.9926431252181165,
+    "delta_mm": 0.16606781928817188,
+    "predicted_mm": 0.16666666666666666,
+    "static": 1.1411702121133442,
+    "kinetic": 0.9358415338022988,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.149831687785563,
+    "static_window_ms": {
+      "20": 1.1456225920754461,
+      "40": 1.1411702121133442,
+      "80": 1.1320302869582446
+    }
+  },
+  {
+    "link": "right_hand_middle_link3",
+    "material": "DragonSkin30",
+    "N": 10.0,
+    "direction": 1,
+    "normal_N": 10.009554465124213,
+    "delta_mm": 0.8341099129864044,
+    "predicted_mm": 0.8333333333333334,
+    "static": 1.1336716189373275,
+    "kinetic": 0.9358509253812011,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.14233743137636,
+    "static_window_ms": {
+      "20": 1.1381240117150655,
+      "40": 1.1336716189373275,
+      "80": 1.1245311441491277
+    }
+  },
+  {
+    "link": "right_hand_ring_link3",
+    "material": "DragonSkin30",
+    "N": 2.0,
+    "direction": 1,
+    "normal_N": 1.9926644805018887,
+    "delta_mm": 0.16607408143259997,
+    "predicted_mm": 0.16666666666666666,
+    "static": 1.1430448059757978,
+    "kinetic": 0.9358411738632341,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 7.450580596923828e-06,
+    "static_instant": 1.151703784976892,
+    "static_window_ms": {
+      "20": 1.1474979517135668,
+      "40": 1.1430448059757978,
+      "80": 1.1339027855657178
+    }
+  },
+  {
+    "link": "right_hand_ring_link3",
+    "material": "DragonSkin30",
+    "N": 10.0,
+    "direction": 1,
+    "normal_N": 10.009551042428045,
+    "delta_mm": 0.8341136611312445,
+    "predicted_mm": 0.8333333333333334,
+    "static": 1.1425784805692663,
+    "kinetic": 0.9358454245532811,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 7.450580596923828e-06,
+    "static_instant": 1.1512457181374542,
+    "static_window_ms": {
+      "20": 1.1470309448611606,
+      "40": 1.1425784805692663,
+      "80": 1.1334379155265797
+    }
+  },
+  {
+    "link": "right_hand_little_link3",
+    "material": "DragonSkin30",
+    "N": 2.0,
+    "direction": 1,
+    "normal_N": 1.9926605056399949,
+    "delta_mm": 0.16607156743301205,
+    "predicted_mm": 0.16666666666666666,
+    "static": 1.0019521238874403,
+    "kinetic": 0.9358514758592565,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.0106223495374094,
+    "static_window_ms": {
+      "20": 1.0064044882946754,
+      "40": 1.0019521238874403,
+      "80": 0.992812048108946
+    }
+  },
+  {
+    "link": "right_hand_little_link3",
+    "material": "DragonSkin30",
+    "N": 10.0,
+    "direction": 1,
+    "normal_N": 10.00953837552685,
+    "delta_mm": 0.83411119284074,
+    "predicted_mm": 0.8333333333333334,
+    "static": 1.1392967520519048,
+    "kinetic": 0.9358498503982674,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 7.450580596923828e-06,
+    "static_instant": 1.1479722533332928,
+    "static_window_ms": {
+      "20": 1.1437498335148402,
+      "40": 1.1392967520519048,
+      "80": 1.1301566013352367
+    }
+  },
+  {
+    "link": "left_hand_thumb_link4",
+    "material": "DragonSkin30",
+    "N": 2.0,
+    "direction": 1,
+    "normal_N": 1.9926602379676024,
+    "delta_mm": 0.16607101892401105,
+    "predicted_mm": 0.16666666666666666,
+    "static": 1.1144552104489835,
+    "kinetic": 0.9358575832827465,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.1231328993846252,
+    "static_window_ms": {
+      "20": 1.1189102515348845,
+      "40": 1.1144552104489835,
+      "80": 1.105313535285753
+    }
+  },
+  {
+    "link": "left_hand_thumb_link4",
+    "material": "DragonSkin30",
+    "N": 10.0,
+    "direction": 1,
+    "normal_N": 10.009606770942547,
+    "delta_mm": 0.8341165408034997,
+    "predicted_mm": 0.8333333333333334,
+    "static": 1.1397657794634972,
+    "kinetic": 0.9358799863981303,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.148437061906028,
+    "static_window_ms": {
+      "20": 1.1442190141882378,
+      "40": 1.1397657794634972,
+      "80": 1.1306251218280365
+    }
+  },
+  {
+    "link": "left_hand_index_link3",
+    "material": "DragonSkin30",
+    "N": 2.0,
+    "direction": 1,
+    "normal_N": 1.992645106432628,
+    "delta_mm": 0.1660681849608392,
+    "predicted_mm": 0.16666666666666666,
+    "static": 1.1388288841785188,
+    "kinetic": 0.935844802262787,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.1474931604077792,
+    "static_window_ms": {
+      "20": 1.1432827384294224,
+      "40": 1.1388288841785188,
+      "80": 1.1296876285479298
+    }
+  },
+  {
+    "link": "left_hand_index_link3",
+    "material": "DragonSkin30",
+    "N": 10.0,
+    "direction": 1,
+    "normal_N": 10.009547157521629,
+    "delta_mm": 0.8341098215682375,
+    "predicted_mm": 0.8333333333333334,
+    "static": 1.136484568949626,
+    "kinetic": 0.9358515053138164,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.1451527552711325,
+    "static_window_ms": {
+      "20": 1.1409373396509797,
+      "40": 1.136484568949626,
+      "80": 1.1273437039234828
+    }
+  },
+  {
+    "link": "left_hand_middle_link3",
+    "material": "DragonSkin30",
+    "N": 2.0,
+    "direction": 1,
+    "normal_N": 1.9926488596968857,
+    "delta_mm": 0.16606928197884122,
+    "predicted_mm": 0.16666666666666666,
+    "static": 1.140230792631793,
+    "kinetic": 0.9358807983028608,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 7.450580596923828e-06,
+    "static_instant": 1.148884610680522,
+    "static_window_ms": {
+      "20": 1.1446809824015496,
+      "40": 1.140230792631793,
+      "80": 1.1310923324633835
+    }
+  },
+  {
+    "link": "left_hand_middle_link3",
+    "material": "DragonSkin30",
+    "N": 10.0,
+    "direction": 1,
+    "normal_N": 10.009530722729268,
+    "delta_mm": 0.8341086331320686,
+    "predicted_mm": 0.8333333333333334,
+    "static": 1.1407029933117874,
+    "kinetic": 0.9358524402627155,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.149367984814546,
+    "static_window_ms": {
+      "20": 1.1451554452908048,
+      "40": 1.1407029933117874,
+      "80": 1.1315626149216371
+    }
+  },
+  {
+    "link": "left_hand_ring_link3",
+    "material": "DragonSkin30",
+    "N": 2.0,
+    "direction": 1,
+    "normal_N": 1.9926411403468782,
+    "delta_mm": 0.16606809354267238,
+    "predicted_mm": 0.16666666666666666,
+    "static": 1.1416402006012396,
+    "kinetic": 0.9358484512050192,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.1502361248109914,
+    "static_window_ms": {
+      "20": 1.1460907622342882,
+      "40": 1.1416402006012396,
+      "80": 1.1325003778374527
+    }
+  },
+  {
+    "link": "left_hand_ring_link3",
+    "material": "DragonSkin30",
+    "N": 10.0,
+    "direction": 1,
+    "normal_N": 10.009512725783273,
+    "delta_mm": 0.834107353277733,
+    "predicted_mm": 0.8333333333333334,
+    "static": 1.1407038149322193,
+    "kinetic": 0.9358488883451604,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.1493876056265495,
+    "static_window_ms": {
+      "20": 1.1451571869128452,
+      "40": 1.1407038149322193,
+      "80": 1.1315628685902117
+    }
+  },
+  {
+    "link": "left_hand_little_link3",
+    "material": "DragonSkin30",
+    "N": 2.0,
+    "direction": 1,
+    "normal_N": 1.9926488596968857,
+    "delta_mm": 0.16606928197884122,
+    "predicted_mm": 0.16666666666666666,
+    "static": 1.140230792631793,
+    "kinetic": 0.9358807983028608,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 7.450580596923828e-06,
+    "static_instant": 1.148884610680522,
+    "static_window_ms": {
+      "20": 1.1446809824015496,
+      "40": 1.140230792631793,
+      "80": 1.1310923324633835
+    }
+  },
+  {
+    "link": "left_hand_little_link3",
+    "material": "DragonSkin30",
+    "N": 10.0,
+    "direction": 1,
+    "normal_N": 10.009530722729268,
+    "delta_mm": 0.8341086331320686,
+    "predicted_mm": 0.8333333333333334,
+    "static": 1.1407029933117874,
+    "kinetic": 0.9358524402627155,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.149367984814546,
+    "static_window_ms": {
+      "20": 1.1451554452908048,
+      "40": 1.1407029933117874,
+      "80": 1.1315626149216371
+    }
+  },
+  {
+    "link": "right_hand_index_link3",
+    "material": "DragonSkin30",
+    "N": 2.0,
+    "direction": -1,
+    "normal_N": 1.9926415082135815,
+    "delta_mm": 0.16606713365192063,
+    "predicted_mm": 0.16666666666666666,
+    "static": 1.1299138074052155,
+    "kinetic": 0.9358593436690441,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 7.450580596923828e-06,
+    "static_instant": 1.1385932070764508,
+    "static_window_ms": {
+      "20": 1.1343628296071688,
+      "40": 1.1299138074052155,
+      "80": 1.1207774760335911
+    }
+  },
+  {
+    "link": "right_hand_index_link3",
+    "material": "DragonSkin30",
+    "N": 10.0,
+    "direction": -1,
+    "normal_N": 10.009533648110606,
+    "delta_mm": 0.8341078103685672,
+    "predicted_mm": 0.8333333333333334,
+    "static": 1.1374216209448658,
+    "kinetic": 0.9358510956161155,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 7.450580596923828e-06,
+    "static_instant": 1.1460980127165314,
+    "static_window_ms": {
+      "20": 1.1418745873352336,
+      "40": 1.1374216209448658,
+      "80": 1.1282810655406845
+    }
+  },
+  {
+    "link": "right_hand_index_link3",
+    "material": "SmoothRubber",
+    "N": 2.0,
+    "direction": -1,
+    "normal_N": 1.9926573601237103,
+    "delta_mm": 0.16606932768792462,
+    "predicted_mm": 0.16666666666666666,
+    "static": 0.27370225656428754,
+    "kinetic": 0.2195570953897285,
+    "expected_static": 0.2790223548752378,
+    "expected_kinetic": 0.21955857432805598,
+    "unloaded_mm": 0.0,
+    "static_instant": 0.28388065887914976,
+    "static_window_ms": {
+      "20": 0.2791724807577587,
+      "40": 0.27370225656428754,
+      "80": 0.2648674777447902
+    }
+  },
+  {
+    "link": "right_hand_index_link3",
+    "material": "SmoothRubber",
+    "N": 2.0,
+    "direction": 1,
+    "normal_N": 1.9926573601237103,
+    "delta_mm": 0.16606932768792462,
+    "predicted_mm": 0.16666666666666666,
+    "static": 0.27256438795688914,
+    "kinetic": 0.21957019904530684,
+    "expected_static": 0.2790223548752378,
+    "expected_kinetic": 0.21955857432805598,
+    "unloaded_mm": 0.0,
+    "static_instant": 0.2827977231177384,
+    "static_window_ms": {
+      "20": 0.27782485155673914,
+      "40": 0.27256438795688914,
+      "80": 0.26383876782709104
+    }
+  },
+  {
+    "link": "right_hand_index_link3",
+    "material": "SmoothRubber",
+    "N": 10.0,
+    "direction": -1,
+    "normal_N": 10.009565879962196,
+    "delta_mm": 0.8341104614954054,
+    "predicted_mm": 0.8333333333333334,
+    "static": 0.27068571644790623,
+    "kinetic": 0.2195594358623977,
+    "expected_static": 0.2790223548752378,
+    "expected_kinetic": 0.21955857432805598,
+    "unloaded_mm": 7.450580596923828e-06,
+    "static_instant": 0.2797646945121808,
+    "static_window_ms": {
+      "20": 0.27502335135256734,
+      "40": 0.27068571644790623,
+      "80": 0.26156592943380896
+    }
+  },
+  {
+    "link": "right_hand_index_link3",
+    "material": "SmoothRubber",
+    "N": 10.0,
+    "direction": 1,
+    "normal_N": 10.009565879962196,
+    "delta_mm": 0.8341104614954054,
+    "predicted_mm": 0.8333333333333334,
+    "static": 0.2683684896940207,
+    "kinetic": 0.21955618523343307,
+    "expected_static": 0.2790223548752378,
+    "expected_kinetic": 0.21955857432805598,
+    "unloaded_mm": 0.0,
+    "static_instant": 0.2767091717299496,
+    "static_window_ms": {
+      "20": 0.2724701464461298,
+      "40": 0.2683684896940207,
+      "80": 0.25922842816159447
+    }
+  },
+  {
+    "link": "left_hand_index_link3",
+    "material": "DragonSkin30",
+    "N": 2.0,
+    "direction": -1,
+    "normal_N": 1.992645106432628,
+    "delta_mm": 0.1660681849608392,
+    "predicted_mm": 0.16666666666666666,
+    "static": 1.1397617348220237,
+    "kinetic": 0.9358433832576374,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.1484583098486778,
+    "static_window_ms": {
+      "20": 1.1442081682127405,
+      "40": 1.1397617348220237,
+      "80": 1.130633392367734
+    }
+  },
+  {
+    "link": "left_hand_index_link3",
+    "material": "DragonSkin30",
+    "N": 10.0,
+    "direction": -1,
+    "normal_N": 10.009547157521629,
+    "delta_mm": 0.8341098215682375,
+    "predicted_mm": 0.8333333333333334,
+    "static": 1.1341401809745884,
+    "kinetic": 0.9358516180922017,
+    "expected_static": 1.1698132483546577,
+    "expected_kinetic": 0.9358505986837261,
+    "unloaded_mm": 0.0,
+    "static_instant": 1.1428024732754192,
+    "static_window_ms": {
+      "20": 1.1385924012645585,
+      "40": 1.1341401809745884,
+      "80": 1.1249999400857238
+    }
+  },
+  {
+    "link": "left_hand_index_link3",
+    "material": "SmoothRubber",
+    "N": 2.0,
+    "direction": -1,
+    "normal_N": 1.9926467534223218,
+    "delta_mm": 0.1660681392517558,
+    "predicted_mm": 0.16666666666666666,
+    "static": 0.2750797627431178,
+    "kinetic": 0.2195730306245389,
+    "expected_static": 0.2790223548752378,
+    "expected_kinetic": 0.21955857432805598,
+    "unloaded_mm": 0.0,
+    "static_instant": 0.28467508398007646,
+    "static_window_ms": {
+      "20": 0.28060278057947297,
+      "40": 0.2750797627431178,
+      "80": 0.26601472290384287
+    }
+  },
+  {
+    "link": "left_hand_index_link3",
+    "material": "SmoothRubber",
+    "N": 2.0,
+    "direction": 1,
+    "normal_N": 1.9926467534223218,
+    "delta_mm": 0.1660681392517558,
+    "predicted_mm": 0.16666666666666666,
+    "static": 0.2750959778937046,
+    "kinetic": 0.21957183037485356,
+    "expected_static": 0.2790223548752378,
+    "expected_kinetic": 0.21955857432805598,
+    "unloaded_mm": 0.0,
+    "static_instant": 0.2847928112631557,
+    "static_window_ms": {
+      "20": 0.2807088082491427,
+      "40": 0.2750959778937046,
+      "80": 0.26600255453705574
+    }
+  },
+  {
+    "link": "left_hand_index_link3",
+    "material": "SmoothRubber",
+    "N": 10.0,
+    "direction": -1,
+    "normal_N": 10.009572824817493,
+    "delta_mm": 0.8341121070224083,
+    "predicted_mm": 0.8333333333333334,
+    "static": 0.26881100162495253,
+    "kinetic": 0.21956078953483896,
+    "expected_static": 0.2790223548752378,
+    "expected_kinetic": 0.21955857432805598,
+    "unloaded_mm": 0.0,
+    "static_instant": 0.2776720462116467,
+    "static_window_ms": {
+      "20": 0.2729711830209312,
+      "40": 0.26881100162495253,
+      "80": 0.2596937716705196
+    }
+  },
+  {
+    "link": "left_hand_index_link3",
+    "material": "SmoothRubber",
+    "N": 10.0,
+    "direction": 1,
+    "normal_N": 10.009572824817493,
+    "delta_mm": 0.8341121070224083,
+    "predicted_mm": 0.8333333333333334,
+    "static": 0.2702220479408931,
+    "kinetic": 0.2195589207578058,
+    "expected_static": 0.2790223548752378,
+    "expected_kinetic": 0.21955857432805598,
+    "unloaded_mm": 7.450580596923828e-06,
+    "static_instant": 0.27930302599670853,
+    "static_window_ms": {
+      "20": 0.2745484435716733,
+      "40": 0.2702220479408931,
+      "80": 0.2610991284763099
+    }
+  }
+]

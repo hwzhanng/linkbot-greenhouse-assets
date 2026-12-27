@@ -1,0 +1,85 @@
+{
+  "asset_sha256": "3d6fa7859bd876c43cfe838f3954d8a55d8e3fd774085b3fdaa412fffe7c6b13",
+  "solver": "1",
+  "site": "R02-P03",
+  "fruit_count": 27,
+  "target": "F_R02_P03_T02_02",
+  "id": "R02-P03/T02.02",
+  "hz": 480,
+  "steps": 2784,
+  "filtered_control": false,
+  "measured_detection": {
+    "center": [
+      -2.248835229572063,
+      -4.443473075404175,
+      1.1695015816218723
+    ],
+    "radius": 0.03797695352401232,
+    "uv": [
+      220.15731879376892,
+      41.6223435850726
+    ],
+    "radius_px": 36.901774114748214,
+    "hue": 3.0,
+    "saturation": 241.0,
+    "visible_red": 0.3398784478728378,
+    "foreground_occlusion": 0.6012155212716223,
+    "eye": [
+      -2.78,
+      -4.6400000000000015,
+      0.9709999999999999
+    ],
+    "score": 0.26847218312111
+  },
+  "detached_at_s": 1.7,
+  "fractures": {
+    "AZ_R02_P03_T02_01": {
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.00046544853830710053,
+      "relative_twist_deg": 10.798378944396973,
+      "tension_N": 12.562347412109375,
+      "limit_N": 12.349778175354004
+    },
+    "AZ_R02_P03_T02_02": {
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.0003356472006998956,
+      "relative_twist_deg": 7.785800933837891,
+      "tension_N": 12.968432426452637,
+      "limit_N": 12.392547607421875
+    }
+  },
+  "ground_contacts": [
+    "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface"
+  ],
+  "actor_impulses_Ns": {
+    "L_R02_P03_8": 5.223426111074291,
+    "T_R02_P03_T02": 30.332118860046673,
+    "F_R02_P03_T02_04": 1.2169406462110612,
+    "F_R02_P03_T02_06": 1.0384715274688405,
+    "L_R02_P03_7": 0.3184634531560701
+  },
+  "target_surface_torque_impulse_Nms": 0.0,
+  "rearmed": 11,
+  "first_fruit_xyz": [
+    -2.243077278137207,
+    -4.43914270401001,
+    1.163464903831482
+  ],
+  "last_fruit_xyz": [
+    -2.383063793182373,
+    -4.0448994636535645,
+    0.024886809289455414
+  ],
+  "peak_target_displacement_mm": 1221.2553024291992,
+  "physics_steps_s": 27.314331609866027,
+  "physics_p95_ms": 43.0157678472824,
+  "memory_start": {
+    "rss_max_MiB": 3726.53125,
+    "process_gpu": "655"
+  },
+  "memory_end": {
+    "rss_max_MiB": 3729.9453125,
+    "process_gpu": "655"
+  },
+  "contact_rows": 1986
+}

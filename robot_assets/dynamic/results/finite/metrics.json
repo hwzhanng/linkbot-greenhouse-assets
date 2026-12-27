@@ -1,0 +1,1212 @@
+{
+  "config": {
+    "physics": "Isaac Sim 5.1 / Isaac Lab 2.3.2, CPU TGS",
+    "gpu": "RTX 5090",
+    "source": "be70bb422e9b6587c41fd0f3ed64cba85c5f9f39",
+    "entry": "finite_tip.usdc",
+    "entry_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870"
+  },
+  "assembly": {
+    "total_kg": 24.352354213782547,
+    "com_m": [
+      0.00044078694558579145,
+      7.068115990664932e-06,
+      -0.38559618559401654
+    ],
+    "inertia_about_com_kgm2": [
+      [
+        1.9970487138935544,
+        -0.00274967585184363,
+        0.002885284096087397
+      ],
+      [
+        -0.00274967585184363,
+        1.323123832523716,
+        2.194882306761798e-05
+      ],
+      [
+        0.002885284096087397,
+        2.194882306761798e-05,
+        0.7859301189418202
+      ]
+    ],
+    "mass_delta_kg": 3.552713678800501e-15,
+    "com_delta_m": 1.110354602684376e-16,
+    "inertia_delta_kgm2": 4.722106729632991e-15,
+    "max_mass_readback_error_kg": 1.366191639817771e-07,
+    "max_tensor_readback_change": {
+      "masses": 0.0,
+      "coms": 0.0,
+      "inertias": 0.0,
+      "dof_limits": 0.0,
+      "dof_stiffnesses": 0.0,
+      "dof_dampings": 0.0,
+      "dof_max_forces": 0.0,
+      "dof_max_velocities": 0.0,
+      "disable_gravities": 0.0,
+      "dof_armatures": 0.0
+    },
+    "hand_kg": {
+      "left": 1.2,
+      "right": 1.2
+    },
+    "native": {
+      "bodies": 69,
+      "colliders": 164524,
+      "isolated_collision_subtrees": 71
+    },
+    "dofs": 66,
+    "actuated": 46,
+    "moves_bidirectional": 46,
+    "mimic_max_rad": 1.6156566143045448e-05
+  },
+  "load_480": {
+    "free": [
+      {
+        "joint": "L1_Joint",
+        "driver": "L1_Joint",
+        "torque_Nm": 1.0,
+        "observed_accel": 5.251978874206543,
+        "predicted_accel": 5.251982403447162
+      },
+      {
+        "joint": "R4_Joint",
+        "driver": "R4_Joint",
+        "torque_Nm": 1.0,
+        "observed_accel": 33.134666442871094,
+        "predicted_accel": 33.1346082143824
+      },
+      {
+        "joint": "right_hand_index_joint3",
+        "driver": "right_hand_index_joint2",
+        "torque_Nm": 0.03,
+        "observed_accel": 98.73680877685547,
+        "predicted_accel": 99.06162171218665
+      },
+      {
+        "joint": "left_hand_index_joint3",
+        "driver": "left_hand_index_joint2",
+        "torque_Nm": 0.03,
+        "observed_accel": 97.29591369628906,
+        "predicted_accel": 97.65918383097923
+      }
+    ],
+    "max_acceleration_relative": 0.0037197744281672884,
+    "static_spring_max_Nm": 5.377246271365266e-05,
+    "gravity_via_freefall_max_Nm": 3.2584645150990355e-05,
+    "ballast_cases": 6
+  },
+  "load_960": {
+    "free": [
+      {
+        "joint": "L1_Joint",
+        "driver": "L1_Joint",
+        "torque_Nm": 1.0,
+        "observed_accel": 5.251978874206543,
+        "predicted_accel": 5.251978910535179
+      },
+      {
+        "joint": "R4_Joint",
+        "driver": "R4_Joint",
+        "torque_Nm": 1.0,
+        "observed_accel": 33.13466262817383,
+        "predicted_accel": 33.134716035860336
+      },
+      {
+        "joint": "right_hand_index_joint3",
+        "driver": "right_hand_index_joint2",
+        "torque_Nm": 0.03,
+        "observed_accel": 98.73680114746094,
+        "predicted_accel": 99.06104161924733
+      },
+      {
+        "joint": "left_hand_index_joint3",
+        "driver": "left_hand_index_joint2",
+        "torque_Nm": 0.03,
+        "observed_accel": 97.29591369628906,
+        "predicted_accel": 97.65801517369026
+      }
+    ],
+    "max_acceleration_relative": 0.003707852107757703,
+    "static_spring_max_Nm": 0.0001271234819242295,
+    "gravity_via_freefall_max_Nm": 3.2580378668711774e-05,
+    "ballast_cases": 6
+  },
+  "geometry": {
+    "parts": 61,
+    "queries": 65204,
+    "pad_center": {
+      "right_hand_thumb_link4": {
+        "rays": 117,
+        "common": 117,
+        "miss": 0,
+        "extra": 0,
+        "p95_mm": 2.2631891071796413,
+        "max_mm": 2.4320706725120544
+      },
+      "right_hand_index_link3": {
+        "rays": 117,
+        "common": 117,
+        "miss": 0,
+        "extra": 0,
+        "p95_mm": 2.5289963930845256,
+        "max_mm": 2.718774601817131
+      },
+      "right_hand_middle_link3": {
+        "rays": 117,
+        "common": 117,
+        "miss": 0,
+        "extra": 0,
+        "p95_mm": 2.5289963930845256,
+        "max_mm": 2.718774601817131
+      },
+      "right_hand_ring_link3": {
+        "rays": 117,
+        "common": 117,
+        "miss": 0,
+        "extra": 0,
+        "p95_mm": 2.5241114199161525,
+        "max_mm": 2.7136728167533875
+      },
+      "right_hand_little_link3": {
+        "rays": 117,
+        "common": 117,
+        "miss": 0,
+        "extra": 0,
+        "p95_mm": 2.5241181254386897,
+        "max_mm": 2.713676542043686
+      },
+      "left_hand_thumb_link4": {
+        "rays": 117,
+        "common": 117,
+        "miss": 0,
+        "extra": 0,
+        "p95_mm": 2.2612757980823512,
+        "max_mm": 2.430841326713562
+      },
+      "left_hand_index_link3": {
+        "rays": 117,
+        "common": 117,
+        "miss": 0,
+        "extra": 0,
+        "p95_mm": 2.532050386071205,
+        "max_mm": 2.713177353143692
+      },
+      "left_hand_middle_link3": {
+        "rays": 117,
+        "common": 117,
+        "miss": 0,
+        "extra": 0,
+        "p95_mm": 2.5475170463323593,
+        "max_mm": 2.7292799204587936
+      },
+      "left_hand_ring_link3": {
+        "rays": 117,
+        "common": 117,
+        "miss": 0,
+        "extra": 0,
+        "p95_mm": 2.5475170463323593,
+        "max_mm": 2.7292799204587936
+      },
+      "left_hand_little_link3": {
+        "rays": 117,
+        "common": 117,
+        "miss": 0,
+        "extra": 0,
+        "p95_mm": 2.5475170463323593,
+        "max_mm": 2.7292799204587936
+      }
+    },
+    "sweeps": {
+      "right_hand_thumb_link4": {
+        "total": 117,
+        "converged": 117,
+        "p95_mm": 0.6730777277765457,
+        "max_mm": 0.989599821026272,
+        "native_triangle_sweep_p95_mm": 11.751181713437019
+      },
+      "right_hand_index_link3": {
+        "total": 117,
+        "converged": 117,
+        "p95_mm": 0.3320301874444936,
+        "max_mm": 0.4104823592671787,
+        "native_triangle_sweep_p95_mm": 11.13181548850298
+      },
+      "right_hand_middle_link3": {
+        "total": 117,
+        "converged": 117,
+        "p95_mm": 0.3320301874444936,
+        "max_mm": 0.4104823592671787,
+        "native_triangle_sweep_p95_mm": 11.13181548850298
+      },
+      "right_hand_ring_link3": {
+        "total": 117,
+        "converged": 117,
+        "p95_mm": 0.32799093953904873,
+        "max_mm": 0.4066445755064804,
+        "native_triangle_sweep_p95_mm": 11.131800476915254
+      },
+      "right_hand_little_link3": {
+        "total": 117,
+        "converged": 117,
+        "p95_mm": 0.32799506151921426,
+        "max_mm": 0.4066461159920425,
+        "native_triangle_sweep_p95_mm": 11.131829398509934
+      },
+      "left_hand_thumb_link4": {
+        "total": 117,
+        "converged": 117,
+        "p95_mm": 0.6717127915741089,
+        "max_mm": 0.9946007410870684,
+        "native_triangle_sweep_p95_mm": 11.674590556749425
+      },
+      "left_hand_index_link3": {
+        "total": 117,
+        "converged": 117,
+        "p95_mm": 0.33671795037499896,
+        "max_mm": 0.4114449856580903,
+        "native_triangle_sweep_p95_mm": 11.137689218674089
+      },
+      "left_hand_middle_link3": {
+        "total": 117,
+        "converged": 117,
+        "p95_mm": 0.33671795037499896,
+        "max_mm": 0.4114449856580903,
+        "native_triangle_sweep_p95_mm": 11.137689218674089
+      },
+      "left_hand_ring_link3": {
+        "total": 117,
+        "converged": 117,
+        "p95_mm": 0.33671795037499896,
+        "max_mm": 0.4114449856580903,
+        "native_triangle_sweep_p95_mm": 11.137689218674089
+      },
+      "left_hand_little_link3": {
+        "total": 117,
+        "converged": 117,
+        "p95_mm": 0.33671795037499896,
+        "max_mm": 0.4114449856580903,
+        "native_triangle_sweep_p95_mm": 11.137689218674089
+      }
+    },
+    "largest_body_p95_mm": [
+      5.875917803496123,
+      "left_hand_thumb_link4"
+    ],
+    "endpoint_total": 92,
+    "endpoint_contacts": 28,
+    "continuous_contacts": {
+      "right_hand_base_link / right_hand_middle_link1": 0.0,
+      "left_hand_index_link3_pad / left_hand_thumb_link4": -7.260693564603571e-06,
+      "right_hand_base_link / right_hand_thumb_link2": -2.7996589778922498e-05,
+      "right_hand_index_link3 / right_hand_middle_link2": 0.0,
+      "right_hand_index_link3 / right_hand_middle_link3_pad": -7.087504491209984e-05,
+      "right_hand_index_link3 / right_hand_middle_link3": 0.0
+    }
+  },
+  "pad_480": {
+    "cases": 32,
+    "pass_within_10pct": {
+      "static": 32,
+      "kinetic": 32
+    },
+    "worst_relative_error": {
+      "static": 0.01217245778817777,
+      "kinetic": 1.1711810505854459e-05
+    },
+    "max_pad_error_mm": 0.0006903615998632429
+  },
+  "pinch_480": [
+    {
+      "fruit": "R01-P01/T03.05",
+      "maturity": "Mature green",
+      "plateaus": [
+        {
+          "applied_N": 0.2,
+          "measured_N": [
+            0.1998269110918045,
+            0.19480036199092865
+          ],
+          "pad_compression_mm": [
+            0.016665015369653702,
+            0.016661260277032852
+          ],
+          "carriage_closure_mm": 0.0,
+          "fruit_closure_rel_to_0p2N_mm": 0.0
+        },
+        {
+          "applied_N": 2.45,
+          "measured_N": [
+            2.448193311691284,
+            2.397266149520874
+          ],
+          "pad_compression_mm": [
+            0.20418483018875122,
+            0.2041839063167572
+          ],
+          "carriage_closure_mm": 0.5006202459335327,
+          "fruit_closure_rel_to_0p2N_mm": 0.12557774782180786,
+          "spring_force_N": [
+            2.4502179622650146,
+            2.4502068758010864
+          ]
+        },
+        {
+          "applied_N": 10,
+          "measured_N": [
+            9.992794036865234,
+            9.798989295959473
+          ],
+          "pad_compression_mm": [
+            0.8304654359817505,
+            0.8264994025230408
+          ],
+          "carriage_closure_mm": 2.2182374000549316,
+          "fruit_closure_rel_to_0p2N_mm": 0.594598650932312,
+          "spring_force_N": [
+            9.965585231781006,
+            9.91799283027649
+          ]
+        },
+        {
+          "applied_N": 20,
+          "measured_N": [
+            19.989713668823242,
+            19.546733856201172
+          ],
+          "pad_compression_mm": [
+            1.6447725296020508,
+            1.6384739875793457
+          ],
+          "carriage_closure_mm": 4.524107933044434,
+          "fruit_closure_rel_to_0p2N_mm": 1.2741879224777222,
+          "spring_force_N": [
+            19.73727035522461,
+            19.66168785095215
+          ]
+        },
+        {
+          "applied_N": 0,
+          "measured_N": [
+            0.0,
+            0.0
+          ],
+          "pad_compression_mm": [
+            8.061851417551225e-07,
+            -0.0
+          ],
+          "carriage_closure_mm": -0.14160194993019104,
+          "fruit_closure_rel_to_0p2N_mm": -0.10827648639678955
+        }
+      ],
+      "projected_normal_within_15pct": [
+        true,
+        true,
+        true
+      ],
+      "spring_within_15pct": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "fruit": "R01-P01/T03.02",
+      "maturity": "Pink",
+      "plateaus": [
+        {
+          "applied_N": 0.2,
+          "measured_N": [
+            0.2007269263267517,
+            0.19483529031276703
+          ],
+          "pad_compression_mm": [
+            0.016715938225388527,
+            0.01663292944431305
+          ],
+          "carriage_closure_mm": 0.0,
+          "fruit_closure_rel_to_0p2N_mm": 0.0
+        },
+        {
+          "applied_N": 2.45,
+          "measured_N": [
+            2.448791742324829,
+            2.398447036743164
+          ],
+          "pad_compression_mm": [
+            0.20419380068778992,
+            0.20419734716415405
+          ],
+          "carriage_closure_mm": 0.7151002883911133,
+          "fruit_closure_rel_to_0p2N_mm": 0.34005802869796753,
+          "spring_force_N": [
+            2.450325608253479,
+            2.4503681659698486
+          ]
+        },
+        {
+          "applied_N": 10,
+          "measured_N": [
+            9.994634628295898,
+            9.792584419250488
+          ],
+          "pad_compression_mm": [
+            0.8052496314048767,
+            0.7251573801040649
+          ],
+          "carriage_closure_mm": 3.4005279541015625,
+          "fruit_closure_rel_to_0p2N_mm": 1.9034698009490967,
+          "spring_force_N": [
+            9.66299557685852,
+            8.70188856124878
+          ]
+        },
+        {
+          "applied_N": 20,
+          "measured_N": [
+            19.981239318847656,
+            19.590023040771484
+          ],
+          "pad_compression_mm": [
+            1.6128756999969482,
+            1.5583014488220215
+          ],
+          "carriage_closure_mm": 7.071949005126953,
+          "fruit_closure_rel_to_0p2N_mm": 3.9341211318969727,
+          "spring_force_N": [
+            19.35450839996338,
+            18.699617385864258
+          ]
+        },
+        {
+          "applied_N": 0,
+          "measured_N": [
+            0.0,
+            0.0
+          ],
+          "pad_compression_mm": [
+            8.060778782237321e-07,
+            -0.0
+          ],
+          "carriage_closure_mm": -0.3444253206253052,
+          "fruit_closure_rel_to_0p2N_mm": -0.3110772371292114
+        }
+      ],
+      "projected_normal_within_15pct": [
+        true,
+        true,
+        true
+      ],
+      "spring_within_15pct": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "fruit": "R02-P03/T02.02",
+      "maturity": "Red",
+      "plateaus": [
+        {
+          "applied_N": 0.2,
+          "measured_N": [
+            0.19985266029834747,
+            0.1958790421485901
+          ],
+          "pad_compression_mm": [
+            0.01665429398417473,
+            0.016633622348308563
+          ],
+          "carriage_closure_mm": 0.0,
+          "fruit_closure_rel_to_0p2N_mm": 0.0
+        },
+        {
+          "applied_N": 2.45,
+          "measured_N": [
+            2.4488537311553955,
+            2.399132251739502
+          ],
+          "pad_compression_mm": [
+            0.20419438183307648,
+            0.20420020818710327
+          ],
+          "carriage_closure_mm": 0.8816127777099609,
+          "fruit_closure_rel_to_0p2N_mm": 0.5065061450004578,
+          "spring_force_N": [
+            2.4503325819969177,
+            2.4504024982452393
+          ]
+        },
+        {
+          "applied_N": 10,
+          "measured_N": [
+            9.994425773620605,
+            9.823636054992676
+          ],
+          "pad_compression_mm": [
+            0.7890446782112122,
+            0.7401083707809448
+          ],
+          "carriage_closure_mm": 4.41526985168457,
+          "fruit_closure_rel_to_0p2N_mm": 2.919404983520508,
+          "spring_force_N": [
+            9.468536138534546,
+            8.881300449371338
+          ]
+        },
+        {
+          "applied_N": 20,
+          "measured_N": [
+            19.989503860473633,
+            19.655920028686523
+          ],
+          "pad_compression_mm": [
+            1.5641459226608276,
+            1.5250239372253418
+          ],
+          "carriage_closure_mm": 9.39297103881836,
+          "fruit_closure_rel_to_0p2N_mm": 6.3370890617370605,
+          "spring_force_N": [
+            18.76975107192993,
+            18.3002872467041
+          ]
+        },
+        {
+          "applied_N": 0,
+          "measured_N": [
+            0.0,
+            0.0
+          ],
+          "pad_compression_mm": [
+            8.062602319114376e-07,
+            -0.0
+          ],
+          "carriage_closure_mm": -0.5720160007476807,
+          "fruit_closure_rel_to_0p2N_mm": -0.5387288331985474
+        }
+      ],
+      "projected_normal_within_15pct": [
+        true,
+        true,
+        true
+      ],
+      "spring_within_15pct": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "fruit_480": {
+    "compression_cases": 86,
+    "friction_cases": 12,
+    "maturities": [
+      "Breaker",
+      "Deep red",
+      "Immature",
+      "Mature green",
+      "Pink",
+      "Red",
+      "Turning"
+    ],
+    "red_platen": {
+      "at_2.45N": 0.5501252081659103,
+      "at_10N": 2.813804979904804,
+      "at_20N": 6.111387577321795
+    }
+  },
+  "field_480": {
+    "summary": {
+      "asset_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870",
+      "solver": "1",
+      "site": "R02-P03",
+      "fruit_count": 27,
+      "target": "F_R02_P03_T02_02",
+      "id": "R02-P03/T02.02",
+      "hz": 480,
+      "steps": 2784,
+      "filtered_control": false,
+      "tactile_force_control": false,
+      "fruit_contact_stiffness_N_m": 0.0,
+      "force_retreat_at_s": null,
+      "measured_detection": {
+        "center": [
+          -2.248835229572063,
+          -4.443473075404175,
+          1.1695015816218723
+        ],
+        "radius": 0.03797695352401232,
+        "uv": [
+          220.15731879376892,
+          41.6223435850726
+        ],
+        "radius_px": 36.901774114748214,
+        "hue": 3.0,
+        "saturation": 241.0,
+        "visible_red": 0.3398784478728378,
+        "foreground_occlusion": 0.6012155212716223,
+        "eye": [
+          -2.78,
+          -4.6400000000000015,
+          0.9709999999999999
+        ],
+        "score": 0.26847218312111
+      },
+      "detached_at_s": null,
+      "fractures": {},
+      "ground_contacts": [],
+      "actor_impulses_Ns": {
+        "P_R02_P03_T02_04": 1.9392098144534993,
+        "F_R02_P03_T02_04": 1.414596829650599,
+        "T_R02_P03_T02": 1.2624321896096073,
+        "F_R02_P03_T02_02": 3.5933152197858287,
+        "L_R02_P03_7": 0.018997972089003452,
+        "F_R02_P03_T02_06": 0.08801722074700685
+      },
+      "target_surface_torque_impulse_Nms": 0.3268966311840448,
+      "rearmed": 1,
+      "first_fruit_xyz": [
+        -2.243077278137207,
+        -4.43914270401001,
+        1.163464903831482
+      ],
+      "last_fruit_xyz": [
+        -2.244534492492676,
+        -4.443212985992432,
+        1.16098952293396
+      ],
+      "peak_target_displacement_mm": 90.00472724437714,
+      "physics_steps_s": 6.313094932039338,
+      "physics_p95_ms": 232.7375418517476,
+      "memory_start": {
+        "rss_max_MiB": 5114.4296875,
+        "process_gpu": "655"
+      },
+      "memory_end": {
+        "rss_max_MiB": 5234.0625,
+        "process_gpu": "655"
+      },
+      "contact_rows": 2913
+    },
+    "target_loads": {
+      "peak_summed_normal_N": 9.45484197573245,
+      "peak_net_reported_contact_N": 9.450375669977815,
+      "max_equal_opposed_load_proxy_N": 2.2112030770362603,
+      "links": {
+        "right_hand_index_link3_pad": {
+          "peak_projected_normal_N": 5.552015351863342,
+          "seconds_above_20N": 0.0,
+          "normal_impulse_Ns": 0.8081522003621369
+        },
+        "right_hand_thumb_link4_pad": {
+          "peak_projected_normal_N": 1.6770697351835961,
+          "seconds_above_20N": 0.0,
+          "normal_impulse_Ns": 0.34304078337100596
+        },
+        "right_hand_index_link3": {
+          "peak_projected_normal_N": 4.570740121906584,
+          "seconds_above_20N": 0.0,
+          "normal_impulse_Ns": 2.0881117877401136
+        },
+        "right_hand_thumb_link4": {
+          "peak_projected_normal_N": 3.2648027497338368,
+          "seconds_above_20N": 0.0,
+          "normal_impulse_Ns": 0.35401051258314714
+        }
+      }
+    },
+    "commands_identical": true,
+    "control_rows": 0,
+    "control_release": null,
+    "wrist_force_difference_peak_N": 26.76006317138672,
+    "wrist_moment_difference_peak_Nm": 1.6637053489685059,
+    "final_fruit_to_wrist_m": 0.3808631888329838
+  },
+  "pad_960": {
+    "cases": 32,
+    "pass_within_10pct": {
+      "static": 32,
+      "kinetic": 32
+    },
+    "worst_relative_error": {
+      "static": 0.026086104057966963,
+      "kinetic": 2.622297117516048e-05
+    },
+    "max_pad_error_mm": 0.0007806477614950014
+  },
+  "pinch_960": [
+    {
+      "fruit": "R01-P01/T03.05",
+      "maturity": "Mature green",
+      "plateaus": [
+        {
+          "applied_N": 0.2,
+          "measured_N": [
+            0.19979643821716309,
+            0.19471175968647003
+          ],
+          "pad_compression_mm": [
+            0.0166624803096056,
+            0.01665511541068554
+          ],
+          "carriage_closure_mm": 0.0,
+          "fruit_closure_rel_to_0p2N_mm": 0.0
+        },
+        {
+          "applied_N": 2.45,
+          "measured_N": [
+            2.4481568336486816,
+            2.3976657390594482
+          ],
+          "pad_compression_mm": [
+            0.2041817009449005,
+            0.20418323576450348
+          ],
+          "carriage_closure_mm": 0.4936162829399109,
+          "fruit_closure_rel_to_0p2N_mm": 0.11856891214847565,
+          "spring_force_N": [
+            2.450180411338806,
+            2.4501988291740417
+          ]
+        },
+        {
+          "applied_N": 10,
+          "measured_N": [
+            9.992841720581055,
+            9.796780586242676
+          ],
+          "pad_compression_mm": [
+            0.827359676361084,
+            0.8260090351104736
+          ],
+          "carriage_closure_mm": 2.1873583793640137,
+          "fruit_closure_rel_to_0p2N_mm": 0.56730717420578,
+          "spring_force_N": [
+            9.928316116333008,
+            9.912108421325684
+          ]
+        },
+        {
+          "applied_N": 20,
+          "measured_N": [
+            19.990489959716797,
+            19.604461669921875
+          ],
+          "pad_compression_mm": [
+            1.6513842344284058,
+            1.6412242650985718
+          ],
+          "carriage_closure_mm": 4.461647033691406,
+          "fruit_closure_rel_to_0p2N_mm": 1.2023558616638184,
+          "spring_force_N": [
+            19.81661081314087,
+            19.69469118118286
+          ]
+        },
+        {
+          "applied_N": 0,
+          "measured_N": [
+            0.0,
+            0.0
+          ],
+          "pad_compression_mm": [
+            8.063571499405953e-07,
+            1.6065232557593845e-06
+          ],
+          "carriage_closure_mm": -0.15650531649589539,
+          "fruit_closure_rel_to_0p2N_mm": -0.12319013476371765
+        }
+      ],
+      "projected_normal_within_15pct": [
+        true,
+        true,
+        true
+      ],
+      "spring_within_15pct": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "fruit": "R01-P01/T03.02",
+      "maturity": "Pink",
+      "plateaus": [
+        {
+          "applied_N": 0.2,
+          "measured_N": [
+            0.19951514899730682,
+            0.1947452276945114
+          ],
+          "pad_compression_mm": [
+            0.01664290949702263,
+            0.01662684790790081
+          ],
+          "carriage_closure_mm": 0.0,
+          "fruit_closure_rel_to_0p2N_mm": 0.0
+        },
+        {
+          "applied_N": 2.45,
+          "measured_N": [
+            2.4484922885894775,
+            2.398282527923584
+          ],
+          "pad_compression_mm": [
+            0.20416857302188873,
+            0.20417076349258423
+          ],
+          "carriage_closure_mm": 0.711437463760376,
+          "fruit_closure_rel_to_0p2N_mm": 0.3363679051399231,
+          "spring_force_N": [
+            2.450022876262665,
+            2.4500491619110107
+          ]
+        },
+        {
+          "applied_N": 10,
+          "measured_N": [
+            9.993099212646484,
+            9.788729667663574
+          ],
+          "pad_compression_mm": [
+            0.8261923789978027,
+            0.7967231273651123
+          ],
+          "carriage_closure_mm": 3.3632774353027344,
+          "fruit_closure_rel_to_0p2N_mm": 1.7736318111419678,
+          "spring_force_N": [
+            9.914308547973633,
+            9.560677528381348
+          ]
+        },
+        {
+          "applied_N": 20,
+          "measured_N": [
+            19.97315788269043,
+            19.579933166503906
+          ],
+          "pad_compression_mm": [
+            1.6438158750534058,
+            1.6187466382980347
+          ],
+          "carriage_closure_mm": 7.034879684448242,
+          "fruit_closure_rel_to_0p2N_mm": 3.805586338043213,
+          "spring_force_N": [
+            19.72579050064087,
+            19.424959659576416
+          ]
+        },
+        {
+          "applied_N": 0,
+          "measured_N": [
+            0.0,
+            0.0
+          ],
+          "pad_compression_mm": [
+            8.063383916123712e-07,
+            -0.0
+          ],
+          "carriage_closure_mm": -0.36182063817977905,
+          "fruit_closure_rel_to_0p2N_mm": -0.32855167984962463
+        }
+      ],
+      "projected_normal_within_15pct": [
+        true,
+        true,
+        true
+      ],
+      "spring_within_15pct": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "fruit": "R02-P03/T02.02",
+      "maturity": "Red",
+      "plateaus": [
+        {
+          "applied_N": 0.2,
+          "measured_N": [
+            0.2006441205739975,
+            0.19404785335063934
+          ],
+          "pad_compression_mm": [
+            0.01672433130443096,
+            0.01667352020740509
+          ],
+          "carriage_closure_mm": 0.0,
+          "fruit_closure_rel_to_0p2N_mm": 0.0
+        },
+        {
+          "applied_N": 2.45,
+          "measured_N": [
+            2.448878049850464,
+            2.389901638031006
+          ],
+          "pad_compression_mm": [
+            0.20416860282421112,
+            0.20416635274887085
+          ],
+          "carriage_closure_mm": 0.8779875040054321,
+          "fruit_closure_rel_to_0p2N_mm": 0.5030503273010254,
+          "spring_force_N": [
+            2.4500232338905334,
+            2.44999623298645
+          ]
+        },
+        {
+          "applied_N": 10,
+          "measured_N": [
+            9.994523048400879,
+            9.805667877197266
+          ],
+          "pad_compression_mm": [
+            0.8242111802101135,
+            0.8088249564170837
+          ],
+          "carriage_closure_mm": 4.3976664543151855,
+          "fruit_closure_rel_to_0p2N_mm": 2.7980282306671143,
+          "spring_force_N": [
+            9.890534162521362,
+            9.705899477005005
+          ]
+        },
+        {
+          "applied_N": 20,
+          "measured_N": [
+            19.99171257019043,
+            19.628862380981445
+          ],
+          "pad_compression_mm": [
+            1.6361007690429688,
+            1.617660403251648
+          ],
+          "carriage_closure_mm": 9.346145629882812,
+          "fruit_closure_rel_to_0p2N_mm": 6.125782489776611,
+          "spring_force_N": [
+            19.633209228515625,
+            19.411924839019775
+          ]
+        },
+        {
+          "applied_N": 0,
+          "measured_N": [
+            0.0,
+            0.0
+          ],
+          "pad_compression_mm": [
+            8.062317533585883e-07,
+            -0.0
+          ],
+          "carriage_closure_mm": -0.5762051343917847,
+          "fruit_closure_rel_to_0p2N_mm": -0.5428081154823303
+        }
+      ],
+      "projected_normal_within_15pct": [
+        true,
+        true,
+        true
+      ],
+      "spring_within_15pct": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "fruit_960": {
+    "compression_cases": 86,
+    "friction_cases": 12,
+    "maturities": [
+      "Breaker",
+      "Deep red",
+      "Immature",
+      "Mature green",
+      "Pink",
+      "Red",
+      "Turning"
+    ],
+    "red_platen": {
+      "at_2.45N": 0.5479827523231506,
+      "at_10N": 2.8042495250701904,
+      "at_20N": 6.08201203522859
+    }
+  },
+  "field_960": {
+    "summary": {
+      "asset_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870",
+      "solver": "1",
+      "site": "R02-P03",
+      "fruit_count": 27,
+      "target": "F_R02_P03_T02_02",
+      "id": "R02-P03/T02.02",
+      "hz": 960,
+      "steps": 5568,
+      "filtered_control": false,
+      "tactile_force_control": false,
+      "fruit_contact_stiffness_N_m": 0.0,
+      "force_retreat_at_s": null,
+      "measured_detection": {
+        "center": [
+          -2.248835229572063,
+          -4.443473075404175,
+          1.1695015816218723
+        ],
+        "radius": 0.03797695352401232,
+        "uv": [
+          220.15731879376892,
+          41.6223435850726
+        ],
+        "radius_px": 36.901774114748214,
+        "hue": 3.0,
+        "saturation": 241.0,
+        "visible_red": 0.3398784478728378,
+        "foreground_occlusion": 0.6012155212716223,
+        "eye": [
+          -2.78,
+          -4.6400000000000015,
+          0.9709999999999999
+        ],
+        "score": 0.26847218312111
+      },
+      "detached_at_s": null,
+      "fractures": {},
+      "ground_contacts": [],
+      "actor_impulses_Ns": {
+        "P_R02_P03_T02_04": 2.5574248917446023,
+        "T_R02_P03_T02": 0.45988983194072686,
+        "F_R02_P03_T02_02": 9.033278136432754,
+        "F_R02_P03_T02_04": 0.4712232462303203,
+        "F_R02_P03_T02_06": 0.08587926721431337
+      },
+      "target_surface_torque_impulse_Nms": 0.4940136598290761,
+      "rearmed": 0,
+      "first_fruit_xyz": [
+        -2.243077278137207,
+        -4.43914270401001,
+        1.1635650396347046
+      ],
+      "last_fruit_xyz": [
+        -2.2467520236968994,
+        -4.443862438201904,
+        1.160725474357605
+      ],
+      "peak_target_displacement_mm": 80.38005977869034,
+      "physics_steps_s": 5.765572080771639,
+      "physics_p95_ms": 306.0647714994047,
+      "memory_start": {
+        "rss_max_MiB": 5137.16015625,
+        "process_gpu": "655"
+      },
+      "memory_end": {
+        "rss_max_MiB": 5228.296875,
+        "process_gpu": "655"
+      },
+      "contact_rows": 6219
+    },
+    "target_loads": {
+      "peak_summed_normal_N": 7.5060388851562045,
+      "peak_net_reported_contact_N": 5.075610365233293,
+      "max_equal_opposed_load_proxy_N": 2.1904603836832313,
+      "links": {
+        "right_hand_index_link3_pad": {
+          "peak_projected_normal_N": 5.368386169982746,
+          "seconds_above_20N": 0.0,
+          "normal_impulse_Ns": 4.981164810707111
+        },
+        "right_hand_thumb_link4_pad": {
+          "peak_projected_normal_N": 2.7511246531051703,
+          "seconds_above_20N": 0.0,
+          "normal_impulse_Ns": 3.2606844400809876
+        },
+        "right_hand_index_link3": {
+          "peak_projected_normal_N": 3.903777714648644,
+          "seconds_above_20N": 0.0,
+          "normal_impulse_Ns": 0.5439463324295539
+        },
+        "right_hand_thumb_link4": {
+          "peak_projected_normal_N": 3.8053787367185445,
+          "seconds_above_20N": 0.0,
+          "normal_impulse_Ns": 0.2474826669101984
+        }
+      }
+    },
+    "commands_identical": true,
+    "control_rows": 0,
+    "control_release": null,
+    "wrist_force_difference_peak_N": 21.346174240112305,
+    "wrist_moment_difference_peak_Nm": 1.5054043531417847,
+    "final_fruit_to_wrist_m": 0.36943844422291594
+  },
+  "whole": {
+    "hz": 480,
+    "solver": "1",
+    "asset_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870",
+    "plants": 132,
+    "fruit": 2992,
+    "patches": 78728,
+    "rigid_robot_links": 69,
+    "commands": 46,
+    "steps": 52,
+    "warmup": 12,
+    "timed_steps_s": 1.2110647440488451,
+    "step_ms": [
+      1814.7110880017863,
+      1324.0219869985594,
+      843.1452670010913,
+      1544.251360999624,
+      1532.0745129974966,
+      1714.9707060016226,
+      783.4247129976575,
+      786.0515040010796,
+      786.5033540001605,
+      788.9009380014613,
+      777.833580999868,
+      794.6335429987812,
+      916.1919360012689,
+      907.0361889971537,
+      902.487965002365,
+      908.0032159981783,
+      907.7140250010416,
+      941.9773830013582,
+      913.3217850030633,
+      871.9341420001001,
+      896.1219640004856,
+      934.0467020010692,
+      921.3504010003817,
+      810.6755100016017,
+      804.0161039971281,
+      798.1815439998172,
+      780.591918999562,
+      808.0132639988733,
+      804.5183229987742,
+      796.2017190002371,
+      789.2688539977826,
+      771.5276170019933,
+      795.8666810009163,
+      788.4521589985525,
+      789.7646809979051,
+      781.1440830009815,
+      791.2478700018255,
+      776.5804190021299,
+      787.056199998915,
+      782.4010270014696,
+      799.7173189978639,
+      809.8397719986679,
+      774.7376389997953,
+      801.1494610000227,
+      802.7605110000877,
+      786.9933010006207,
+      795.3211109997937,
+      791.6097470006207,
+      798.0378479987849,
+      788.3474459995341,
+      795.7592610000574,
+      808.8203359984618
+    ],
+    "peak_rss_MiB": 7476.30859375,
+    "process_GPU_MiB": "655",
+    "released": 0
+  }
+}

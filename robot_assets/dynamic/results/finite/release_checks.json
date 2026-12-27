@@ -1,0 +1,455 @@
+{
+  "measured_on_hardware": false,
+  "fixture_and_shipped_SI_equivalent": true,
+  "active_channels": 46,
+  "motion_bidirectional": 46,
+  "discrete_ripeness_order_all_loads": true,
+  "calibration_force_ceiling_per_side_N": 20.0,
+  "lateral_both_runs_inside_tested_load_range": true,
+  "lateral_both_remained_attached": true,
+  "samples_per_ripeness_pinch": 1,
+  "continuous_pinch_half_step_sensitivity": [
+    [
+      480,
+      960,
+      6,
+      9,
+      0.07320459014745095
+    ],
+    [
+      960,
+      1920,
+      9,
+      9,
+      0.035812963010127596
+    ]
+  ],
+  "rate_specific_field": {
+    "finite/480": {
+      "asset_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870",
+      "single_link_peak_N": 5.552015351863342,
+      "summed_normal_peak_N": 9.45484197573245,
+      "net_vector_peak_N": 9.450375669977815,
+      "target_released_s": null,
+      "organ_fractures": {},
+      "direct_neighbor_fruits": [
+        "F_R02_P03_T02_04",
+        "F_R02_P03_T02_06"
+      ],
+      "ground_contacts": [],
+      "restored_initial_pairs": 1,
+      "force_retreat_at_s": null,
+      "whole_workcell_link_organ_peaks": {
+        "target": {
+          "peak_N": 5.552015351863342,
+          "link": "right_hand_index_link3_pad",
+          "organ": "F_R02_P03_T02_02",
+          "step": 1641
+        },
+        "other_fruit": {
+          "peak_N": 3.5856210741515318,
+          "link": "right_hand_thumb_link4",
+          "organ": "F_R02_P03_T02_04",
+          "step": 2066
+        },
+        "stem_branch_leaf": {
+          "peak_N": 14.42059771474904,
+          "link": "right_hand_thumb_link4_pad",
+          "organ": "T_R02_P03_T02",
+          "step": 663
+        }
+      },
+      "summed_target_normal_impulse_Ns": 3.5933152840564038,
+      "withdrawal": {
+        "detached_before_open": false,
+        "wrist_withdrawal_m": 0.1547454595565796,
+        "fruit_withdrawal_projection_m": 0.03185876086354256,
+        "target_support_s_in_last_0p22s": 0.0,
+        "target_to_grasp_center_p95_m_in_last_0p22s": 0.1789807289997665,
+        "observed_radius_m": 0.03797695352401232,
+        "held_through_withdrawal": false
+      }
+    },
+    "finite/960": {
+      "asset_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870",
+      "single_link_peak_N": 5.368386169982746,
+      "summed_normal_peak_N": 7.5060388851562045,
+      "net_vector_peak_N": 5.075610365233293,
+      "target_released_s": null,
+      "organ_fractures": {},
+      "direct_neighbor_fruits": [
+        "F_R02_P03_T02_04",
+        "F_R02_P03_T02_06"
+      ],
+      "ground_contacts": [],
+      "restored_initial_pairs": 0,
+      "force_retreat_at_s": null,
+      "whole_workcell_link_organ_peaks": {
+        "target": {
+          "peak_N": 5.368386169982746,
+          "link": "right_hand_index_link3_pad",
+          "organ": "F_R02_P03_T02_02",
+          "step": 3360
+        },
+        "other_fruit": {
+          "peak_N": 3.836340093864003,
+          "link": "right_hand_thumb_link4",
+          "organ": "F_R02_P03_T02_04",
+          "step": 4245
+        },
+        "stem_branch_leaf": {
+          "peak_N": 11.250629970254728,
+          "link": "right_hand_thumb_link4_pad",
+          "organ": "T_R02_P03_T02",
+          "step": 1278
+        }
+      },
+      "summed_target_normal_impulse_Ns": 9.03327825012785,
+      "withdrawal": {
+        "detached_before_open": false,
+        "wrist_withdrawal_m": 0.1552969068288803,
+        "fruit_withdrawal_projection_m": 0.025290021672844887,
+        "target_support_s_in_last_0p22s": 0.0,
+        "target_to_grasp_center_p95_m_in_last_0p22s": 0.16844686740148784,
+        "observed_radius_m": 0.03797695352401232,
+        "held_through_withdrawal": false
+      }
+    },
+    "cradle/960": {
+      "asset_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870",
+      "single_link_peak_N": 5.053621640992345,
+      "summed_normal_peak_N": 8.695918793626852,
+      "net_vector_peak_N": 4.800096592650969,
+      "target_released_s": null,
+      "organ_fractures": {},
+      "direct_neighbor_fruits": [
+        "F_R02_P03_T02_04",
+        "F_R02_P03_T02_06"
+      ],
+      "ground_contacts": [],
+      "restored_initial_pairs": 0,
+      "force_retreat_at_s": null,
+      "whole_workcell_link_organ_peaks": {
+        "target": {
+          "peak_N": 5.053621640992345,
+          "link": "right_hand_thumb_link4_pad",
+          "organ": "F_R02_P03_T02_02",
+          "step": 2178
+        },
+        "other_fruit": {
+          "peak_N": 2.4669815350676374,
+          "link": "right_hand_thumb_link4",
+          "organ": "F_R02_P03_T02_06",
+          "step": 5172
+        },
+        "stem_branch_leaf": {
+          "peak_N": 11.250629970254728,
+          "link": "right_hand_thumb_link4_pad",
+          "organ": "T_R02_P03_T02",
+          "step": 1278
+        }
+      },
+      "summed_target_normal_impulse_Ns": 7.421434712859488,
+      "withdrawal": {
+        "detached_before_open": false,
+        "wrist_withdrawal_m": 0.15462401509284973,
+        "fruit_withdrawal_projection_m": 0.03203525021672249,
+        "target_support_s_in_last_0p22s": 0.0,
+        "target_to_grasp_center_p95_m_in_last_0p22s": 0.1721727743510359,
+        "observed_radius_m": 0.03797695352401232,
+        "held_through_withdrawal": false
+      }
+    },
+    "tracked/960": {
+      "asset_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870",
+      "single_link_peak_N": 11.848292952062327,
+      "summed_normal_peak_N": 18.348673831169755,
+      "net_vector_peak_N": 7.752149674360932,
+      "target_released_s": 3.6166666666666667,
+      "organ_fractures": {
+        "AZ_R02_P03_T02_02": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": -0.00036058714613318443,
+          "relative_twist_deg": 8.364317893981934,
+          "tension_N": 12.538214683532715,
+          "limit_N": 12.384576797485352
+        }
+      },
+      "direct_neighbor_fruits": [
+        "F_R02_P03_T02_04",
+        "F_R02_P03_T02_01",
+        "F_R02_P03_T02_03",
+        "F_R02_P03_T02_06"
+      ],
+      "ground_contacts": [
+        "/World/Crop/Context/Drain_trough___rolled_lips_001/Bent_sheet_001",
+        "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface"
+      ],
+      "restored_initial_pairs": 6,
+      "force_retreat_at_s": null,
+      "whole_workcell_link_organ_peaks": {
+        "target": {
+          "peak_N": 11.848292952062327,
+          "link": "right_hand_index_link3_pad",
+          "organ": "F_R02_P03_T02_02",
+          "step": 3359
+        },
+        "other_fruit": {
+          "peak_N": 216.2461216009188,
+          "link": "right_hand_thumb_link2",
+          "organ": "F_R02_P03_T02_04",
+          "step": 3740
+        },
+        "stem_branch_leaf": {
+          "peak_N": 11.250629970254728,
+          "link": "right_hand_thumb_link4_pad",
+          "organ": "T_R02_P03_T02",
+          "step": 1278
+        }
+      },
+      "summed_target_normal_impulse_Ns": 19.071330474558156,
+      "withdrawal": {
+        "detached_before_open": true,
+        "wrist_withdrawal_m": 0.1553269475698471,
+        "fruit_withdrawal_projection_m": 0.6117627620697021,
+        "target_support_s_in_last_0p22s": 0.0,
+        "target_to_grasp_center_p95_m_in_last_0p22s": 1.512390850798184,
+        "observed_radius_m": 0.03797695352401232,
+        "held_through_withdrawal": false
+      }
+    },
+    "product/480": {
+      "asset_sha256": "19822cad8fe15a21e3238e11b26887fde8afab6a747b47326e945f9ed866b9d9",
+      "single_link_peak_N": 9414.22288801857,
+      "summed_normal_peak_N": 11347.329872445034,
+      "net_vector_peak_N": 3952.399916198256,
+      "target_released_s": 1.8708333333333333,
+      "organ_fractures": {
+        "AZ_R02_P03_T02_02": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": 5.2205501560820267e-05,
+          "relative_twist_deg": 1.2109788656234741,
+          "tension_N": 13.280009269714355,
+          "limit_N": 12.483133316040039
+        }
+      },
+      "direct_neighbor_fruits": [
+        "F_R02_P03_T02_04",
+        "F_R02_P03_T02_03",
+        "F_R02_P03_T02_06"
+      ],
+      "ground_contacts": [],
+      "restored_initial_pairs": 5,
+      "force_retreat_at_s": null,
+      "whole_workcell_link_organ_peaks": {
+        "target": {
+          "peak_N": 9414.22288801857,
+          "link": "right_hand_index_link3_pad",
+          "organ": "F_R02_P03_T02_02",
+          "step": 1246
+        },
+        "other_fruit": {
+          "peak_N": 66.9047852317677,
+          "link": "right_hand_thumb_link2",
+          "organ": "F_R02_P03_T02_04",
+          "step": 2090
+        },
+        "stem_branch_leaf": {
+          "peak_N": 68.06678118370317,
+          "link": "right_hand_thumb_link4_pad",
+          "organ": "P_R02_P03_T02_04",
+          "step": 612
+        }
+      },
+      "summed_target_normal_impulse_Ns": 2717.1929903858836,
+      "withdrawal": {
+        "detached_before_open": true,
+        "wrist_withdrawal_m": 0.15428806841373444,
+        "fruit_withdrawal_projection_m": 0.15995310246944427,
+        "target_support_s_in_last_0p22s": 0.22083333333333333,
+        "target_to_grasp_center_p95_m_in_last_0p22s": 0.03161515884386662,
+        "observed_radius_m": 0.03797695352401232,
+        "held_through_withdrawal": true
+      }
+    },
+    "product/960": {
+      "asset_sha256": "19822cad8fe15a21e3238e11b26887fde8afab6a747b47326e945f9ed866b9d9",
+      "single_link_peak_N": 87.30674977365369,
+      "summed_normal_peak_N": 91.94626907284783,
+      "net_vector_peak_N": 42.29857395844342,
+      "target_released_s": null,
+      "organ_fractures": {},
+      "direct_neighbor_fruits": [
+        "F_R02_P03_T02_04",
+        "F_R02_P03_T02_06"
+      ],
+      "ground_contacts": [],
+      "restored_initial_pairs": 0,
+      "force_retreat_at_s": null,
+      "whole_workcell_link_organ_peaks": {
+        "target": {
+          "peak_N": 87.30674977365369,
+          "link": "right_hand_index_link3_pad",
+          "organ": "F_R02_P03_T02_02",
+          "step": 2212
+        },
+        "other_fruit": {
+          "peak_N": 22.98659800378022,
+          "link": "right_hand_thumb_link4",
+          "organ": "F_R02_P03_T02_06",
+          "step": 4811
+        },
+        "stem_branch_leaf": {
+          "peak_N": 25.694220016941138,
+          "link": "right_hand_thumb_link4_pad",
+          "organ": "P_R02_P03_T02_04",
+          "step": 1414
+        }
+      },
+      "summed_target_normal_impulse_Ns": 12.044856110814287,
+      "withdrawal": {
+        "detached_before_open": false,
+        "wrist_withdrawal_m": 0.15634065866470337,
+        "fruit_withdrawal_projection_m": 0.02287864312529564,
+        "target_support_s_in_last_0p22s": 0.0,
+        "target_to_grasp_center_p95_m_in_last_0p22s": 0.18437952564714022,
+        "observed_radius_m": 0.03797695352401232,
+        "held_through_withdrawal": false
+      }
+    },
+    "guarded/960": {
+      "asset_sha256": "19822cad8fe15a21e3238e11b26887fde8afab6a747b47326e945f9ed866b9d9",
+      "single_link_peak_N": 0.0,
+      "summed_normal_peak_N": 0.0,
+      "net_vector_peak_N": 0.0,
+      "target_released_s": null,
+      "organ_fractures": {},
+      "direct_neighbor_fruits": [],
+      "ground_contacts": [],
+      "restored_initial_pairs": 0,
+      "force_retreat_at_s": 1.371875,
+      "whole_workcell_link_organ_peaks": {
+        "target": {},
+        "other_fruit": {},
+        "stem_branch_leaf": {
+          "peak_N": 17.753690740655227,
+          "link": "right_hand_thumb_link4_pad",
+          "organ": "T_R02_P03_T02",
+          "step": 1328
+        }
+      },
+      "summed_target_normal_impulse_Ns": 0,
+      "withdrawal": {
+        "detached_before_open": false,
+        "wrist_withdrawal_m": 0.0,
+        "fruit_withdrawal_projection_m": 0.0,
+        "target_support_s_in_last_0p22s": 0.0,
+        "target_to_grasp_center_p95_m_in_last_0p22s": 0.16969849916664187,
+        "observed_radius_m": 0.03797695352401232,
+        "held_through_withdrawal": false
+      }
+    },
+    "interface/480": {
+      "asset_sha256": "19822cad8fe15a21e3238e11b26887fde8afab6a747b47326e945f9ed866b9d9",
+      "single_link_peak_N": 11647.046558640594,
+      "summed_normal_peak_N": 16572.06692056874,
+      "net_vector_peak_N": 4735.237870068109,
+      "target_released_s": 1.85625,
+      "organ_fractures": {
+        "AZ_R02_P03_T02_06": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": 0.0002634291013237089,
+          "relative_twist_deg": 4.720234394073486,
+          "tension_N": 21.79314613342285,
+          "limit_N": 20.8726863861084
+        },
+        "AZ_R02_P03_T02_04": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": -0.00031444718479178846,
+          "relative_twist_deg": 6.7869133949279785,
+          "tension_N": 18.020875930786133,
+          "limit_N": 15.378150939941406
+        },
+        "AZ_R02_P03_T02_01": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": 0.00020677213615272194,
+          "relative_twist_deg": 4.7971014976501465,
+          "tension_N": 24.316082000732422,
+          "limit_N": 12.432453155517578
+        },
+        "AZ_R02_P03_T02_03": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": -6.233640306163579e-05,
+          "relative_twist_deg": 1.3455063104629517,
+          "tension_N": 27.08824348449707,
+          "limit_N": 15.470617294311523
+        },
+        "AZ_R02_P03_T02_02": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": 0.0003069706435780972,
+          "relative_twist_deg": 7.120608806610107,
+          "tension_N": 26.282428741455078,
+          "limit_N": 12.401712417602539
+        },
+        "AZ_R02_P03_T02_05": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": -0.0002908842288888991,
+          "relative_twist_deg": 5.696732997894287,
+          "tension_N": 26.34029197692871,
+          "limit_N": 18.371877670288086
+        }
+      },
+      "direct_neighbor_fruits": [
+        "F_R02_P03_T02_04"
+      ],
+      "ground_contacts": [
+        "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface"
+      ],
+      "restored_initial_pairs": 17,
+      "force_retreat_at_s": null,
+      "whole_workcell_link_organ_peaks": {
+        "target": {
+          "peak_N": 11647.046558640594,
+          "link": "right_hand_index_link3",
+          "organ": "F_R02_P03_T02_02",
+          "step": 1110
+        },
+        "other_fruit": {
+          "peak_N": 0.9301988275092679,
+          "link": "right_hand_thumb_link4",
+          "organ": "F_R02_P03_T02_04",
+          "step": 811
+        },
+        "stem_branch_leaf": {
+          "peak_N": 68.06678118370317,
+          "link": "right_hand_thumb_link4_pad",
+          "organ": "P_R02_P03_T02_04",
+          "step": 612
+        }
+      },
+      "summed_target_normal_impulse_Ns": 1558.367669203067,
+      "withdrawal": {
+        "detached_before_open": true,
+        "wrist_withdrawal_m": 0.15405073761940002,
+        "fruit_withdrawal_projection_m": 0.11795467138290405,
+        "target_support_s_in_last_0p22s": 0.0,
+        "target_to_grasp_center_p95_m_in_last_0p22s": 1.2576873524670744,
+        "observed_radius_m": 0.03797695352401232,
+        "held_through_withdrawal": false
+      }
+    }
+  },
+  "validated_target_extractions": 0,
+  "checks": {
+    "SI_stage_and_package": true,
+    "analytical_static_within_0p02_Nm": true,
+    "all_active_axes_bidirectional": true,
+    "all_fruit_scale_probe_p95_within_0p25_mm": true,
+    "all_radii_p95_within_0p25_mm": false,
+    "material_static_and_kinetic_within_10_percent": true,
+    "all_pinch_loads_within_5_percent_step_halving": false,
+    "closed_loop_field_total_impulse_within_5_percent": false,
+    "enclosed_harvest_withdrawal_demonstrated": false,
+    "all_132_plants_loaded": true
+  }
+}

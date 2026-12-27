@@ -1,0 +1,72 @@
+{
+  "right_hand_thumb_link4": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.09545551664979082,
+    "max_mm": 0.11338174063826867,
+    "native_triangle_sweep_p95_mm": 11.751181713437019
+  },
+  "right_hand_index_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.15094154010714883,
+    "max_mm": 0.18818272452576432,
+    "native_triangle_sweep_p95_mm": 11.13181548850298
+  },
+  "right_hand_middle_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.15094154010714883,
+    "max_mm": 0.18818272452576432,
+    "native_triangle_sweep_p95_mm": 11.13181548850298
+  },
+  "right_hand_ring_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.15349773941947042,
+    "max_mm": 0.17882188477302136,
+    "native_triangle_sweep_p95_mm": 11.131800476915254
+  },
+  "right_hand_little_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.15455346073136378,
+    "max_mm": 0.17909973477738678,
+    "native_triangle_sweep_p95_mm": 11.131829398509934
+  },
+  "left_hand_thumb_link4": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.09645001314874665,
+    "max_mm": 0.11268255214761172,
+    "native_triangle_sweep_p95_mm": 11.674590556749425
+  },
+  "left_hand_index_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.16686790810640226,
+    "max_mm": 0.4222767485995045,
+    "native_triangle_sweep_p95_mm": 11.137689218674089
+  },
+  "left_hand_middle_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.16686790810640226,
+    "max_mm": 0.4222767485995045,
+    "native_triangle_sweep_p95_mm": 11.137689218674089
+  },
+  "left_hand_ring_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.16788682169303068,
+    "max_mm": 0.4215689434427967,
+    "native_triangle_sweep_p95_mm": 11.137689218674089
+  },
+  "left_hand_little_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.16686790810640226,
+    "max_mm": 0.4222767485995045,
+    "native_triangle_sweep_p95_mm": 11.137689218674089
+  }
+}

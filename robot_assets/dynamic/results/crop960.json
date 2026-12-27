@@ -1,0 +1,80 @@
+{
+  "asset_sha256": "e14c3297aefe8dba1372fa3ab2dfb90edd5755d007909b0d172bdf5b3a975661",
+  "solver": "0",
+  "site": "R02-P03",
+  "fruit_count": 27,
+  "target": "F_R02_P03_T02_02",
+  "id": "R02-P03/T02.02",
+  "hz": 960,
+  "steps": 5568,
+  "filtered_control": false,
+  "measured_detection": {
+    "center": [
+      -2.248835229572063,
+      -4.443473075404175,
+      1.1695015816218723
+    ],
+    "radius": 0.03797695352401232,
+    "uv": [
+      220.15731879376892,
+      41.6223435850726
+    ],
+    "radius_px": 36.901774114748214,
+    "hue": 3.0,
+    "saturation": 241.0,
+    "visible_red": 0.3398784478728378,
+    "foreground_occlusion": 0.6012155212716223,
+    "eye": [
+      -2.78,
+      -4.6400000000000015,
+      0.9709999999999999
+    ],
+    "score": 0.26847218312111
+  },
+  "detached_at_s": 3.334375,
+  "fractures": {
+    "AZ_R02_P03_T02_02": {
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.0012374580837786198,
+      "relative_twist_deg": 28.704553604125977,
+      "tension_N": 13.34285831451416,
+      "limit_N": 12.104338645935059
+    }
+  },
+  "ground_contacts": [
+    "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface"
+  ],
+  "actor_impulses_Ns": {
+    "L_R02_P03_8": 6.107803962008688,
+    "L_R02_P03_7": 248.11143739673943,
+    "T_R02_P03_T02": 70.36934339658048,
+    "P_R02_P03_T02_02": 0.5760819850829009,
+    "F_R02_P03_T02_02": 3.0811607766090248,
+    "P_R02_P03_T02_04": 0.13611974294714888,
+    "F_R02_P03_T02_04": 0.2347809426411973
+  },
+  "target_surface_torque_impulse_Nms": 0.0052221099555088656,
+  "rearmed": 7,
+  "first_fruit_xyz": [
+    -2.243074893951416,
+    -4.439139366149902,
+    1.163556456565857
+  ],
+  "last_fruit_xyz": [
+    -2.9471840858459473,
+    -4.18891716003418,
+    0.02916078269481659
+  ],
+  "peak_target_displacement_mm": 1390.8318281173706,
+  "physics_steps_s": 30.920790329496835,
+  "physics_p95_ms": 44.15351514853682,
+  "memory_start": {
+    "rss_max_MiB": 3680.0625,
+    "process_gpu": "655"
+  },
+  "memory_end": {
+    "rss_max_MiB": 3680.0625,
+    "process_gpu": "655"
+  },
+  "contact_rows": 9035
+}

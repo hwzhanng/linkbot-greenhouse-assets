@@ -1,0 +1,94 @@
+{
+  "asset_sha256": "3d6fa7859bd876c43cfe838f3954d8a55d8e3fd774085b3fdaa412fffe7c6b13",
+  "solver": "1",
+  "site": "R02-P03",
+  "fruit_count": 27,
+  "target": "F_R02_P03_T02_02",
+  "id": "R02-P03/T02.02",
+  "hz": 480,
+  "steps": 2784,
+  "filtered_control": false,
+  "measured_detection": {
+    "center": [
+      -2.248835229572063,
+      -4.443473075404175,
+      1.1695015816218723
+    ],
+    "radius": 0.03797695352401232,
+    "uv": [
+      220.15731879376892,
+      41.6223435850726
+    ],
+    "radius_px": 36.901774114748214,
+    "hue": 3.0,
+    "saturation": 241.0,
+    "visible_red": 0.3398784478728378,
+    "foreground_occlusion": 0.6012155212716223,
+    "eye": [
+      -2.78,
+      -4.6400000000000015,
+      0.9709999999999999
+    ],
+    "score": 0.26847218312111
+  },
+  "detached_at_s": 2.652083333333333,
+  "fractures": {
+    "AZ_R02_P03_T02_04": {
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.0012588014360517263,
+      "relative_twist_deg": 27.169509887695312,
+      "tension_N": 15.268353462219238,
+      "limit_N": 15.030059814453125
+    },
+    "AZ_R02_P03_T02_02": {
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.000360970530891791,
+      "relative_twist_deg": 8.373210906982422,
+      "tension_N": 13.73162841796875,
+      "limit_N": 12.384454727172852
+    },
+    "AZ_R02_P03_T02_06": {
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.00131904985755682,
+      "relative_twist_deg": 23.635295867919922,
+      "tension_N": 20.544904708862305,
+      "limit_N": 20.435245513916016
+    }
+  },
+  "ground_contacts": [
+    "/World/Crop/Context/Coir_slab___slab_02_001/Coir___uneven_bed_002",
+    "/World/Crop/Context/Coir_slab___slab_03_001/Coir___uneven_bed_003"
+  ],
+  "actor_impulses_Ns": {
+    "P_R02_P03_T02_04": 4.467081336038326,
+    "F_R02_P03_T02_02": 13.49736090805156,
+    "L_R02_P03_7": 0.16111240115862174,
+    "T_R02_P03_T02": 4.021308628503306,
+    "F_R02_P03_T02_03": 2.672258258352338,
+    "P_R02_P03_T02_02": 0.0017866419283675886
+  },
+  "target_surface_torque_impulse_Nms": 0.24656235560098305,
+  "rearmed": 9,
+  "first_fruit_xyz": [
+    -2.243077278137207,
+    -4.43914270401001,
+    1.163464903831482
+  ],
+  "last_fruit_xyz": [
+    -2.101055383682251,
+    -3.3942441940307617,
+    0.38261309266090393
+  ],
+  "peak_target_displacement_mm": 1312.3189210891724,
+  "physics_steps_s": 27.36581462963016,
+  "physics_p95_ms": 55.10389750052127,
+  "memory_start": {
+    "rss_max_MiB": 3725.85546875,
+    "process_gpu": "655"
+  },
+  "memory_end": {
+    "rss_max_MiB": 3727.90625,
+    "process_gpu": "655"
+  },
+  "contact_rows": 2725
+}
