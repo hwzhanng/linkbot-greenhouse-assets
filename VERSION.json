@@ -1,8 +1,8 @@
 {
-  "tag": "blender-20261121",
-  "description": "Blender 全棚、分离工程、素材与原始交付包",
-  "archive": "source/农业机器人/LinkAgent_番茄温室资产与预览.zip",
-  "sha256": "b6cd759a970337b3f17e3e946c26a8fb72eb51760aaf53bb2df3cca862cc1e70",
-  "bytes": 147747059,
-  "members": 11
+  "tag": "robot-lkls73-l20",
+  "description": "双臂双手动力学原包",
+  "archive": "robot_assets/LinkBot_LKLS73_L20.zip",
+  "sha256": "935c1f347f2ba69a969865bc101dd3d0f9a5ea1dba31136fd53d6ea51fc52a63",
+  "bytes": 36685850,
+  "members": 24
 }
