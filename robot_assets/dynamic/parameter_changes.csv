@@ -1,0 +1,566 @@
+part_or_pair,quantity,unit,old,new,scope_or_owner,evidence
+base_link,mass,kg,10.8067081992573,10.8067081992573,base_link,SDK 分件候选值；无独立称量
+L1_Link,mass,kg,1.3997199601261,1.3997199601261,L1_Link,SDK 分件候选值；无独立称量
+L2_Link,mass,kg,1.14210487960353,1.14210487960353,L2_Link,SDK 分件候选值；无独立称量
+L3_Link,mass,kg,1.2798435287888,1.2798435287888,L3_Link,SDK 分件候选值；无独立称量
+L4_Link,mass,kg,0.935504485205333,0.935504485205333,L4_Link,SDK 分件候选值；无独立称量
+L5_Link,mass,kg,0.298012293033296,0.298012293033296,L5_Link,SDK 分件候选值；无独立称量
+L6_Link,mass,kg,0.344326210144814,0.344326210144814,L6_Link,SDK 分件候选值；无独立称量
+L7_Link,mass,kg,0.143310943627726,0.143310943627726,L7_Link,SDK 分件候选值；无独立称量
+L8_Link,mass,kg,0.03,0.03,L7_Link,SDK 分件候选值；无独立称量
+R1_Link,mass,kg,1.39972022686362,1.39972022686362,R1_Link,SDK 分件候选值；无独立称量
+R2_Link,mass,kg,1.14210467744301,1.14210467744301,R2_Link,SDK 分件候选值；无独立称量
+R3_Link,mass,kg,1.27984352653686,1.27984352653686,R3_Link,SDK 分件候选值；无独立称量
+R4_Link,mass,kg,0.935504488206621,0.935504488206621,R4_Link,SDK 分件候选值；无独立称量
+R5_Link,mass,kg,0.298013716041534,0.298013716041534,R5_Link,SDK 分件候选值；无独立称量
+R6_Link,mass,kg,0.344326135276304,0.344326135276304,R6_Link,SDK 分件候选值；无独立称量
+R7_Link,mass,kg,0.143310943627727,0.143310943627727,R7_Link,SDK 分件候选值；无独立称量
+R8_Link,mass,kg,0.03,0.03,R7_Link,SDK 分件候选值；无独立称量
+right_hand_base_link,mass,kg,0.55,0.66,right_hand_base_link,厂家单手名义质量约束、分件分配估计
+right_hand_thumb_link0,mass,kg,0.028,0.0364,right_hand_thumb_link0,厂家单手名义质量约束、分件分配估计
+right_hand_thumb_link1,mass,kg,0.02,0.026,right_hand_thumb_link1,厂家单手名义质量约束、分件分配估计
+right_hand_thumb_link2,mass,kg,0.034,0.0442,right_hand_thumb_link2,厂家单手名义质量约束、分件分配估计
+right_hand_thumb_link3,mass,kg,0.02,0.026,right_hand_thumb_link3,厂家单手名义质量约束、分件分配估计
+right_hand_thumb_link4,mass,kg,0.018,0.023399999999999997,right_hand_thumb_link4,厂家单手名义质量约束、分件分配估计
+right_hand_thumb_link5,mass,kg,0.01,0.0,right_hand_thumb_link4,只保留标记坐标系
+right_hand_index_link0,mass,kg,0.012,0.016457142857142858,right_hand_index_link0,厂家单手名义质量约束、分件分配估计
+right_hand_index_link1,mass,kg,0.024,0.032914285714285715,right_hand_index_link1,厂家单手名义质量约束、分件分配估计
+right_hand_index_link2,mass,kg,0.018,0.024685714285714283,right_hand_index_link2,厂家单手名义质量约束、分件分配估计
+right_hand_index_link3,mass,kg,0.016,0.021942857142857142,right_hand_index_link3,厂家单手名义质量约束、分件分配估计
+right_hand_index_link4,mass,kg,0.01,0.0,right_hand_index_link3,只保留标记坐标系
+right_hand_middle_link0,mass,kg,0.012,0.016457142857142858,right_hand_middle_link0,厂家单手名义质量约束、分件分配估计
+right_hand_middle_link1,mass,kg,0.024,0.032914285714285715,right_hand_middle_link1,厂家单手名义质量约束、分件分配估计
+right_hand_middle_link2,mass,kg,0.018,0.024685714285714283,right_hand_middle_link2,厂家单手名义质量约束、分件分配估计
+right_hand_middle_link3,mass,kg,0.016,0.021942857142857142,right_hand_middle_link3,厂家单手名义质量约束、分件分配估计
+right_hand_middle_link4,mass,kg,0.01,0.0,right_hand_middle_link3,只保留标记坐标系
+right_hand_ring_link0,mass,kg,0.012,0.016457142857142858,right_hand_ring_link0,厂家单手名义质量约束、分件分配估计
+right_hand_ring_link1,mass,kg,0.024,0.032914285714285715,right_hand_ring_link1,厂家单手名义质量约束、分件分配估计
+right_hand_ring_link2,mass,kg,0.018,0.024685714285714283,right_hand_ring_link2,厂家单手名义质量约束、分件分配估计
+right_hand_ring_link3,mass,kg,0.016,0.021942857142857142,right_hand_ring_link3,厂家单手名义质量约束、分件分配估计
+right_hand_ring_link4,mass,kg,0.01,0.0,right_hand_ring_link3,只保留标记坐标系
+right_hand_little_link0,mass,kg,0.012,0.016457142857142858,right_hand_little_link0,厂家单手名义质量约束、分件分配估计
+right_hand_little_link1,mass,kg,0.024,0.032914285714285715,right_hand_little_link1,厂家单手名义质量约束、分件分配估计
+right_hand_little_link2,mass,kg,0.018,0.024685714285714283,right_hand_little_link2,厂家单手名义质量约束、分件分配估计
+right_hand_little_link3,mass,kg,0.016,0.021942857142857142,right_hand_little_link3,厂家单手名义质量约束、分件分配估计
+right_hand_little_link4,mass,kg,0.01,0.0,right_hand_little_link3,只保留标记坐标系
+left_hand_base_link,mass,kg,0.55,0.66,left_hand_base_link,厂家单手名义质量约束、分件分配估计
+left_hand_thumb_link0,mass,kg,0.028,0.0364,left_hand_thumb_link0,厂家单手名义质量约束、分件分配估计
+left_hand_thumb_link1,mass,kg,0.02,0.026,left_hand_thumb_link1,厂家单手名义质量约束、分件分配估计
+left_hand_thumb_link2,mass,kg,0.034,0.0442,left_hand_thumb_link2,厂家单手名义质量约束、分件分配估计
+left_hand_thumb_link3,mass,kg,0.02,0.026,left_hand_thumb_link3,厂家单手名义质量约束、分件分配估计
+left_hand_thumb_link4,mass,kg,0.018,0.023399999999999997,left_hand_thumb_link4,厂家单手名义质量约束、分件分配估计
+left_hand_thumb_link5,mass,kg,0.01,0.0,left_hand_thumb_link4,只保留标记坐标系
+left_hand_index_link0,mass,kg,0.012,0.016457142857142858,left_hand_index_link0,厂家单手名义质量约束、分件分配估计
+left_hand_index_link1,mass,kg,0.024,0.032914285714285715,left_hand_index_link1,厂家单手名义质量约束、分件分配估计
+left_hand_index_link2,mass,kg,0.018,0.024685714285714283,left_hand_index_link2,厂家单手名义质量约束、分件分配估计
+left_hand_index_link3,mass,kg,0.016,0.021942857142857142,left_hand_index_link3,厂家单手名义质量约束、分件分配估计
+left_hand_index_link4,mass,kg,0.01,0.0,left_hand_index_link3,只保留标记坐标系
+left_hand_middle_link0,mass,kg,0.012,0.016457142857142858,left_hand_middle_link0,厂家单手名义质量约束、分件分配估计
+left_hand_middle_link1,mass,kg,0.024,0.032914285714285715,left_hand_middle_link1,厂家单手名义质量约束、分件分配估计
+left_hand_middle_link2,mass,kg,0.018,0.024685714285714283,left_hand_middle_link2,厂家单手名义质量约束、分件分配估计
+left_hand_middle_link3,mass,kg,0.016,0.021942857142857142,left_hand_middle_link3,厂家单手名义质量约束、分件分配估计
+left_hand_middle_link4,mass,kg,0.01,0.0,left_hand_middle_link3,只保留标记坐标系
+left_hand_ring_link0,mass,kg,0.012,0.016457142857142858,left_hand_ring_link0,厂家单手名义质量约束、分件分配估计
+left_hand_ring_link1,mass,kg,0.024,0.032914285714285715,left_hand_ring_link1,厂家单手名义质量约束、分件分配估计
+left_hand_ring_link2,mass,kg,0.018,0.024685714285714283,left_hand_ring_link2,厂家单手名义质量约束、分件分配估计
+left_hand_ring_link3,mass,kg,0.016,0.021942857142857142,left_hand_ring_link3,厂家单手名义质量约束、分件分配估计
+left_hand_ring_link4,mass,kg,0.01,0.0,left_hand_ring_link3,只保留标记坐标系
+left_hand_little_link0,mass,kg,0.012,0.016457142857142858,left_hand_little_link0,厂家单手名义质量约束、分件分配估计
+left_hand_little_link1,mass,kg,0.024,0.032914285714285715,left_hand_little_link1,厂家单手名义质量约束、分件分配估计
+left_hand_little_link2,mass,kg,0.018,0.024685714285714283,left_hand_little_link2,厂家单手名义质量约束、分件分配估计
+left_hand_little_link3,mass,kg,0.016,0.021942857142857142,left_hand_little_link3,厂家单手名义质量约束、分件分配估计
+left_hand_little_link4,mass,kg,0.01,0.0,left_hand_little_link3,只保留标记坐标系
+L1_Joint,positive_motor_effort_limit,N m,80,80.0,arm,工作上限的工程先验
+L1_Joint,lower_limit,rad,-2.91,-2.91,arm,源几何行程与联动限位交集
+L1_Joint,upper_limit,rad,2.91,2.91,arm,源几何行程与联动限位交集
+L1_Joint,speed_limit,rad/s,10.47,1.5,arm,工作速度先验
+L1_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+L1_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+L1_Joint,angular_drive_stiffness,N m/rad,,600,arm,角位置力驱动工程先验
+L1_Joint,angular_drive_damping,N m s/rad,,40,arm,角速度阻尼工程先验
+L2_Joint,positive_motor_effort_limit,N m,80,80.0,arm,工作上限的工程先验
+L2_Joint,lower_limit,rad,-0.07,-0.07,arm,源几何行程与联动限位交集
+L2_Joint,upper_limit,rad,3.2,3.2,arm,源几何行程与联动限位交集
+L2_Joint,speed_limit,rad/s,10.47,1.5,arm,工作速度先验
+L2_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+L2_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+L2_Joint,angular_drive_stiffness,N m/rad,,600,arm,角位置力驱动工程先验
+L2_Joint,angular_drive_damping,N m s/rad,,40,arm,角速度阻尼工程先验
+L3_Joint,positive_motor_effort_limit,N m,36,36.0,arm,工作上限的工程先验
+L3_Joint,lower_limit,rad,-2.69,-2.69,arm,源几何行程与联动限位交集
+L3_Joint,upper_limit,rad,2.69,2.69,arm,源几何行程与联动限位交集
+L3_Joint,speed_limit,rad/s,9.1,1.5,arm,工作速度先验
+L3_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+L3_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+L3_Joint,angular_drive_stiffness,N m/rad,,300,arm,角位置力驱动工程先验
+L3_Joint,angular_drive_damping,N m s/rad,,20,arm,角速度阻尼工程先验
+L4_Joint,positive_motor_effort_limit,N m,36,36.0,arm,工作上限的工程先验
+L4_Joint,lower_limit,rad,-2.05,-2.05,arm,源几何行程与联动限位交集
+L4_Joint,upper_limit,rad,2.05,2.05,arm,源几何行程与联动限位交集
+L4_Joint,speed_limit,rad/s,9.1,1.5,arm,工作速度先验
+L4_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+L4_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+L4_Joint,angular_drive_stiffness,N m/rad,,300,arm,角位置力驱动工程先验
+L4_Joint,angular_drive_damping,N m s/rad,,20,arm,角速度阻尼工程先验
+L5_Joint,positive_motor_effort_limit,N m,36,36.0,arm,工作上限的工程先验
+L5_Joint,lower_limit,rad,-2.69,-2.69,arm,源几何行程与联动限位交集
+L5_Joint,upper_limit,rad,2.69,2.69,arm,源几何行程与联动限位交集
+L5_Joint,speed_limit,rad/s,9.1,1.5,arm,工作速度先验
+L5_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+L5_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+L5_Joint,angular_drive_stiffness,N m/rad,,150,arm,角位置力驱动工程先验
+L5_Joint,angular_drive_damping,N m s/rad,,10,arm,角速度阻尼工程先验
+L6_Joint,positive_motor_effort_limit,N m,18,18.0,arm,工作上限的工程先验
+L6_Joint,lower_limit,rad,-1.59,-1.59,arm,源几何行程与联动限位交集
+L6_Joint,upper_limit,rad,1.59,1.59,arm,源几何行程与联动限位交集
+L6_Joint,speed_limit,rad/s,7.33,1.5,arm,工作速度先验
+L6_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+L6_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+L6_Joint,angular_drive_stiffness,N m/rad,,80,arm,角位置力驱动工程先验
+L6_Joint,angular_drive_damping,N m s/rad,,6,arm,角速度阻尼工程先验
+L7_Joint,positive_motor_effort_limit,N m,18,18.0,arm,工作上限的工程先验
+L7_Joint,lower_limit,rad,-1.59,-1.59,arm,源几何行程与联动限位交集
+L7_Joint,upper_limit,rad,1.59,1.59,arm,源几何行程与联动限位交集
+L7_Joint,speed_limit,rad/s,7.33,1.5,arm,工作速度先验
+L7_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+L7_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+L7_Joint,angular_drive_stiffness,N m/rad,,60,arm,角位置力驱动工程先验
+L7_Joint,angular_drive_damping,N m s/rad,,5,arm,角速度阻尼工程先验
+R1_Joint,positive_motor_effort_limit,N m,80,80.0,arm,工作上限的工程先验
+R1_Joint,lower_limit,rad,-2.91,-2.91,arm,源几何行程与联动限位交集
+R1_Joint,upper_limit,rad,2.91,2.91,arm,源几何行程与联动限位交集
+R1_Joint,speed_limit,rad/s,10.47,1.5,arm,工作速度先验
+R1_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+R1_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+R1_Joint,angular_drive_stiffness,N m/rad,,600,arm,角位置力驱动工程先验
+R1_Joint,angular_drive_damping,N m s/rad,,40,arm,角速度阻尼工程先验
+R2_Joint,positive_motor_effort_limit,N m,80,80.0,arm,工作上限的工程先验
+R2_Joint,lower_limit,rad,-3.2,-3.2,arm,源几何行程与联动限位交集
+R2_Joint,upper_limit,rad,0.07,0.07,arm,源几何行程与联动限位交集
+R2_Joint,speed_limit,rad/s,10.47,1.5,arm,工作速度先验
+R2_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+R2_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+R2_Joint,angular_drive_stiffness,N m/rad,,600,arm,角位置力驱动工程先验
+R2_Joint,angular_drive_damping,N m s/rad,,40,arm,角速度阻尼工程先验
+R3_Joint,positive_motor_effort_limit,N m,36,36.0,arm,工作上限的工程先验
+R3_Joint,lower_limit,rad,-2.69,-2.69,arm,源几何行程与联动限位交集
+R3_Joint,upper_limit,rad,2.69,2.69,arm,源几何行程与联动限位交集
+R3_Joint,speed_limit,rad/s,9.1,1.5,arm,工作速度先验
+R3_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+R3_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+R3_Joint,angular_drive_stiffness,N m/rad,,300,arm,角位置力驱动工程先验
+R3_Joint,angular_drive_damping,N m s/rad,,20,arm,角速度阻尼工程先验
+R4_Joint,positive_motor_effort_limit,N m,36,36.0,arm,工作上限的工程先验
+R4_Joint,lower_limit,rad,-2.05,-2.05,arm,源几何行程与联动限位交集
+R4_Joint,upper_limit,rad,2.05,2.05,arm,源几何行程与联动限位交集
+R4_Joint,speed_limit,rad/s,9.1,1.5,arm,工作速度先验
+R4_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+R4_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+R4_Joint,angular_drive_stiffness,N m/rad,,300,arm,角位置力驱动工程先验
+R4_Joint,angular_drive_damping,N m s/rad,,20,arm,角速度阻尼工程先验
+R5_Joint,positive_motor_effort_limit,N m,36,36.0,arm,工作上限的工程先验
+R5_Joint,lower_limit,rad,-2.69,-2.69,arm,源几何行程与联动限位交集
+R5_Joint,upper_limit,rad,2.69,2.69,arm,源几何行程与联动限位交集
+R5_Joint,speed_limit,rad/s,9.1,1.5,arm,工作速度先验
+R5_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+R5_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+R5_Joint,angular_drive_stiffness,N m/rad,,150,arm,角位置力驱动工程先验
+R5_Joint,angular_drive_damping,N m s/rad,,10,arm,角速度阻尼工程先验
+R6_Joint,positive_motor_effort_limit,N m,18,18.0,arm,工作上限的工程先验
+R6_Joint,lower_limit,rad,-1.59,-1.59,arm,源几何行程与联动限位交集
+R6_Joint,upper_limit,rad,1.59,1.59,arm,源几何行程与联动限位交集
+R6_Joint,speed_limit,rad/s,7.33,1.5,arm,工作速度先验
+R6_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+R6_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+R6_Joint,angular_drive_stiffness,N m/rad,,80,arm,角位置力驱动工程先验
+R6_Joint,angular_drive_damping,N m s/rad,,6,arm,角速度阻尼工程先验
+R7_Joint,positive_motor_effort_limit,N m,18,18.0,arm,工作上限的工程先验
+R7_Joint,lower_limit,rad,-1.59,-1.59,arm,源几何行程与联动限位交集
+R7_Joint,upper_limit,rad,1.59,1.59,arm,源几何行程与联动限位交集
+R7_Joint,speed_limit,rad/s,7.33,1.5,arm,工作速度先验
+R7_Joint,reflected_armature,kg m^2,,0.01,arm,传动惯量估计，另有原生脉冲试验
+R7_Joint,joint_friction_coefficient,1,,0.02,arm,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+R7_Joint,angular_drive_stiffness,N m/rad,,60,arm,角位置力驱动工程先验
+R7_Joint,angular_drive_damping,N m s/rad,,5,arm,角速度阻尼工程先验
+right_hand_thumb_joint0,positive_motor_effort_limit,N m,100,0.25,hand_active,工作上限的工程先验
+right_hand_thumb_joint0,lower_limit,rad,-0.49,-0.49,hand_active,源几何行程与联动限位交集
+right_hand_thumb_joint0,upper_limit,rad,1.05,1.05,hand_active,源几何行程与联动限位交集
+right_hand_thumb_joint0,speed_limit,rad/s,1,0.5,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_thumb_joint0,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_thumb_joint0,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_thumb_joint0,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+right_hand_thumb_joint0,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_thumb_joint0,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+right_hand_thumb_joint1,positive_motor_effort_limit,N m,100,0.25,hand_active,工作上限的工程先验
+right_hand_thumb_joint1,lower_limit,rad,-1.45,-1.45,hand_active,源几何行程与联动限位交集
+right_hand_thumb_joint1,upper_limit,rad,0,0.0,hand_active,源几何行程与联动限位交集
+right_hand_thumb_joint1,speed_limit,rad/s,1,0.4,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_thumb_joint1,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_thumb_joint1,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_thumb_joint1,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+right_hand_thumb_joint1,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_thumb_joint1,reference_deadband,encoder raw,,3,hand_active,SDK 原单位，仅作记录
+right_hand_thumb_joint2,positive_motor_effort_limit,N m,100,0.4,hand_active,工作上限的工程先验
+right_hand_thumb_joint2,lower_limit,rad,0,0.0,hand_active,源几何行程与联动限位交集
+right_hand_thumb_joint2,upper_limit,rad,0.84,0.84,hand_active,源几何行程与联动限位交集
+right_hand_thumb_joint2,speed_limit,rad/s,1,1.0685,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_thumb_joint2,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_thumb_joint2,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_thumb_joint2,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+right_hand_thumb_joint2,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_thumb_joint2,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+right_hand_thumb_joint3,positive_motor_effort_limit,N m,100,0.3,hand_active,工作上限的工程先验
+right_hand_thumb_joint3,lower_limit,rad,0,0.04094594594594594,hand_active,源几何行程与联动限位交集
+right_hand_thumb_joint3,upper_limit,rad,1.32,1.2481531531531531,hand_active,源几何行程与联动限位交集
+right_hand_thumb_joint3,speed_limit,rad/s,1,1.6148,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_thumb_joint3,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_thumb_joint3,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_thumb_joint3,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+right_hand_thumb_joint3,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_thumb_joint3,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+right_hand_thumb_joint4,positive_motor_effort_limit,N m,100,,passive,被动机械约束
+right_hand_thumb_joint4,lower_limit,rad,0,0.0,passive,源几何行程与联动限位交集
+right_hand_thumb_joint4,upper_limit,rad,1.34,1.34,passive,源几何行程与联动限位交集
+right_hand_thumb_joint4,speed_limit,rad/s,1,1.7924280000000001,passive,G20 左手速度标定及从动比例；右手迁移
+right_hand_thumb_joint4,reflected_armature,kg m^2,0.0,5e-05,passive,传动惯量估计，另有原生脉冲试验
+right_hand_thumb_joint4,joint_friction_coefficient,1,,0.002,passive,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_index_joint0,positive_motor_effort_limit,N m,100,0.15,hand_active,工作上限的工程先验
+right_hand_index_joint0,lower_limit,rad,-0.26,-0.26,hand_active,源几何行程与联动限位交集
+right_hand_index_joint0,upper_limit,rad,0.26,0.26,hand_active,源几何行程与联动限位交集
+right_hand_index_joint0,speed_limit,rad/s,1,0.2,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_index_joint0,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_index_joint0,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_index_joint0,angular_drive_stiffness,N m/rad,,4.0,hand_active,角位置力驱动工程先验
+right_hand_index_joint0,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_index_joint0,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+right_hand_index_joint1,positive_motor_effort_limit,N m,100,0.6,hand_active,工作上限的工程先验
+right_hand_index_joint1,lower_limit,rad,0,0.0,hand_active,源几何行程与联动限位交集
+right_hand_index_joint1,upper_limit,rad,1.66,1.66,hand_active,源几何行程与联动限位交集
+right_hand_index_joint1,speed_limit,rad/s,1,3.1523,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_index_joint1,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_index_joint1,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_index_joint1,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+right_hand_index_joint1,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_index_joint1,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+right_hand_index_joint2,positive_motor_effort_limit,N m,100,0.35,hand_active,工作上限的工程先验
+right_hand_index_joint2,lower_limit,rad,0,0.04835106382978723,hand_active,源几何行程与联动限位交集
+right_hand_index_joint2,upper_limit,rad,1.36,1.36,hand_active,源几何行程与联动限位交集
+right_hand_index_joint2,speed_limit,rad/s,1,2.4061,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_index_joint2,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_index_joint2,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_index_joint2,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+right_hand_index_joint2,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_index_joint2,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+right_hand_index_joint3,positive_motor_effort_limit,N m,100,,passive,被动机械约束
+right_hand_index_joint3,lower_limit,rad,0,0.0,passive,源几何行程与联动限位交集
+right_hand_index_joint3,upper_limit,rad,1.48,1.48,passive,源几何行程与联动限位交集
+right_hand_index_joint3,speed_limit,rad/s,1,2.2617339999999997,passive,G20 左手速度标定及从动比例；右手迁移
+right_hand_index_joint3,reflected_armature,kg m^2,0.0,5e-05,passive,传动惯量估计，另有原生脉冲试验
+right_hand_index_joint3,joint_friction_coefficient,1,,0.002,passive,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_middle_joint0,positive_motor_effort_limit,N m,100,0.15,hand_active,工作上限的工程先验
+right_hand_middle_joint0,lower_limit,rad,-0.26,-0.26,hand_active,源几何行程与联动限位交集
+right_hand_middle_joint0,upper_limit,rad,0.26,0.26,hand_active,源几何行程与联动限位交集
+right_hand_middle_joint0,speed_limit,rad/s,1,0.2,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_middle_joint0,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_middle_joint0,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_middle_joint0,angular_drive_stiffness,N m/rad,,4.0,hand_active,角位置力驱动工程先验
+right_hand_middle_joint0,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_middle_joint0,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+right_hand_middle_joint1,positive_motor_effort_limit,N m,100,0.6,hand_active,工作上限的工程先验
+right_hand_middle_joint1,lower_limit,rad,0,0.0,hand_active,源几何行程与联动限位交集
+right_hand_middle_joint1,upper_limit,rad,1.66,1.66,hand_active,源几何行程与联动限位交集
+right_hand_middle_joint1,speed_limit,rad/s,1,3.1158,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_middle_joint1,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_middle_joint1,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_middle_joint1,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+right_hand_middle_joint1,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_middle_joint1,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+right_hand_middle_joint2,positive_motor_effort_limit,N m,100,0.35,hand_active,工作上限的工程先验
+right_hand_middle_joint2,lower_limit,rad,0,0.04835106382978723,hand_active,源几何行程与联动限位交集
+right_hand_middle_joint2,upper_limit,rad,1.36,1.36,hand_active,源几何行程与联动限位交集
+right_hand_middle_joint2,speed_limit,rad/s,1,2.3382,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_middle_joint2,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_middle_joint2,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_middle_joint2,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+right_hand_middle_joint2,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_middle_joint2,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+right_hand_middle_joint3,positive_motor_effort_limit,N m,100,,passive,被动机械约束
+right_hand_middle_joint3,lower_limit,rad,0,0.0,passive,源几何行程与联动限位交集
+right_hand_middle_joint3,upper_limit,rad,1.48,1.48,passive,源几何行程与联动限位交集
+right_hand_middle_joint3,speed_limit,rad/s,1,2.197908,passive,G20 左手速度标定及从动比例；右手迁移
+right_hand_middle_joint3,reflected_armature,kg m^2,0.0,5e-05,passive,传动惯量估计，另有原生脉冲试验
+right_hand_middle_joint3,joint_friction_coefficient,1,,0.002,passive,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_ring_joint0,positive_motor_effort_limit,N m,100,0.15,hand_active,工作上限的工程先验
+right_hand_ring_joint0,lower_limit,rad,-0.26,-0.26,hand_active,源几何行程与联动限位交集
+right_hand_ring_joint0,upper_limit,rad,0.26,0.26,hand_active,源几何行程与联动限位交集
+right_hand_ring_joint0,speed_limit,rad/s,1,0.2,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_ring_joint0,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_ring_joint0,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_ring_joint0,angular_drive_stiffness,N m/rad,,4.0,hand_active,角位置力驱动工程先验
+right_hand_ring_joint0,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_ring_joint0,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+right_hand_ring_joint1,positive_motor_effort_limit,N m,100,0.6,hand_active,工作上限的工程先验
+right_hand_ring_joint1,lower_limit,rad,0,0.0,hand_active,源几何行程与联动限位交集
+right_hand_ring_joint1,upper_limit,rad,1.66,1.66,hand_active,源几何行程与联动限位交集
+right_hand_ring_joint1,speed_limit,rad/s,1,3.0806,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_ring_joint1,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_ring_joint1,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_ring_joint1,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+right_hand_ring_joint1,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_ring_joint1,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+right_hand_ring_joint2,positive_motor_effort_limit,N m,100,0.35,hand_active,工作上限的工程先验
+right_hand_ring_joint2,lower_limit,rad,0,0.04835106382978723,hand_active,源几何行程与联动限位交集
+right_hand_ring_joint2,upper_limit,rad,1.36,1.36,hand_active,源几何行程与联动限位交集
+right_hand_ring_joint2,speed_limit,rad/s,1,2.5159,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_ring_joint2,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_ring_joint2,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_ring_joint2,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+right_hand_ring_joint2,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_ring_joint2,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+right_hand_ring_joint3,positive_motor_effort_limit,N m,100,,passive,被动机械约束
+right_hand_ring_joint3,lower_limit,rad,0,0.0,passive,源几何行程与联动限位交集
+right_hand_ring_joint3,upper_limit,rad,1.48,1.48,passive,源几何行程与联动限位交集
+right_hand_ring_joint3,speed_limit,rad/s,1,2.3649459999999998,passive,G20 左手速度标定及从动比例；右手迁移
+right_hand_ring_joint3,reflected_armature,kg m^2,0.0,5e-05,passive,传动惯量估计，另有原生脉冲试验
+right_hand_ring_joint3,joint_friction_coefficient,1,,0.002,passive,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_little_joint0,positive_motor_effort_limit,N m,100,0.15,hand_active,工作上限的工程先验
+right_hand_little_joint0,lower_limit,rad,-0.26,-0.26,hand_active,源几何行程与联动限位交集
+right_hand_little_joint0,upper_limit,rad,0.26,0.26,hand_active,源几何行程与联动限位交集
+right_hand_little_joint0,speed_limit,rad/s,1,0.2,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_little_joint0,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_little_joint0,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_little_joint0,angular_drive_stiffness,N m/rad,,4.0,hand_active,角位置力驱动工程先验
+right_hand_little_joint0,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_little_joint0,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+right_hand_little_joint1,positive_motor_effort_limit,N m,100,0.6,hand_active,工作上限的工程先验
+right_hand_little_joint1,lower_limit,rad,0,0.0,hand_active,源几何行程与联动限位交集
+right_hand_little_joint1,upper_limit,rad,1.66,1.66,hand_active,源几何行程与联动限位交集
+right_hand_little_joint1,speed_limit,rad/s,1,3.0013,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_little_joint1,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_little_joint1,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_little_joint1,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+right_hand_little_joint1,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_little_joint1,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+right_hand_little_joint2,positive_motor_effort_limit,N m,100,0.35,hand_active,工作上限的工程先验
+right_hand_little_joint2,lower_limit,rad,0,0.04835106382978723,hand_active,源几何行程与联动限位交集
+right_hand_little_joint2,upper_limit,rad,1.36,1.36,hand_active,源几何行程与联动限位交集
+right_hand_little_joint2,speed_limit,rad/s,1,2.4225,hand_active,G20 左手速度标定及从动比例；右手迁移
+right_hand_little_joint2,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+right_hand_little_joint2,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_little_joint2,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+right_hand_little_joint2,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+right_hand_little_joint2,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+right_hand_little_joint3,positive_motor_effort_limit,N m,100,,passive,被动机械约束
+right_hand_little_joint3,lower_limit,rad,0,0.0,passive,源几何行程与联动限位交集
+right_hand_little_joint3,upper_limit,rad,1.48,1.48,passive,源几何行程与联动限位交集
+right_hand_little_joint3,speed_limit,rad/s,1,2.27715,passive,G20 左手速度标定及从动比例；右手迁移
+right_hand_little_joint3,reflected_armature,kg m^2,0.0,5e-05,passive,传动惯量估计，另有原生脉冲试验
+right_hand_little_joint3,joint_friction_coefficient,1,,0.002,passive,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_thumb_joint0,positive_motor_effort_limit,N m,100,0.25,hand_active,工作上限的工程先验
+left_hand_thumb_joint0,lower_limit,rad,-1.05,-1.05,hand_active,源几何行程与联动限位交集
+left_hand_thumb_joint0,upper_limit,rad,0.49,0.49,hand_active,源几何行程与联动限位交集
+left_hand_thumb_joint0,speed_limit,rad/s,1,0.5,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_thumb_joint0,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_thumb_joint0,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_thumb_joint0,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+left_hand_thumb_joint0,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_thumb_joint0,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+left_hand_thumb_joint1,positive_motor_effort_limit,N m,100,0.25,hand_active,工作上限的工程先验
+left_hand_thumb_joint1,lower_limit,rad,0,0.0,hand_active,源几何行程与联动限位交集
+left_hand_thumb_joint1,upper_limit,rad,1.45,1.45,hand_active,源几何行程与联动限位交集
+left_hand_thumb_joint1,speed_limit,rad/s,1,0.4,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_thumb_joint1,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_thumb_joint1,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_thumb_joint1,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+left_hand_thumb_joint1,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_thumb_joint1,reference_deadband,encoder raw,,3,hand_active,SDK 原单位，仅作记录
+left_hand_thumb_joint2,positive_motor_effort_limit,N m,100,0.4,hand_active,工作上限的工程先验
+left_hand_thumb_joint2,lower_limit,rad,0,0.0,hand_active,源几何行程与联动限位交集
+left_hand_thumb_joint2,upper_limit,rad,0.84,0.84,hand_active,源几何行程与联动限位交集
+left_hand_thumb_joint2,speed_limit,rad/s,1,1.0685,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_thumb_joint2,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_thumb_joint2,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_thumb_joint2,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+left_hand_thumb_joint2,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_thumb_joint2,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+left_hand_thumb_joint3,positive_motor_effort_limit,N m,100,0.3,hand_active,工作上限的工程先验
+left_hand_thumb_joint3,lower_limit,rad,0,0.04094594594594594,hand_active,源几何行程与联动限位交集
+left_hand_thumb_joint3,upper_limit,rad,1.32,1.2481531531531531,hand_active,源几何行程与联动限位交集
+left_hand_thumb_joint3,speed_limit,rad/s,1,1.6148,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_thumb_joint3,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_thumb_joint3,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_thumb_joint3,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+left_hand_thumb_joint3,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_thumb_joint3,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+left_hand_thumb_joint4,positive_motor_effort_limit,N m,100,,passive,被动机械约束
+left_hand_thumb_joint4,lower_limit,rad,0,0.0,passive,源几何行程与联动限位交集
+left_hand_thumb_joint4,upper_limit,rad,1.34,1.34,passive,源几何行程与联动限位交集
+left_hand_thumb_joint4,speed_limit,rad/s,1,1.7924280000000001,passive,G20 左手速度标定及从动比例；右手迁移
+left_hand_thumb_joint4,reflected_armature,kg m^2,0.0,5e-05,passive,传动惯量估计，另有原生脉冲试验
+left_hand_thumb_joint4,joint_friction_coefficient,1,,0.002,passive,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_index_joint0,positive_motor_effort_limit,N m,100,0.15,hand_active,工作上限的工程先验
+left_hand_index_joint0,lower_limit,rad,-0.26,-0.26,hand_active,源几何行程与联动限位交集
+left_hand_index_joint0,upper_limit,rad,0.26,0.26,hand_active,源几何行程与联动限位交集
+left_hand_index_joint0,speed_limit,rad/s,1,0.2,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_index_joint0,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_index_joint0,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_index_joint0,angular_drive_stiffness,N m/rad,,4.0,hand_active,角位置力驱动工程先验
+left_hand_index_joint0,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_index_joint0,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+left_hand_index_joint1,positive_motor_effort_limit,N m,100,0.6,hand_active,工作上限的工程先验
+left_hand_index_joint1,lower_limit,rad,0,0.0,hand_active,源几何行程与联动限位交集
+left_hand_index_joint1,upper_limit,rad,1.66,1.66,hand_active,源几何行程与联动限位交集
+left_hand_index_joint1,speed_limit,rad/s,1,3.1523,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_index_joint1,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_index_joint1,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_index_joint1,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+left_hand_index_joint1,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_index_joint1,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+left_hand_index_joint2,positive_motor_effort_limit,N m,100,0.35,hand_active,工作上限的工程先验
+left_hand_index_joint2,lower_limit,rad,0,0.04835106382978723,hand_active,源几何行程与联动限位交集
+left_hand_index_joint2,upper_limit,rad,1.36,1.36,hand_active,源几何行程与联动限位交集
+left_hand_index_joint2,speed_limit,rad/s,1,2.4061,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_index_joint2,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_index_joint2,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_index_joint2,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+left_hand_index_joint2,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_index_joint2,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+left_hand_index_joint3,positive_motor_effort_limit,N m,100,,passive,被动机械约束
+left_hand_index_joint3,lower_limit,rad,0,0.0,passive,源几何行程与联动限位交集
+left_hand_index_joint3,upper_limit,rad,1.48,1.48,passive,源几何行程与联动限位交集
+left_hand_index_joint3,speed_limit,rad/s,1,2.2617339999999997,passive,G20 左手速度标定及从动比例；右手迁移
+left_hand_index_joint3,reflected_armature,kg m^2,0.0,5e-05,passive,传动惯量估计，另有原生脉冲试验
+left_hand_index_joint3,joint_friction_coefficient,1,,0.002,passive,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_middle_joint0,positive_motor_effort_limit,N m,100,0.15,hand_active,工作上限的工程先验
+left_hand_middle_joint0,lower_limit,rad,-0.26,-0.26,hand_active,源几何行程与联动限位交集
+left_hand_middle_joint0,upper_limit,rad,0.26,0.26,hand_active,源几何行程与联动限位交集
+left_hand_middle_joint0,speed_limit,rad/s,1,0.2,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_middle_joint0,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_middle_joint0,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_middle_joint0,angular_drive_stiffness,N m/rad,,4.0,hand_active,角位置力驱动工程先验
+left_hand_middle_joint0,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_middle_joint0,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+left_hand_middle_joint1,positive_motor_effort_limit,N m,100,0.6,hand_active,工作上限的工程先验
+left_hand_middle_joint1,lower_limit,rad,0,0.0,hand_active,源几何行程与联动限位交集
+left_hand_middle_joint1,upper_limit,rad,1.66,1.66,hand_active,源几何行程与联动限位交集
+left_hand_middle_joint1,speed_limit,rad/s,1,3.1158,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_middle_joint1,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_middle_joint1,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_middle_joint1,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+left_hand_middle_joint1,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_middle_joint1,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+left_hand_middle_joint2,positive_motor_effort_limit,N m,100,0.35,hand_active,工作上限的工程先验
+left_hand_middle_joint2,lower_limit,rad,0,0.04835106382978723,hand_active,源几何行程与联动限位交集
+left_hand_middle_joint2,upper_limit,rad,1.36,1.36,hand_active,源几何行程与联动限位交集
+left_hand_middle_joint2,speed_limit,rad/s,1,2.3382,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_middle_joint2,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_middle_joint2,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_middle_joint2,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+left_hand_middle_joint2,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_middle_joint2,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+left_hand_middle_joint3,positive_motor_effort_limit,N m,100,,passive,被动机械约束
+left_hand_middle_joint3,lower_limit,rad,0,0.0,passive,源几何行程与联动限位交集
+left_hand_middle_joint3,upper_limit,rad,1.48,1.48,passive,源几何行程与联动限位交集
+left_hand_middle_joint3,speed_limit,rad/s,1,2.197908,passive,G20 左手速度标定及从动比例；右手迁移
+left_hand_middle_joint3,reflected_armature,kg m^2,0.0,5e-05,passive,传动惯量估计，另有原生脉冲试验
+left_hand_middle_joint3,joint_friction_coefficient,1,,0.002,passive,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_ring_joint0,positive_motor_effort_limit,N m,100,0.15,hand_active,工作上限的工程先验
+left_hand_ring_joint0,lower_limit,rad,-0.26,-0.26,hand_active,源几何行程与联动限位交集
+left_hand_ring_joint0,upper_limit,rad,0.26,0.26,hand_active,源几何行程与联动限位交集
+left_hand_ring_joint0,speed_limit,rad/s,1,0.2,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_ring_joint0,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_ring_joint0,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_ring_joint0,angular_drive_stiffness,N m/rad,,4.0,hand_active,角位置力驱动工程先验
+left_hand_ring_joint0,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_ring_joint0,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+left_hand_ring_joint1,positive_motor_effort_limit,N m,100,0.6,hand_active,工作上限的工程先验
+left_hand_ring_joint1,lower_limit,rad,0,0.0,hand_active,源几何行程与联动限位交集
+left_hand_ring_joint1,upper_limit,rad,1.66,1.66,hand_active,源几何行程与联动限位交集
+left_hand_ring_joint1,speed_limit,rad/s,1,3.0806,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_ring_joint1,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_ring_joint1,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_ring_joint1,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+left_hand_ring_joint1,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_ring_joint1,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+left_hand_ring_joint2,positive_motor_effort_limit,N m,100,0.35,hand_active,工作上限的工程先验
+left_hand_ring_joint2,lower_limit,rad,0,0.04835106382978723,hand_active,源几何行程与联动限位交集
+left_hand_ring_joint2,upper_limit,rad,1.36,1.36,hand_active,源几何行程与联动限位交集
+left_hand_ring_joint2,speed_limit,rad/s,1,2.5159,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_ring_joint2,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_ring_joint2,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_ring_joint2,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+left_hand_ring_joint2,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_ring_joint2,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+left_hand_ring_joint3,positive_motor_effort_limit,N m,100,,passive,被动机械约束
+left_hand_ring_joint3,lower_limit,rad,0,0.0,passive,源几何行程与联动限位交集
+left_hand_ring_joint3,upper_limit,rad,1.48,1.48,passive,源几何行程与联动限位交集
+left_hand_ring_joint3,speed_limit,rad/s,1,2.3649459999999998,passive,G20 左手速度标定及从动比例；右手迁移
+left_hand_ring_joint3,reflected_armature,kg m^2,0.0,5e-05,passive,传动惯量估计，另有原生脉冲试验
+left_hand_ring_joint3,joint_friction_coefficient,1,,0.002,passive,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_little_joint0,positive_motor_effort_limit,N m,100,0.15,hand_active,工作上限的工程先验
+left_hand_little_joint0,lower_limit,rad,-0.26,-0.26,hand_active,源几何行程与联动限位交集
+left_hand_little_joint0,upper_limit,rad,0.26,0.26,hand_active,源几何行程与联动限位交集
+left_hand_little_joint0,speed_limit,rad/s,1,0.2,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_little_joint0,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_little_joint0,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_little_joint0,angular_drive_stiffness,N m/rad,,4.0,hand_active,角位置力驱动工程先验
+left_hand_little_joint0,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_little_joint0,reference_deadband,encoder raw,,2,hand_active,SDK 原单位，仅作记录
+left_hand_little_joint1,positive_motor_effort_limit,N m,100,0.6,hand_active,工作上限的工程先验
+left_hand_little_joint1,lower_limit,rad,0,0.0,hand_active,源几何行程与联动限位交集
+left_hand_little_joint1,upper_limit,rad,1.66,1.66,hand_active,源几何行程与联动限位交集
+left_hand_little_joint1,speed_limit,rad/s,1,3.0013,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_little_joint1,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_little_joint1,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_little_joint1,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+left_hand_little_joint1,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_little_joint1,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+left_hand_little_joint2,positive_motor_effort_limit,N m,100,0.35,hand_active,工作上限的工程先验
+left_hand_little_joint2,lower_limit,rad,0,0.04835106382978723,hand_active,源几何行程与联动限位交集
+left_hand_little_joint2,upper_limit,rad,1.36,1.36,hand_active,源几何行程与联动限位交集
+left_hand_little_joint2,speed_limit,rad/s,1,2.4225,hand_active,G20 左手速度标定及从动比例；右手迁移
+left_hand_little_joint2,reflected_armature,kg m^2,,0.0002,hand_active,传动惯量估计，另有原生脉冲试验
+left_hand_little_joint2,joint_friction_coefficient,1,,0.02,hand_active,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+left_hand_little_joint2,angular_drive_stiffness,N m/rad,,6.0,hand_active,角位置力驱动工程先验
+left_hand_little_joint2,angular_drive_damping,N m s/rad,,0.12,hand_active,角速度阻尼工程先验
+left_hand_little_joint2,reference_deadband,encoder raw,,1,hand_active,SDK 原单位，仅作记录
+left_hand_little_joint3,positive_motor_effort_limit,N m,100,,passive,被动机械约束
+left_hand_little_joint3,lower_limit,rad,0,0.0,passive,源几何行程与联动限位交集
+left_hand_little_joint3,upper_limit,rad,1.48,1.48,passive,源几何行程与联动限位交集
+left_hand_little_joint3,speed_limit,rad/s,1,2.27715,passive,G20 左手速度标定及从动比例；右手迁移
+left_hand_little_joint3,reflected_armature,kg m^2,0.0,5e-05,passive,传动惯量估计，另有原生脉冲试验
+left_hand_little_joint3,joint_friction_coefficient,1,,0.002,passive,PhysX 关节摩擦；与 URDF 库仑力矩量纲不同
+right_hand_thumb_link4,normal_stiffness,N/m,,12000,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_thumb_link4,normal_damping,N s/m,,4,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_thumb_link4,travel,m,,0.0025,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_index_link3,normal_stiffness,N/m,,12000,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_index_link3,normal_damping,N s/m,,4,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_index_link3,travel,m,,0.0025,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_middle_link3,normal_stiffness,N/m,,12000,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_middle_link3,normal_damping,N s/m,,4,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_middle_link3,travel,m,,0.0025,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_ring_link3,normal_stiffness,N/m,,12000,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_ring_link3,normal_damping,N s/m,,4,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_ring_link3,travel,m,,0.0025,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_little_link3,normal_stiffness,N/m,,12000,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_little_link3,normal_damping,N s/m,,4,掌侧正常接触,工程估计；原生定载和卸载复测
+right_hand_little_link3,travel,m,,0.0025,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_thumb_link4,normal_stiffness,N/m,,12000,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_thumb_link4,normal_damping,N s/m,,4,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_thumb_link4,travel,m,,0.0025,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_index_link3,normal_stiffness,N/m,,12000,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_index_link3,normal_damping,N s/m,,4,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_index_link3,travel,m,,0.0025,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_middle_link3,normal_stiffness,N/m,,12000,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_middle_link3,normal_damping,N s/m,,4,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_middle_link3,travel,m,,0.0025,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_ring_link3,normal_stiffness,N/m,,12000,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_ring_link3,normal_damping,N s/m,,4,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_ring_link3,travel,m,,0.0025,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_little_link3,normal_stiffness,N/m,,12000,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_little_link3,normal_damping,N s/m,,4,掌侧正常接触,工程估计；原生定载和卸载复测
+left_hand_little_link3,travel,m,,0.0025,掌侧正常接触,工程估计；原生定载和卸载复测
+DragonSkin30,static friction,1,,1.1698132484,R02-P03/T02.02 干表面,逐果有效材料对，静摩擦受外部台架约束、动摩擦估计
+DragonSkin30,kinetic friction,1,,0.9358505987,R02-P03/T02.02 干表面,逐果有效材料对，静摩擦受外部台架约束、动摩擦估计
+SmoothRubber,static friction,1,,0.2790223549,R02-P03/T02.02 干表面,逐果有效材料对，静摩擦受外部台架约束、动摩擦估计
+SmoothRubber,kinetic friction,1,,0.2195585743,R02-P03/T02.02 干表面,逐果有效材料对，静摩擦受外部台架约束、动摩擦估计

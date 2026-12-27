@@ -1,0 +1,14 @@
+{
+  "steps": 48,
+  "hz": 960,
+  "mass_kg": 0.2,
+  "initial_vx_m_s": 0.8500000238418579,
+  "final_vx_m_s": 0.3911231756210327,
+  "contact_cross_normal_Ns": 0.0,
+  "normal_Ns": 0.09806670088437386,
+  "anchor_x_abs_net_Ns": 0.09177577681839466,
+  "anchor_samples": 96,
+  "body_delta_px_Ns": -0.09177536964416505,
+  "mu_from_momentum": 0.9358464067469074,
+  "mu_from_anchors": 0.9358505587600368
+}

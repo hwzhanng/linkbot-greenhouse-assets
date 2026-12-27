@@ -1,0 +1,13 @@
+{
+  "asset_version": "hand_contact_ae5db84061a4",
+  "hz": 480,
+  "steps": 96,
+  "device": "cpu",
+  "patch_actors": 78728,
+  "on_vine_actors": 2992,
+  "station_actors": 36,
+  "max_patch_motion_m": 0.05889737978577614,
+  "max_center_motion_m": 0.009118261747062206,
+  "ruptures_at_rest": 0,
+  "active_trusses": 638
+}

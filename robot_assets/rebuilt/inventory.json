@@ -1,0 +1,6034 @@
+{
+  "commit": "be70bb422e9b6587c41fd0f3ed64cba85c5f9f39",
+  "source_urdf": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/urdf/linkbot_bimanual_sdk_description.urdf",
+  "source_urdf_sha256": "8a2f502846898827d51296ad8f9d32c7db72a28f2f5965505afd0e470d020ff1",
+  "source_usd_collision_audit": {
+    "linkbot_bimanual_sdk_description.usda": {
+      "rigid_links": 71,
+      "enabled_collision_owners": [
+        "right_hand_thumb_link5",
+        "right_hand_thumb_link4",
+        "right_hand_thumb_link3",
+        "right_hand_thumb_link2",
+        "right_hand_thumb_link1",
+        "right_hand_thumb_link0",
+        "right_hand_index_link4",
+        "right_hand_index_link3",
+        "right_hand_index_link2",
+        "right_hand_index_link1",
+        "right_hand_index_link0",
+        "right_hand_middle_link4",
+        "right_hand_middle_link3",
+        "right_hand_middle_link2",
+        "right_hand_middle_link1",
+        "right_hand_middle_link0",
+        "right_hand_ring_link4",
+        "right_hand_ring_link3",
+        "right_hand_ring_link2",
+        "right_hand_ring_link1",
+        "right_hand_ring_link0",
+        "right_hand_little_link4",
+        "right_hand_little_link3",
+        "right_hand_little_link2",
+        "right_hand_little_link1",
+        "right_hand_little_link0",
+        "right_hand_base_link",
+        "R8_Link",
+        "R7_Link",
+        "R6_Link",
+        "R5_Link",
+        "R4_Link",
+        "R3_Link",
+        "R2_Link",
+        "R1_Link",
+        "left_hand_thumb_link5",
+        "left_hand_thumb_link4",
+        "left_hand_thumb_link3",
+        "left_hand_thumb_link2",
+        "left_hand_thumb_link1",
+        "left_hand_thumb_link0",
+        "left_hand_index_link4",
+        "left_hand_index_link3",
+        "left_hand_index_link2",
+        "left_hand_index_link1",
+        "left_hand_index_link0",
+        "left_hand_middle_link4",
+        "left_hand_middle_link3",
+        "left_hand_middle_link2",
+        "left_hand_middle_link1",
+        "left_hand_middle_link0",
+        "left_hand_ring_link4",
+        "left_hand_ring_link3",
+        "left_hand_ring_link2",
+        "left_hand_ring_link1",
+        "left_hand_ring_link0",
+        "left_hand_little_link4",
+        "left_hand_little_link3",
+        "left_hand_little_link2",
+        "left_hand_little_link1",
+        "left_hand_little_link0",
+        "left_hand_base_link",
+        "L8_Link",
+        "L7_Link",
+        "L6_Link",
+        "L5_Link",
+        "L4_Link",
+        "L3_Link",
+        "L2_Link",
+        "L1_Link",
+        "base_link"
+      ],
+      "disabled_collision_owners": []
+    },
+    "linkbot_bimanual_sdk_training_mass1kg.usda": {
+      "rigid_links": 71,
+      "enabled_collision_owners": [
+        "right_hand_thumb_link5",
+        "right_hand_thumb_link4",
+        "right_hand_thumb_link3",
+        "right_hand_thumb_link2",
+        "right_hand_thumb_link1",
+        "right_hand_thumb_link0",
+        "right_hand_index_link4",
+        "right_hand_index_link3",
+        "right_hand_index_link2",
+        "right_hand_index_link1",
+        "right_hand_index_link0",
+        "right_hand_middle_link4",
+        "right_hand_middle_link3",
+        "right_hand_middle_link2",
+        "right_hand_middle_link1",
+        "right_hand_middle_link0",
+        "right_hand_ring_link4",
+        "right_hand_ring_link3",
+        "right_hand_ring_link2",
+        "right_hand_ring_link1",
+        "right_hand_ring_link0",
+        "right_hand_little_link4",
+        "right_hand_little_link3",
+        "right_hand_little_link2",
+        "right_hand_little_link1",
+        "right_hand_little_link0",
+        "right_hand_base_link",
+        "R8_Link",
+        "R7_Link",
+        "R6_Link",
+        "R5_Link",
+        "R4_Link",
+        "R3_Link",
+        "R2_Link",
+        "R1_Link",
+        "left_hand_thumb_link5",
+        "left_hand_thumb_link4",
+        "left_hand_thumb_link3",
+        "left_hand_thumb_link2",
+        "left_hand_thumb_link1",
+        "left_hand_thumb_link0",
+        "left_hand_index_link4",
+        "left_hand_index_link3",
+        "left_hand_index_link2",
+        "left_hand_index_link1",
+        "left_hand_index_link0",
+        "left_hand_middle_link4",
+        "left_hand_middle_link3",
+        "left_hand_middle_link2",
+        "left_hand_middle_link1",
+        "left_hand_middle_link0",
+        "left_hand_ring_link4",
+        "left_hand_ring_link3",
+        "left_hand_ring_link2",
+        "left_hand_ring_link1",
+        "left_hand_ring_link0",
+        "left_hand_little_link4",
+        "left_hand_little_link3",
+        "left_hand_little_link2",
+        "left_hand_little_link1",
+        "left_hand_little_link0",
+        "left_hand_base_link",
+        "L8_Link",
+        "L7_Link",
+        "L6_Link",
+        "L5_Link",
+        "L4_Link",
+        "L3_Link",
+        "L2_Link",
+        "L1_Link",
+        "base_link"
+      ],
+      "disabled_collision_owners": []
+    },
+    "linkbot_bimanual_sdk_training_mass1kg_physics_v1.usda": {
+      "rigid_links": 71,
+      "enabled_collision_owners": [
+        "right_hand_thumb_link5",
+        "right_hand_thumb_link4",
+        "right_hand_thumb_link3",
+        "right_hand_index_link4",
+        "right_hand_index_link3",
+        "right_hand_middle_link4",
+        "right_hand_middle_link3",
+        "right_hand_ring_link4",
+        "right_hand_ring_link3",
+        "right_hand_little_link4",
+        "right_hand_little_link3",
+        "right_hand_base_link"
+      ],
+      "disabled_collision_owners": [
+        "right_hand_thumb_link2",
+        "right_hand_thumb_link1",
+        "right_hand_thumb_link0",
+        "right_hand_index_link2",
+        "right_hand_index_link1",
+        "right_hand_index_link0",
+        "right_hand_middle_link2",
+        "right_hand_middle_link1",
+        "right_hand_middle_link0",
+        "right_hand_ring_link2",
+        "right_hand_ring_link1",
+        "right_hand_ring_link0",
+        "right_hand_little_link2",
+        "right_hand_little_link1",
+        "right_hand_little_link0",
+        "R8_Link",
+        "R7_Link",
+        "R6_Link",
+        "R5_Link",
+        "R4_Link",
+        "R3_Link",
+        "R2_Link",
+        "R1_Link",
+        "left_hand_thumb_link5",
+        "left_hand_thumb_link4",
+        "left_hand_thumb_link3",
+        "left_hand_thumb_link2",
+        "left_hand_thumb_link1",
+        "left_hand_thumb_link0",
+        "left_hand_index_link4",
+        "left_hand_index_link3",
+        "left_hand_index_link2",
+        "left_hand_index_link1",
+        "left_hand_index_link0",
+        "left_hand_middle_link4",
+        "left_hand_middle_link3",
+        "left_hand_middle_link2",
+        "left_hand_middle_link1",
+        "left_hand_middle_link0",
+        "left_hand_ring_link4",
+        "left_hand_ring_link3",
+        "left_hand_ring_link2",
+        "left_hand_ring_link1",
+        "left_hand_ring_link0",
+        "left_hand_little_link4",
+        "left_hand_little_link3",
+        "left_hand_little_link2",
+        "left_hand_little_link1",
+        "left_hand_little_link0",
+        "left_hand_base_link",
+        "L8_Link",
+        "L7_Link",
+        "L6_Link",
+        "L5_Link",
+        "L4_Link",
+        "L3_Link",
+        "L2_Link",
+        "L1_Link",
+        "base_link"
+      ]
+    }
+  },
+  "links": [
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "base_link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/base_link.STL",
+      "sha256": "d505826a415f112f7df5fede92893a3b2bd7bb8c217a5118c24438bf75e80bf5",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "triangles": 62546,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        569.8009133338928,
+        569.9941217899323,
+        1326.3912200927734
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/base_link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/bases/lkls73_torso/variants/default/meshes/base_link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "hulls": 0,
+      "proxy_kind": "fixed_triangle_mesh"
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "L1_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/L1_Link.STL",
+      "sha256": "fd658d500c9881a15a31b6f6512fa5564fc993917eee41543ece7b37d124b4b7",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.164
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "853944438a58678b9580ffdb48e45c3b5aa13bc63194355fe78cd91c265cefd0",
+      "triangles": 66424,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        88.99978920817375,
+        107.49998223036528,
+        89.99990671873093
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/L1_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/left/meshes/L1_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 63,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8920,
+        "proxy_hits": 9042,
+        "common": 8908,
+        "missing": 12,
+        "extra": 134,
+        "abs_mm_p50": 0.23209425617298773,
+        "abs_mm_p95": 7.920731656451136,
+        "max_out_mm": 103.7756127583056,
+        "max_in_mm": 64.48291765260896
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "L2_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/L2_Link.STL",
+      "sha256": "dacf4d3315eae44f8ad4848a8df8e4ace16aa137505b17003150ef3858841773",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.222
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "7fe93842879cea63def1f18586334f3437a8336ee68f187a7599f61b5b061b3f",
+      "triangles": 28911,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        102.0585484802723,
+        92.0906588435173,
+        169.75780576467514
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/L2_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/left/meshes/L2_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8154,
+        "proxy_hits": 8202,
+        "common": 8106,
+        "missing": 48,
+        "extra": 96,
+        "abs_mm_p50": 0.5342653160737565,
+        "abs_mm_p95": 11.86438833255217,
+        "max_out_mm": 135.35550745147106,
+        "max_in_mm": 92.14914927163822
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "L3_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/L3_Link.STL",
+      "sha256": "596b128e09ad488833255140b288b4388d94ba20c5df0745d405158d4c505974",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -2.5018e-05
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.222
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.123
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "64ac6ab4f8a4b89af571be993229d6dd81cde177ed8573b725cc479403fa9242",
+      "triangles": 58484,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        78.16732302308083,
+        82.1639820933342,
+        198.43642599880695
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/L3_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/left/meshes/L3_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 9452,
+        "proxy_hits": 9428,
+        "common": 9352,
+        "missing": 100,
+        "extra": 76,
+        "abs_mm_p50": 0.2053172904846745,
+        "abs_mm_p95": 9.740867306425004,
+        "max_out_mm": 195.46343475868187,
+        "max_in_mm": 159.30521934565567
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "L4_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/L4_Link.STL",
+      "sha256": "61381dbfea7e1c5148e50a165506ac1fd1345934a15d2eb40be923d5132c97d2",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -7.510000000000001e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.222
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.2851
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "48de829f05984fc2292b1f8b8b2d4797c92ef74684c6418cffed56ab9f64ab9b",
+      "triangles": 30461,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        77.87995412945747,
+        96.02305293083191,
+        155.70439398288727
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/L4_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/left/meshes/L4_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7546,
+        "proxy_hits": 7544,
+        "common": 7498,
+        "missing": 48,
+        "extra": 46,
+        "abs_mm_p50": 0.35702872447690437,
+        "abs_mm_p95": 6.901897353846755,
+        "max_out_mm": 76.58195813362684,
+        "max_in_mm": 81.79127785992601
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "L5_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/L5_Link.STL",
+      "sha256": "d8963bb47e872fd33f6c909eadea6cba91218fa95c650bc56cfa690635ecd9e1",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -7.510000000000001e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.222
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.4091
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "4d74ef39ef767bd6b10c34231f6a00162e1f5f01083effffcc45e2184851d645",
+      "triangles": 15222,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        78.02223041653633,
+        82.16249197721481,
+        162.37668693065643
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/L5_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/left/meshes/L5_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 1,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8460,
+        "proxy_hits": 8704,
+        "common": 8426,
+        "missing": 34,
+        "extra": 278,
+        "abs_mm_p50": 0.39576437203317494,
+        "abs_mm_p95": 11.3631633866879,
+        "max_out_mm": 86.07394698286205,
+        "max_in_mm": 61.46834711098198
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "L6_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/L6_Link.STL",
+      "sha256": "c0e6a663b89c21e6db2d003d614f2ab0c47e6a20863b4b29d76f67dcf5f0c814",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -7.510000000000001e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.222
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.49720000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "1c9fbba4b0cdfdb85a6a475ddee0f1f465c36fab4bf567c86eece743cf19a666",
+      "triangles": 62876,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        66.89087115228176,
+        65.95681048929691,
+        128.57526168227196
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/L6_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/left/meshes/L6_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 9774,
+        "proxy_hits": 9810,
+        "common": 9744,
+        "missing": 30,
+        "extra": 66,
+        "abs_mm_p50": 0.27753296768577573,
+        "abs_mm_p95": 5.632312713116736,
+        "max_out_mm": 76.11765090856201,
+        "max_in_mm": 66.25181924218734
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "L7_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/L7_Link.STL",
+      "sha256": "eeb7d68dc2fd1f0146ef693b5b9306e1fc295a01bd50ff00325429db1023aa65",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -2.7314e-05
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.222
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.5627
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "af26fba78f679865fd5ec06be55502c2776eca055e52d52cd380fd809dbfe980",
+      "triangles": 9036,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        76.192207634449,
+        62.65486776828766,
+        78.97669449448586
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/L7_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/left/meshes/L7_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7234,
+        "proxy_hits": 7466,
+        "common": 7224,
+        "missing": 10,
+        "extra": 242,
+        "abs_mm_p50": 0.05614874624609856,
+        "abs_mm_p95": 3.7762894345348714,
+        "max_out_mm": 64.52160939969491,
+        "max_in_mm": 63.39512586584259
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "L8_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/L8_Link.STL",
+      "sha256": "c978199bd9db18818e9b5700b2e9e849c5c4689904407f041412ff295543ca3e",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.5819999999999994e-06
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.222
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.6082
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.780392156862745,
+        0.972549019607843,
+        0.956862745098039
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 24,
+        "resolution": 300000,
+        "fillMode": "surface",
+        "maxNumVerticesPerCH": 64,
+        "asyncACD": false
+      },
+      "cache_key": "928ab56a72c16fe02ec6a3fe8ab8f59b366fa6395858e3d7bc0911a3330fc54c",
+      "triangles": 312,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        33.97242911159992,
+        34.00000184774399,
+        1.0000314751081874
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/L8_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/left/meshes/L8_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 24,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 5316,
+        "proxy_hits": 5374,
+        "common": 5280,
+        "missing": 36,
+        "extra": 94,
+        "abs_mm_p50": 0.006536073745847665,
+        "abs_mm_p95": 0.1591693872557528,
+        "max_out_mm": 0.7776272740392526,
+        "max_in_mm": 0.4095808388071692
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "R1_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/R1_Link.STL",
+      "sha256": "29c5a1c35f341419d333c3aff0ac8674259f941d5aca818c1c4175dc74b54776",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          3.32e-05
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.164
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "7aa15e6449acd3865d0b6bff73dc4ac74b1e3010da40b8d67daee6b75ef7833b",
+      "triangles": 66424,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        88.99978920817375,
+        107.49998642131686,
+        89.99990671873093
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/R1_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/right/meshes/R1_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 62,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8922,
+        "proxy_hits": 9004,
+        "common": 8912,
+        "missing": 10,
+        "extra": 92,
+        "abs_mm_p50": 0.20797728898737378,
+        "abs_mm_p95": 6.68388431002726,
+        "max_out_mm": 104.07991439680816,
+        "max_in_mm": 45.978029887403515
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "R2_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/R2_Link.STL",
+      "sha256": "52b32be68448145bfa7fadfcde5d30d40eb5bbb863649f3d19fe5ca752622f7c",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.222001
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "2254012d08df50a4e1e8f1756da63ee2d775a1c152b5d000e5c1a9652efe5701",
+      "triangles": 28911,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        102.0585484802723,
+        92.0906588435173,
+        169.75780576467514
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/R2_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/right/meshes/R2_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8154,
+        "proxy_hits": 8204,
+        "common": 8104,
+        "missing": 50,
+        "extra": 100,
+        "abs_mm_p50": 0.47192617929485425,
+        "abs_mm_p95": 13.308081836706162,
+        "max_out_mm": 122.27902090271539,
+        "max_in_mm": 75.2829292148762
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "R3_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/R3_Link.STL",
+      "sha256": "2539eeb9d5b1792503e1b0f8302e9e6472a801dab241975dd4e365c77b63b862",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          2.5018e-05
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.222001
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.123
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "092a80377fda12f6dcafcca51746d4e7c16d4101e77fd6d0cce04e2307dc0f78",
+      "triangles": 58484,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        78.16732302308083,
+        82.1639783680439,
+        198.43642599880695
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/R3_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/right/meshes/R3_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 9452,
+        "proxy_hits": 9424,
+        "common": 9382,
+        "missing": 70,
+        "extra": 42,
+        "abs_mm_p50": 0.1692823836204893,
+        "abs_mm_p95": 8.070916679415596,
+        "max_out_mm": 193.44901989218428,
+        "max_in_mm": 134.94604223506653
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "R4_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/R4_Link.STL",
+      "sha256": "ecac8499ba98baf0cb4a7b07e0b93b7f3bff9eccba2be299be89e067d2b9e97f",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -2.899999999999989e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.222001
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.2851
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "9d0274cc7efea60889c8f2049915a63a14012fd36a736a49ca878551f0d62785",
+      "triangles": 30461,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        77.87995412945747,
+        96.02305293083191,
+        155.70439398288727
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/R4_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/right/meshes/R4_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7546,
+        "proxy_hits": 7546,
+        "common": 7500,
+        "missing": 46,
+        "extra": 46,
+        "abs_mm_p50": 0.3312798004630052,
+        "abs_mm_p95": 7.18796935610093,
+        "max_out_mm": 76.66241671178572,
+        "max_in_mm": 81.83779352029002
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "R5_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/R5_Link.STL",
+      "sha256": "b1f5444d362e08bd6ff30f0a63c2b1c60b19322ceb00afe3ca3c6cafbdad52bc",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -2.899999999999989e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.222001
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.4091
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "47c1ef519c23f7973ea9547c1d22d10ce218f01e410b38ad7dbb880d068fd1f9",
+      "triangles": 15222,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        78.02223041653633,
+        82.16249197721481,
+        162.37668693065643
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/R5_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/right/meshes/R5_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 1,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8462,
+        "proxy_hits": 8710,
+        "common": 8418,
+        "missing": 44,
+        "extra": 292,
+        "abs_mm_p50": 0.41780668018498446,
+        "abs_mm_p95": 11.056092094121839,
+        "max_out_mm": 84.51669102982562,
+        "max_in_mm": 34.594216378005385
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "R6_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/R6_Link.STL",
+      "sha256": "15f8e53d545749048c22f8bb28e8fc3660a5f0823174f4b0d3b591c5062d9244",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -2.899999999999989e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.222001
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.49720000000000003
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "002a050781b17cb5b20bfc7346d9d3300aed7e20d3e1bca3b7538739122e6076",
+      "triangles": 62876,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        66.89087301492691,
+        65.95680862665176,
+        128.57525423169136
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/R6_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/right/meshes/R6_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 9790,
+        "proxy_hits": 9814,
+        "common": 9758,
+        "missing": 32,
+        "extra": 56,
+        "abs_mm_p50": 0.2512015972453291,
+        "abs_mm_p95": 5.5193654760471835,
+        "max_out_mm": 75.27380335219289,
+        "max_in_mm": 64.85250146478246
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "R7_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/R7_Link.STL",
+      "sha256": "ad1d24d3c834250388669331817f91b68aeacc825f517bcaa2b58abb9caa50e5",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          2.5341e-05
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.222001
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.5627
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.752941176470588,
+        0.752941176470588,
+        0.752941176470588
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "790725a97697a686d925cc136a4232f13623f07280d70201b36a1fa1a0916876",
+      "triangles": 9036,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        76.192207634449,
+        62.65486776828766,
+        78.97669449448586
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/R7_Link.STL",
+        "botSDK/urdf/01_vendor_original/05_online_official/linker-sim_ed1b8ea26bb1/assets/components/arms/lkls73_arm/variants/right/meshes/R7_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7234,
+        "proxy_hits": 7492,
+        "common": 7224,
+        "missing": 10,
+        "extra": 268,
+        "abs_mm_p50": 0.05506605718269553,
+        "abs_mm_p95": 3.589359581131257,
+        "max_out_mm": 63.99359745825965,
+        "max_in_mm": 62.09970727792888
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "R8_Link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/arm/R8_Link.STL",
+      "sha256": "7188c6205eb2c4f7013db13d4329c4505997ed9f32697a803c3b61cba9e2a03d",
+      "marker": false,
+      "pose": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -3.9100000000000015e-07
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.222001
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.6082
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.780392156862745,
+        0.972549019607843,
+        0.956862745098039
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 24,
+        "resolution": 300000,
+        "fillMode": "surface",
+        "maxNumVerticesPerCH": 64,
+        "asyncACD": false
+      },
+      "cache_key": "75d18e90de714e41d7af116ce784ea65330d2bae143c8bf702023c952f216dc6",
+      "triangles": 312,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        33.97242911159992,
+        34.00000184774399,
+        1.0000314751330563
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/04_delivered_sdk_models/lkls73_i1_dual_arm_description/meshes/R8_Link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 24,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 5316,
+        "proxy_hits": 5368,
+        "common": 5280,
+        "missing": 36,
+        "extra": 88,
+        "abs_mm_p50": 0.006478961744493805,
+        "abs_mm_p95": 0.15289165227335458,
+        "max_out_mm": 0.6919668785090594,
+        "max_in_mm": 0.5353513635777754
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_base_link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/base_link.STL",
+      "sha256": "ac9bc0b7b8b76c73045c37f4a5ea13443748a00e75cc214790b43ec5ec2d06f0",
+      "marker": false,
+      "pose": [
+        [
+          -3.608224830031759e-15,
+          1.0,
+          3.2310891488651735e-15,
+          -3.9100000000000015e-07
+        ],
+        [
+          1.0,
+          3.608224830031759e-15,
+          1.1832913578315177e-29,
+          -0.222001
+        ],
+        [
+          0.0,
+          3.2310891488651735e-15,
+          -1.0,
+          -0.6082
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.792156862745098,
+        0.819607843137255,
+        0.925490196078431
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "59d51b87e9dd4e55a0850bb24ef3ed1b4099242a5f652ed304782250f10836df",
+      "triangles": 38262,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        69.39343735575676,
+        106.20904713869095,
+        168.93867255744334
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/base_link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 3,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8510,
+        "proxy_hits": 8618,
+        "common": 8482,
+        "missing": 28,
+        "extra": 136,
+        "abs_mm_p50": 0.33347763472026115,
+        "abs_mm_p95": 7.092864247866257,
+        "max_out_mm": 113.11896818395725,
+        "max_in_mm": 81.07419465863155
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_thumb_link0",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/thumb_link0.STL",
+      "sha256": "c87c1261e1dd5a5aa24085895ad5c2119f2b67c1204716ef66fb6b758afa2925",
+      "marker": false,
+      "pose": [
+        [
+          -3.608224830031759e-15,
+          1.0,
+          3.2310891488651735e-15,
+          0.0050814090000001885
+        ],
+        [
+          1.0,
+          3.608224830031759e-15,
+          1.1832913578315177e-29,
+          -0.22261619
+        ],
+        [
+          0.0,
+          3.2310891488651735e-15,
+          -1.0,
+          -0.665592
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "cdba2bea6a1316231ed3a01a628f3fe9bccc836e22520d29d13054dead71d6e1",
+      "triangles": 11994,
+      "watertight": false,
+      "winding_consistent": false,
+      "size_mm": [
+        29.501660950303155,
+        49.077585339546204,
+        58.27150493860245
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/thumb_link0.STL"
+      ],
+      "removed_degenerate_or_duplicate": 1024,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7732,
+        "proxy_hits": 8054,
+        "common": 7716,
+        "missing": 16,
+        "extra": 338,
+        "abs_mm_p50": 0.17919551450223253,
+        "abs_mm_p95": 7.587394487894122,
+        "max_out_mm": 41.61138011956361,
+        "max_in_mm": 18.36241510229626
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_thumb_link1",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/thumb_link1.STL",
+      "sha256": "b55d7ed230e7571ed23685f4279675c19e7ec1e9ea7ed0fc0524da806c6bc96c",
+      "marker": false,
+      "pose": [
+        [
+          -3.608224830031759e-15,
+          1.0,
+          3.2310891488651735e-15,
+          0.0059147690000000575
+        ],
+        [
+          1.0,
+          3.608224830031759e-15,
+          1.1832913578315177e-29,
+          -0.19810819
+        ],
+        [
+          0.0,
+          3.2310891488651735e-15,
+          -1.0,
+          -0.652337
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "e3bcbbdfad451c9655fc3c99124ceb6eb309f29463d0b9ffc00ae3961a759073",
+      "triangles": 6140,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        22.49598503112793,
+        43.78488566726446,
+        27.669004381705943
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/thumb_link1.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7400,
+        "proxy_hits": 7606,
+        "common": 7376,
+        "missing": 24,
+        "extra": 230,
+        "abs_mm_p50": 0.0936891287777776,
+        "abs_mm_p95": 3.1336795996849203,
+        "max_out_mm": 29.20884062784785,
+        "max_in_mm": 19.162710730007234
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_thumb_link2",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/thumb_link2.STL",
+      "sha256": "2bf4297e8d39bc15fcce4d98bdac6e776dc742327c6b72ecd38f1232c5160cc0",
+      "marker": false,
+      "pose": [
+        [
+          -3.608224830031759e-15,
+          0.8156988918138469,
+          -0.5784767219980957,
+          0.036724769000000074
+        ],
+        [
+          1.0,
+          2.9432249952721117e-15,
+          -2.0872740719089082e-15,
+          -0.18702818999999987
+        ],
+        [
+          0.0,
+          -0.5784767219980957,
+          -0.8156988918138469,
+          -0.6694899999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "53bdb0fbce51b3760e9cf22c6968ebb8539d7c1c2f98aee4a92fd7dd32b7f45e",
+      "triangles": 22534,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        30.96154285594821,
+        72.41288665682077,
+        35.76998598873615
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/thumb_link2.STL"
+      ],
+      "removed_degenerate_or_duplicate": 9,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8518,
+        "proxy_hits": 8542,
+        "common": 8452,
+        "missing": 66,
+        "extra": 90,
+        "abs_mm_p50": 0.1200374597511572,
+        "abs_mm_p95": 5.0344788937735725,
+        "max_out_mm": 54.48421408843965,
+        "max_in_mm": 21.674097873293498
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_thumb_link3",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/thumb_link3.STL",
+      "sha256": "0e8a5ec8c36a18b0b1114034e5eabd561001e2434ff07c56087def7394da1a5a",
+      "marker": false,
+      "pose": [
+        [
+          -3.608224830031759e-15,
+          0.9043252714500948,
+          -0.42684400360870983,
+          0.08259151768669269
+        ],
+        [
+          1.0,
+          3.263008898871442e-15,
+          -1.5401491323711127e-15,
+          -0.1881281899999997
+        ],
+        [
+          0.0,
+          -0.4268440036087098,
+          -0.9043252714500948,
+          -0.7020177460779528
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "b7bce838593dcb75face9f8e1a7bd0fafd1e14199b67009879479f89ae65c7dd",
+      "triangles": 14404,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        19.124179641949013,
+        42.81215835362673,
+        25.799446739256382
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/thumb_link3.STL"
+      ],
+      "removed_degenerate_or_duplicate": 17,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8362,
+        "proxy_hits": 8488,
+        "common": 8306,
+        "missing": 56,
+        "extra": 182,
+        "abs_mm_p50": 0.1387861980002951,
+        "abs_mm_p95": 3.4456723721418197,
+        "max_out_mm": 21.405216145039873,
+        "max_in_mm": 13.680393028240548
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_thumb_link4",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/thumb_link4.STL",
+      "sha256": "fb2f823c6937d5cb82ee1e0eb5ea202e34ff5d298ce2e59141a6926b235d21ae",
+      "marker": false,
+      "pose": [
+        [
+          -3.608224830031759e-15,
+          0.9043252714500948,
+          -0.42684400360870983,
+          0.11355671394400846
+        ],
+        [
+          1.0,
+          3.263008898871442e-15,
+          -1.5401491323711127e-15,
+          -0.19016058999999957
+        ],
+        [
+          0.0,
+          -0.4268440036087098,
+          -0.9043252714500948,
+          -0.7165438737421038
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "3375973c2abd92f4c69a4901ba55717a5e46bf76f6e7d13cb2443ff207500684",
+      "triangles": 17084,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        18.239998258650303,
+        42.82426880672574,
+        22.689749486744404
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/thumb_link4.STL"
+      ],
+      "removed_degenerate_or_duplicate": 2,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7758,
+        "proxy_hits": 7790,
+        "common": 7682,
+        "missing": 76,
+        "extra": 108,
+        "abs_mm_p50": 0.10165093681496762,
+        "abs_mm_p95": 2.1593035603504225,
+        "max_out_mm": 13.192610548433779,
+        "max_in_mm": 14.298290528835771
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_thumb_link5",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/thumb_link5.STL",
+      "sha256": "031902a35d6b9ca62fce9a910b79bc0e974575686dce6427040cc73890f5f201",
+      "marker": true,
+      "pose": [
+        [
+          0.006511679518135234,
+          0.9043252714500947,
+          -0.4267943315539293,
+          0.14861216864999133
+        ],
+        [
+          0.9998836294890859,
+          3.2630088988714417e-15,
+          0.015255408212569094,
+          -0.19711328999999944
+        ],
+        [
+          0.013795851172914944,
+          -0.4268440036087097,
+          -0.9042200346562236,
+          -0.7271226012608929
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 144,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        2.0083906338186353,
+        1.015077461488545,
+        0.998985196929425
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/thumb_link5.STL"
+      ],
+      "hulls": 0
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_index_link0",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/index_link0.STL",
+      "sha256": "29e72b53d0bd066ef4f025bd7344d76e954c2f398d81f4318d042ad175199919",
+      "marker": false,
+      "pose": [
+        [
+          -3.608224830031759e-15,
+          1.0,
+          3.2310891488651735e-15,
+          0.026697609000000618
+        ],
+        [
+          1.0,
+          3.608224830031759e-15,
+          1.1832913578315177e-29,
+          -0.2511659999999999
+        ],
+        [
+          0.0,
+          3.2310891488651735e-15,
+          -1.0,
+          -0.7675099999999999
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "a1b54643bc9ecc4a5a312a44a4450936e4f6d0cc3fdcc586c70e459354b997fd",
+      "triangles": 1694,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.369806798611638,
+        17.00424123555422,
+        13.342151883989573
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/index_link0.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7204,
+        "proxy_hits": 7424,
+        "common": 7192,
+        "missing": 12,
+        "extra": 232,
+        "abs_mm_p50": 0.02412817685059146,
+        "abs_mm_p95": 0.8518088788786446,
+        "max_out_mm": 16.083999150840643,
+        "max_in_mm": 14.321788393348585
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_index_link1",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/index_link1.STL",
+      "sha256": "97e012bd5dd879ce92b76b1d02765cc6b3be9134af7f7c2eb23601944790b376",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          0.02197260900000056
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.2347959999999999
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.7675099999999999
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "5010a908a2ebd5eab77a62c170bbb4946e122e81375ce7b7c62427152277f376",
+      "triangles": 19290,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        21.80308196693659,
+        16.99884212575853,
+        52.765647415071726
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/index_link1.STL"
+      ],
+      "removed_degenerate_or_duplicate": 15,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8556,
+        "proxy_hits": 8782,
+        "common": 8516,
+        "missing": 40,
+        "extra": 266,
+        "abs_mm_p50": 0.17719378295795452,
+        "abs_mm_p95": 5.135519264969961,
+        "max_out_mm": 38.63381523533683,
+        "max_in_mm": 31.504267580600736
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_index_link2",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/index_link2.STL",
+      "sha256": "5428d23acec4996eba293b1d10902eaa7de9bbfadecdc06dc2c0648745bec5ea",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          0.022906887120997328
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.2389562999999999
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.8123338598907793
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "7838547224b57ef17c1cc7afa8ff7f8e26e0794de4527210d26c30ca9047bef8",
+      "triangles": 17678,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.290083087980747,
+        16.385778784751892,
+        36.70609509572387
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/little_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/ring_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/index_link2.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8138,
+        "proxy_hits": 8260,
+        "common": 8104,
+        "missing": 34,
+        "extra": 156,
+        "abs_mm_p50": 0.06956479211908673,
+        "abs_mm_p95": 0.9871094880500615,
+        "max_out_mm": 17.49561255773809,
+        "max_in_mm": 13.49834921355681
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_index_link3",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/index_link3.STL",
+      "sha256": "c417a308a9f793a61dda3cfbe2b3afdb3a81c38a6dbdf001c21c1869fd52184a",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          0.021603628795158637
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.2361758999999999
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.8440326986364831
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "4deba12b81a69790c59138c1039b38436530bc329e04fed00c7f80b695d51904",
+      "triangles": 14848,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        24.119718931615353,
+        15.407255152240396,
+        45.11624854058027
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/middle_link3.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/index_link3.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8178,
+        "proxy_hits": 8174,
+        "common": 8122,
+        "missing": 56,
+        "extra": 52,
+        "abs_mm_p50": 0.06752994568045428,
+        "abs_mm_p95": 1.6235112108882983,
+        "max_out_mm": 11.880373529239458,
+        "max_in_mm": 9.566126846476182
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_index_link4",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/index_link4.STL",
+      "sha256": "59afbc51d2dfafcbc6e63d803349e02daa47aaae3bc2d4d34d01b2a374b15839",
+      "marker": true,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          0.027623599013713404
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.2522608999999999
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.8773681356152856
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 144,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        0.998864124994725,
+        2.000000067776654,
+        0.9985783253796399
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/index_link4.STL"
+      ],
+      "hulls": 0
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_middle_link0",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/middle_link0.STL",
+      "sha256": "ae7241965a621f13826c426af6a38eda72dfea237a713e5572e97242e70a26fe",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          0.005097709000000652
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.25589999999999996
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.7719999999999999
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "91a1a2a1569202cdd8fd32dfa1ca51ddc617d7518279304a883221270156cd30",
+      "triangles": 1694,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.369806798611638,
+        16.998842358589172,
+        13.330243062227964
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/middle_link0.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7204,
+        "proxy_hits": 7412,
+        "common": 7188,
+        "missing": 16,
+        "extra": 224,
+        "abs_mm_p50": 0.024057232354849842,
+        "abs_mm_p95": 0.9611771355850555,
+        "max_out_mm": 16.079774413526057,
+        "max_in_mm": 7.180658686593066
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_middle_link1",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/middle_link1.STL",
+      "sha256": "1421f245a0b42be86cd56877f7590b46094b32459a4c39192afc5946b3fe014e",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          0.0003727109174971937
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.23952999999999997
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.7719957432008258
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "ebe7397f4d4eb6bc678fdc307e2f3c5bea503da23a7930aa231379e2c0943a62",
+      "triangles": 19290,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        21.80308848619461,
+        16.99884212575853,
+        52.765654399991035
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/middle_link1.STL"
+      ],
+      "removed_degenerate_or_duplicate": 15,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8556,
+        "proxy_hits": 8764,
+        "common": 8510,
+        "missing": 46,
+        "extra": 254,
+        "abs_mm_p50": 0.15577152111574677,
+        "abs_mm_p95": 4.426330816641275,
+        "max_out_mm": 38.62102689815182,
+        "max_in_mm": 31.504302644153075
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_middle_link2",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/middle_link2.STL",
+      "sha256": "268f5f97eaf53502f5672f0acd74092339c93a1c67932d352315416c9714ca0e",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          0.0013069890384939608
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.24369029999999997
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.8168196030916052
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "3f4a696a481a5f9fc89919d0725af4d9556e8c336c9011bc26fb1a1dcd619675",
+      "triangles": 17678,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.290064461529255,
+        16.385778784751892,
+        36.70609137043357
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/middle_link2.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8138,
+        "proxy_hits": 8294,
+        "common": 8106,
+        "missing": 32,
+        "extra": 188,
+        "abs_mm_p50": 0.08013179122363934,
+        "abs_mm_p95": 1.1373692003142764,
+        "max_out_mm": 17.495604321584487,
+        "max_in_mm": 13.490668656623864
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_middle_link3",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/middle_link3.STL",
+      "sha256": "c417a308a9f793a61dda3cfbe2b3afdb3a81c38a6dbdf001c21c1869fd52184a",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          3.730712655269832e-06
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.24090989999999998
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.848518441837309
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "4deba12b81a69790c59138c1039b38436530bc329e04fed00c7f80b695d51904",
+      "triangles": 14848,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        24.119718931615353,
+        15.407255152240396,
+        45.11624854058027
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/middle_link3.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/index_link3.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8178,
+        "proxy_hits": 8174,
+        "common": 8122,
+        "missing": 56,
+        "extra": 52,
+        "abs_mm_p50": 0.06752994568045428,
+        "abs_mm_p95": 1.6235112108882983,
+        "max_out_mm": 11.880373529239458,
+        "max_in_mm": 9.566126846476182
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_middle_link4",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/middle_link4.STL",
+      "sha256": "c3280c3de07a66660c7e75c643cbe4d82c02742c5b3d45935f79a4cec47aca08",
+      "marker": true,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          0.006023700931210038
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.25699489999999997
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.8818538788161114
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 144,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        0.9988641832023859,
+        2.0000005388582793,
+        0.9985793731175363
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/middle_link4.STL"
+      ],
+      "hulls": 0
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_ring_link0",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/ring_link0.STL",
+      "sha256": "a62f209f9ddafd82ce845cfcc77f75b1797769630ffed721294521a6fcb2bfe5",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          -0.01650239099999937
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.25359500000000007
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.76751
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "bac4e3ef9ead33999974dfc76102fe7d47860cb031f932a514c43658af5d09ef",
+      "triangles": 1694,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.36980679861161,
+        16.998842358589172,
+        13.330243062227964
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/ring_link0.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7204,
+        "proxy_hits": 7398,
+        "common": 7188,
+        "missing": 16,
+        "extra": 210,
+        "abs_mm_p50": 0.02366710105727865,
+        "abs_mm_p95": 0.9401413441547797,
+        "max_out_mm": 16.079774413526074,
+        "max_in_mm": 7.180658686593108
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_ring_link1",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/ring_link1.STL",
+      "sha256": "b388b9212570285767668b4a210ef56d3d49b57cd08390cc797e8897226f8100",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          -0.02122738908250283
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.23722500000000007
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.7675057432008259
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "be701d98380f3ff41e58da1dd106a7a93f3deb3b6e34b51830170f7556502b8d",
+      "triangles": 19290,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        21.80308196693659,
+        16.99884212575853,
+        52.765647415071726
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/ring_link1.STL"
+      ],
+      "removed_degenerate_or_duplicate": 15,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8556,
+        "proxy_hits": 8782,
+        "common": 8516,
+        "missing": 40,
+        "extra": 266,
+        "abs_mm_p50": 0.17719378295795452,
+        "abs_mm_p95": 5.135519264969961,
+        "max_out_mm": 38.63381523533683,
+        "max_in_mm": 31.504267580600736
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_ring_link2",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/ring_link2.STL",
+      "sha256": "5428d23acec4996eba293b1d10902eaa7de9bbfadecdc06dc2c0648745bec5ea",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          -0.020293110961506062
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.24138530000000008
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.8123296030916053
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "7838547224b57ef17c1cc7afa8ff7f8e26e0794de4527210d26c30ca9047bef8",
+      "triangles": 17678,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.290083087980747,
+        16.385778784751892,
+        36.70609509572387
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/little_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/ring_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/index_link2.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8138,
+        "proxy_hits": 8260,
+        "common": 8104,
+        "missing": 34,
+        "extra": 156,
+        "abs_mm_p50": 0.06956479211908673,
+        "abs_mm_p95": 0.9871094880500615,
+        "max_out_mm": 17.49561255773809,
+        "max_in_mm": 13.49834921355681
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_ring_link3",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/ring_link3.STL",
+      "sha256": "d484a636f62d5d3908cde385ebccaa34019b256359e324aa2795da403dc9d322",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          -0.021596369287344753
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.2386049000000001
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.8440284418373091
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        0.294117647058824,
+        0.294117647058824,
+        0.294117647058824
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "53c814ea9a663999d74d315e73f9f5bd5e215863a7042401a45a51059e13b134",
+      "triangles": 14848,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        24.119679583236575,
+        15.407255152240396,
+        45.11627182364464
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/little_link3.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/ring_link3.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8178,
+        "proxy_hits": 8174,
+        "common": 8122,
+        "missing": 56,
+        "extra": 52,
+        "abs_mm_p50": 0.06734636542908914,
+        "abs_mm_p95": 1.6235177850709508,
+        "max_out_mm": 11.88039819485745,
+        "max_in_mm": 9.566054989682181
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_ring_link4",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/ring_link4.STL",
+      "sha256": "9b187f218919f0cdf9d615dd8ddab02e00712530891b5c95b074610f8d3cc11c",
+      "marker": true,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          -0.015576436798163208
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.2546896668896641
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.8773634032379805
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 144,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        0.998864124994725,
+        2.000000067776635,
+        0.9985783253796399
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/ring_link4.STL"
+      ],
+      "hulls": 0
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_little_link0",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/little_link0.STL",
+      "sha256": "8d7cfdb9ac00354091e8f742a038ff069132fab1487e6176da575210999c996c",
+      "marker": false,
+      "pose": [
+        [
+          -3.608224830031759e-15,
+          1.0,
+          3.2310891488651735e-15,
+          -0.03810239099999941
+        ],
+        [
+          1.0,
+          3.608224830031759e-15,
+          1.1832913578315177e-29,
+          -0.24997200000000014
+        ],
+        [
+          0.0,
+          3.2310891488651735e-15,
+          -1.0,
+          -0.75851
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "17c102f738fa557e484da918fbefd73c1b1d4f93d27c67f3874d382747d9d06d",
+      "triangles": 1694,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.369806798611638,
+        17.00424123555422,
+        13.342151883989573
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/little_link0.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7204,
+        "proxy_hits": 7424,
+        "common": 7192,
+        "missing": 12,
+        "extra": 232,
+        "abs_mm_p50": 0.02412817685059146,
+        "abs_mm_p95": 0.8518088788786446,
+        "max_out_mm": 16.083999150840643,
+        "max_in_mm": 14.321788393348585
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_little_link1",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/little_link1.STL",
+      "sha256": "51f5effd26b713e8884ac9dc37a1474f80104889ac53c7067df1df1c116a2bb3",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          -0.042827390999999465
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.23360200000000014
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.75851
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "fd6ab7f50de411e797b9baec5a77ceeeadef859255eb1b1846a470b4aef178ba",
+      "triangles": 19290,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        21.80308848619461,
+        16.99884212575853,
+        52.765654399991035
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/little_link1.STL"
+      ],
+      "removed_degenerate_or_duplicate": 15,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8556,
+        "proxy_hits": 8764,
+        "common": 8510,
+        "missing": 46,
+        "extra": 254,
+        "abs_mm_p50": 0.15577152111574677,
+        "abs_mm_p95": 4.426330816641275,
+        "max_out_mm": 38.62102689815182,
+        "max_in_mm": 31.504302644153075
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_little_link2",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/little_link2.STL",
+      "sha256": "5428d23acec4996eba293b1d10902eaa7de9bbfadecdc06dc2c0648745bec5ea",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          -0.0418931128790027
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.23776230000000015
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.8033338598907794
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "7838547224b57ef17c1cc7afa8ff7f8e26e0794de4527210d26c30ca9047bef8",
+      "triangles": 17678,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.290083087980747,
+        16.385778784751892,
+        36.70609509572387
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/little_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/ring_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/index_link2.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8138,
+        "proxy_hits": 8260,
+        "common": 8104,
+        "missing": 34,
+        "extra": 156,
+        "abs_mm_p50": 0.06956479211908673,
+        "abs_mm_p95": 0.9871094880500615,
+        "max_out_mm": 17.49561255773809,
+        "max_in_mm": 13.49834921355681
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_little_link3",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/little_link3.STL",
+      "sha256": "d484a636f62d5d3908cde385ebccaa34019b256359e324aa2795da403dc9d322",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          -0.04319637120484139
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.23498190000000016
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.8350326986364832
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "53c814ea9a663999d74d315e73f9f5bd5e215863a7042401a45a51059e13b134",
+      "triangles": 14848,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        24.119679583236575,
+        15.407255152240396,
+        45.11627182364464
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/little_link3.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/ring_link3.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8178,
+        "proxy_hits": 8174,
+        "common": 8122,
+        "missing": 56,
+        "extra": 52,
+        "abs_mm_p50": 0.06734636542908914,
+        "abs_mm_p95": 1.6235177850709508,
+        "max_out_mm": 11.88039819485745,
+        "max_in_mm": 9.566054989682181
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "right_hand_little_link4",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/right_hand/little_link4.STL",
+      "sha256": "7cce3bc099304599f74df68f6c9c90591d60755a3c7c5914de7815850ad5ebf3",
+      "marker": true,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          0.9999995941806136,
+          -0.000900909878127851,
+          -0.03717640098628662
+        ],
+        [
+          1.0000000000000002,
+          3.608223365744172e-15,
+          -3.2506853918816234e-18,
+          -0.25106690000000015
+        ],
+        [
+          0.0,
+          -0.000900909878127851,
+          -0.9999995941806136,
+          -0.8683681356152857
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 144,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        0.9988641832023859,
+        2.000000538858293,
+        0.9985793731175363
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_r_s1/meshes/little_link4.STL"
+      ],
+      "hulls": 0
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_base_link",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/base_link.STL",
+      "sha256": "5120654f54d54e644f0cfc182f31fbc944bface8f9411166852fda6e796c9679",
+      "marker": false,
+      "pose": [
+        [
+          -3.608224830031759e-15,
+          -1.0,
+          -3.2310891488651735e-15,
+          -1.5819999999999994e-06
+        ],
+        [
+          -1.0,
+          3.608224830031759e-15,
+          1.1832913578315177e-29,
+          0.222
+        ],
+        [
+          0.0,
+          3.2310891488651735e-15,
+          -1.0,
+          -0.6082
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "bed5fb68ab2f2829870237648974919e05db33e53358a28554ee771f2fbc5895",
+      "triangles": 38260,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        69.39343735575676,
+        106.20909184217453,
+        168.93867197383196
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/base_link.STL"
+      ],
+      "removed_degenerate_or_duplicate": 5,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8474,
+        "proxy_hits": 8566,
+        "common": 8456,
+        "missing": 18,
+        "extra": 110,
+        "abs_mm_p50": 0.35140100044979417,
+        "abs_mm_p95": 7.266395841317025,
+        "max_out_mm": 135.4080422612851,
+        "max_in_mm": 37.221949473628335
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_thumb_link0",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/thumb_link0.STL",
+      "sha256": "8a1c27a75547b905238914340660aa05d317f76955e6c7d66fbcafcfa765a8f6",
+      "marker": false,
+      "pose": [
+        [
+          -3.608224830031759e-15,
+          -1.0,
+          -3.2310891488651735e-15,
+          0.005080317999999817
+        ],
+        [
+          -1.0,
+          3.608224830031759e-15,
+          1.1832913578315177e-29,
+          0.22261519
+        ],
+        [
+          0.0,
+          3.2310891488651735e-15,
+          -1.0,
+          -0.665592
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "5377171463a4dc67b8bbc7602fca712f4d985bacb54d396eb63b3014ff321539",
+      "triangles": 10954,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        29.501660950303155,
+        49.077585339546204,
+        58.27150493860245
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/thumb_link0.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 31,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7684,
+        "proxy_hits": 7980,
+        "common": 7654,
+        "missing": 30,
+        "extra": 326,
+        "abs_mm_p50": 0.1353453759885062,
+        "abs_mm_p95": 7.5806638310789864,
+        "max_out_mm": 41.868727992637105,
+        "max_in_mm": 9.086631872091786
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_thumb_link1",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/thumb_link1.STL",
+      "sha256": "fe57603b6e3f4d3464b979131c507d7e209bab4226ca73b19ba1f5ed8fb7f92a",
+      "marker": false,
+      "pose": [
+        [
+          -3.608224830031759e-15,
+          -1.0,
+          -3.2310891488651735e-15,
+          0.00591367799999977
+        ],
+        [
+          -1.0,
+          3.608224830031759e-15,
+          1.1832913578315177e-29,
+          0.19810719
+        ],
+        [
+          0.0,
+          3.2310891488651735e-15,
+          -1.0,
+          -0.652906
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "2c118d368bd93d8046187291fdd725fd87fd89d85aa2e7a35a1bcea8fbbcdc04",
+      "triangles": 6128,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        22.49598503112793,
+        43.78488566726446,
+        27.66900579445064
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/thumb_link1.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 6904,
+        "proxy_hits": 7092,
+        "common": 6884,
+        "missing": 20,
+        "extra": 208,
+        "abs_mm_p50": 0.08795676940438757,
+        "abs_mm_p95": 2.822811266659545,
+        "max_out_mm": 21.759618656500514,
+        "max_in_mm": 15.216504894894864
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_thumb_link2",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/thumb_link2.STL",
+      "sha256": "997a7df1dec25d768a6f6c0d884ae4ee31d35a5e1c30325c8e93ee8fc02a9d07",
+      "marker": false,
+      "pose": [
+        [
+          -7.3464102030353614e-06,
+          0.8156988917918314,
+          -0.5784767219824909,
+          0.036723677999999677
+        ],
+        [
+          0.9999999999730149,
+          5.992458661425868e-06,
+          -4.249727292705281e-06,
+          0.18702718999999987
+        ],
+        [
+          2.41604227754256e-20,
+          -0.5784767219981011,
+          -0.8156988918138429,
+          -0.6694900000000001
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "4fd502d6da966fdf6caa95179f14197d03243479d413b1ead73cbd5c1b36538a",
+      "triangles": 22546,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        30.96154285594821,
+        72.41288665682077,
+        35.76998598873615
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/thumb_link2.STL"
+      ],
+      "removed_degenerate_or_duplicate": 5,
+      "proxy_kind": "convex_compound",
+      "hulls": 31,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8518,
+        "proxy_hits": 8512,
+        "common": 8450,
+        "missing": 68,
+        "extra": 62,
+        "abs_mm_p50": 0.1213419766610685,
+        "abs_mm_p95": 4.197131373870406,
+        "max_out_mm": 55.20662099790208,
+        "max_in_mm": 20.418519738726243
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_thumb_link3",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/thumb_link3.STL",
+      "sha256": "f2c4c16f1714b19917122e227eef28d9cd31877f1770a90df888086e04fab580",
+      "marker": false,
+      "pose": [
+        [
+          -7.3464102030353614e-06,
+          0.9053343510160663,
+          -0.4246995559408415,
+          0.08259041860440314
+        ],
+        [
+          0.9999999999730149,
+          6.650957513642314e-06,
+          -3.1200171510725575e-06,
+          0.18812752695592072
+        ],
+        [
+          2.41604227754256e-20,
+          -0.4246995559523021,
+          -0.9053343510404966,
+          -0.7020177460779533
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "63e827b5c32d3050f4fc1055bb2841afbdc78a788047f8305bf63d96ed161cef",
+      "triangles": 14430,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        19.124179641949013,
+        42.801802046597004,
+        25.856192223727703
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/thumb_link3.STL"
+      ],
+      "removed_degenerate_or_duplicate": 16,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8370,
+        "proxy_hits": 8516,
+        "common": 8322,
+        "missing": 48,
+        "extra": 194,
+        "abs_mm_p50": 0.1477042885048331,
+        "abs_mm_p95": 3.494764651481739,
+        "max_out_mm": 22.29493280185904,
+        "max_in_mm": 12.020687151600825
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_thumb_link4",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/thumb_link4.STL",
+      "sha256": "3e66827c1b273387ed6bb978ae63c2132b9ed634bc8d4be01af7a3595c0640f5",
+      "marker": false,
+      "pose": [
+        [
+          -7.346410203035363e-06,
+          0.9574307945328802,
+          -0.28866290656433186,
+          0.11355555448136155
+        ],
+        [
+          0.9999999999730151,
+          7.033679357846415e-06,
+          -2.120636122079253e-06,
+          0.1901601544385657
+        ],
+        [
+          2.4160422775425605e-20,
+          -0.28866290657212146,
+          -0.9574307945587163,
+          -0.7165437449901899
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "33c77248923075aa1bed1bc60bd7c15cd527341ac3f0ea59ce08c545cd6e460a",
+      "triangles": 17118,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        18.239998258650303,
+        44.533347710967064,
+        18.85167509317398
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/thumb_link4.STL"
+      ],
+      "removed_degenerate_or_duplicate": 2,
+      "proxy_kind": "convex_compound",
+      "hulls": 63,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8200,
+        "proxy_hits": 8234,
+        "common": 8112,
+        "missing": 88,
+        "extra": 122,
+        "abs_mm_p50": 0.11607830790254237,
+        "abs_mm_p95": 2.5903941487896844,
+        "max_out_mm": 18.347649006904657,
+        "max_in_mm": 25.793946175219933
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_thumb_link5",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/thumb_link5.STL",
+      "sha256": "3455cff49f5651e67a6ead3e38cc723812b3b70ec3643d42f15c05dff5d240ed",
+      "marker": true,
+      "pose": [
+        [
+          -0.004723887433558134,
+          0.9574307945328802,
+          -0.28862425152376403,
+          0.14861374680738582
+        ],
+        [
+          0.9998664704936171,
+          7.033679357846415e-06,
+          -0.016341393244276678,
+          0.19711311199061513
+        ],
+        [
+          -0.015643723027201944,
+          -0.28866290657212146,
+          -0.9573029824977999,
+          -0.7271137146401413
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 144,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        2.006088582902521,
+        1.0110881994478405,
+        0.9986180812120438
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/thumb_link5.STL"
+      ],
+      "hulls": 0
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_index_link0",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/index_link0.STL",
+      "sha256": "2731fb8538d823eeaf1c4ae14fd224f974bd2aef9874fc9f4299796959c18e42",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          0.02669641799999959
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.2511649999999999
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.76751
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "068fb0ab5ad6be2c8bbd33cc093e05264e0d26d77269425763d8043962aa30c2",
+      "triangles": 1696,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.369806798611638,
+        16.998842358589172,
+        13.330243062227964
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/index_link0.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7204,
+        "proxy_hits": 7396,
+        "common": 7188,
+        "missing": 16,
+        "extra": 208,
+        "abs_mm_p50": 0.023687462179513077,
+        "abs_mm_p95": 0.9613755354219718,
+        "max_out_mm": 16.08000446680455,
+        "max_in_mm": 7.181448652957501
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_index_link1",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/index_link1.STL",
+      "sha256": "52e78f3124b89b0492bac276015ff36896fc8ef8b1ca03f460ef993dfabfa9a3",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          0.0314214160831414
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.2347949999999999
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.7675142560904245
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "db20713bf420058fd2a733bb288f2f25db6d8606d4a9d8a8c7e55fc75f0facbb",
+      "triangles": 19296,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        21.80308848619461,
+        16.998842358589172,
+        52.765654399991035
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/index_link1.STL"
+      ],
+      "removed_degenerate_or_duplicate": 13,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8556,
+        "proxy_hits": 8768,
+        "common": 8508,
+        "missing": 48,
+        "extra": 260,
+        "abs_mm_p50": 0.16826952693895642,
+        "abs_mm_p95": 4.295167797591952,
+        "max_out_mm": 38.554249534348635,
+        "max_in_mm": 31.475031891171458
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_index_link2",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/index_link2.STL",
+      "sha256": "fefc5797c1064c8881f772957a02ab90dd0a1e1526d9c886dddb47e136674fd7",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          0.030405701718801158
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.2389552999999999
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.8123363593592993
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "c391babcf6b36def5fc65f2d7757f6286cd8fcaa997e63a36b49d060abfc35bf",
+      "triangles": 17710,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.290064461529255,
+        16.38577925041318,
+        36.70609137043357
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/middle_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/little_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/ring_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/index_link2.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8138,
+        "proxy_hits": 8316,
+        "common": 8102,
+        "missing": 36,
+        "extra": 214,
+        "abs_mm_p50": 0.059472032165941435,
+        "abs_mm_p95": 1.1781276821183628,
+        "max_out_mm": 17.7295270198344,
+        "max_in_mm": 13.495313073955392
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_index_link3",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/index_link3.STL",
+      "sha256": "a10d67d38f25f40647d627ce7f18becc584c033e8d2f0bde20bac8a31c126f67",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          0.03165244711329322
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.23617489999999988
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.8440374952381808
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "084b9138a627197503ce9e466c80cdfc3004fd603ab602b9bf9e2681dfe656fd",
+      "triangles": 14906,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        24.119679583236575,
+        15.409226063638926,
+        45.129016041755676
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/index_link3.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8176,
+        "proxy_hits": 8178,
+        "common": 8126,
+        "missing": 50,
+        "extra": 52,
+        "abs_mm_p50": 0.06230623264398549,
+        "abs_mm_p95": 1.580458725368288,
+        "max_out_mm": 13.318923996681685,
+        "max_in_mm": 9.564032931889315
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_index_link4",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/index_link4.STL",
+      "sha256": "a8e1c7892cbc9540c7d7490ae686bf67ffe4cfd208104777004727d26b243d13",
+      "marker": true,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          0.02762242640929008
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.25225989999999987
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.8773638786772117
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 144,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        0.998864124994725,
+        2.0000005660499864,
+        0.9985793731175363
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/index_link4.STL"
+      ],
+      "hulls": 0
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_middle_link0",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/middle_link0.STL",
+      "sha256": "9294a0309510a909b2d7dc37058fdbceaccec3d58d87503f657a2445b4d2e3e7",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          0.005096517999999594
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.255899
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.772
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "b3cdbe0e0fbf2715b30752795cf5534c946f428460ce98d89ccc8506c93ac5ac",
+      "triangles": 1696,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.369806798611638,
+        16.998842358589172,
+        13.330243062227964
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/middle_link0.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7204,
+        "proxy_hits": 7396,
+        "common": 7188,
+        "missing": 16,
+        "extra": 208,
+        "abs_mm_p50": 0.023687462179513077,
+        "abs_mm_p95": 0.9613755354219718,
+        "max_out_mm": 16.08000446680455,
+        "max_in_mm": 7.181448652957501
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_middle_link1",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/middle_link1.STL",
+      "sha256": "e2deec1f350974a841566eb5b52a7ca46838a9b3132b17414f6f5bb0deaa83ce",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          0.0098215160831414
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.23952899999999996
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.7720042560904244
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "3c75f32a866247213877d2cd50e140b52f9d954d98744627c8d1d83cef1abce3",
+      "triangles": 19296,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        21.80308848619461,
+        16.998842358589172,
+        52.765654399991035
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/middle_link1.STL"
+      ],
+      "removed_degenerate_or_duplicate": 13,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8556,
+        "proxy_hits": 8768,
+        "common": 8508,
+        "missing": 48,
+        "extra": 260,
+        "abs_mm_p50": 0.16826952693895642,
+        "abs_mm_p95": 4.295167797591952,
+        "max_out_mm": 38.554249534348635,
+        "max_in_mm": 31.475031891171458
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_middle_link2",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/middle_link2.STL",
+      "sha256": "fefc5797c1064c8881f772957a02ab90dd0a1e1526d9c886dddb47e136674fd7",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          0.008805801718801161
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.24368929999999997
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.8168263593592993
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "c391babcf6b36def5fc65f2d7757f6286cd8fcaa997e63a36b49d060abfc35bf",
+      "triangles": 17710,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.290064461529255,
+        16.38577925041318,
+        36.70609137043357
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/middle_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/little_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/ring_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/index_link2.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8138,
+        "proxy_hits": 8316,
+        "common": 8102,
+        "missing": 36,
+        "extra": 214,
+        "abs_mm_p50": 0.059472032165941435,
+        "abs_mm_p95": 1.1781276821183628,
+        "max_out_mm": 17.7295270198344,
+        "max_in_mm": 13.495313073955392
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_middle_link3",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/middle_link3.STL",
+      "sha256": "0c0bd91efe562c46ba778589299689fa7633e3f2033314931b4ed4986526cdbe",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          0.010052547113293226
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.24090889999999995
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.8485274952381808
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "d7c4939631a3826693b6abb4e81b1d43855db0fc41543c049d483ea15a02c9c0",
+      "triangles": 14906,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        24.119679583236575,
+        15.409226063638926,
+        45.129016041755676
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/middle_link3.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8176,
+        "proxy_hits": 8178,
+        "common": 8126,
+        "missing": 50,
+        "extra": 52,
+        "abs_mm_p50": 0.06230623264398549,
+        "abs_mm_p95": 1.580458725368288,
+        "max_out_mm": 13.318923996681685,
+        "max_in_mm": 9.564032931889315
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_middle_link4",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/middle_link4.STL",
+      "sha256": "f235a041a4636c692fd1c750938798df9379c91dfe83515929982b3429b9fd2a",
+      "marker": true,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          0.006022526409290083
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.2569939
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.8818538786772117
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 144,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        0.998864124994725,
+        2.0000005660499864,
+        0.9985793731175363
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/middle_link4.STL"
+      ],
+      "hulls": 0
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_ring_link0",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/ring_link0.STL",
+      "sha256": "786ff5789c1cf98cacacf13b928373586835d73f4ba3dc909be821014b562171",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          -0.0165035820000004
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.25359400000000004
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.7675099999999999
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "0a2fc3babfe42463e9805e13b07154285a3443147d2485951ab21b5b137c6a53",
+      "triangles": 1696,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.369806798611638,
+        16.998842358589172,
+        13.330243062227964
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/ring_link0.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7204,
+        "proxy_hits": 7396,
+        "common": 7188,
+        "missing": 16,
+        "extra": 208,
+        "abs_mm_p50": 0.023687462179513077,
+        "abs_mm_p95": 0.9613755354219718,
+        "max_out_mm": 16.08000446680455,
+        "max_in_mm": 7.181448652957501
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_ring_link1",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/ring_link1.STL",
+      "sha256": "fd5da886142eb541e3656cc948dd9da1d651febaffaea01b521eb72cd78562ae",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          -0.011778583916858591
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.23722400000000002
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.7675142560904243
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "b8535be75a4bca7984fe0d584b7fd844b8da5036643a59d74bb85a324bdba9ef",
+      "triangles": 19296,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        21.80308848619461,
+        16.998842358589172,
+        52.765654399991035
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/ring_link1.STL"
+      ],
+      "removed_degenerate_or_duplicate": 13,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8556,
+        "proxy_hits": 8768,
+        "common": 8508,
+        "missing": 48,
+        "extra": 260,
+        "abs_mm_p50": 0.16826952693895642,
+        "abs_mm_p95": 4.295167798261773,
+        "max_out_mm": 38.554249534348635,
+        "max_in_mm": 31.475031891171458
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_ring_link2",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/ring_link2.STL",
+      "sha256": "fefc5797c1064c8881f772957a02ab90dd0a1e1526d9c886dddb47e136674fd7",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          -0.01279429828119883
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.24138430000000002
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.8123363593592992
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "c391babcf6b36def5fc65f2d7757f6286cd8fcaa997e63a36b49d060abfc35bf",
+      "triangles": 17710,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.290064461529255,
+        16.38577925041318,
+        36.70609137043357
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/middle_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/little_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/ring_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/index_link2.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8138,
+        "proxy_hits": 8316,
+        "common": 8102,
+        "missing": 36,
+        "extra": 214,
+        "abs_mm_p50": 0.059472032165941435,
+        "abs_mm_p95": 1.1781276821183628,
+        "max_out_mm": 17.7295270198344,
+        "max_in_mm": 13.495313073955392
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_ring_link3",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/ring_link3.STL",
+      "sha256": "77640607eae9df753f31379a8c680a8431f83d39aaf05a343aec755a4eee851d",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          -0.011547552886706766
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.2386039
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.8440374952381807
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "94e3564cd27854d386dcf7014766b5e5f71e91579f76ed6cb87c44ad9b62f037",
+      "triangles": 14906,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        24.119679583236575,
+        15.409226063638926,
+        45.129016041755676
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/ring_link3.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8176,
+        "proxy_hits": 8178,
+        "common": 8126,
+        "missing": 50,
+        "extra": 52,
+        "abs_mm_p50": 0.06230623264398549,
+        "abs_mm_p95": 1.580458725368288,
+        "max_out_mm": 13.318924077340192,
+        "max_in_mm": 9.564032931889315
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_ring_link4",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/ring_link4.STL",
+      "sha256": "d6265739f3c068bcbdc68a71b868f0d2f1f17e5eb102406b8d28498aae2be61c",
+      "marker": true,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          -0.015577573590709909
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.2546889
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.8773638786772116
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 144,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        0.998864124994725,
+        2.0000005660499864,
+        0.9985793731175363
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/ring_link4.STL"
+      ],
+      "hulls": 0
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_little_link0",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/little_link0.STL",
+      "sha256": "c858986eecc8978a5d07daf54837da06e306d1c4cd55cb66b06a0e4f40ddc4a0",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          -0.03810358200000038
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.24997100000000014
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.7585099999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "1b4cacaffe7e18735dd5dc5783356f4fda295c24ef7dea70afdd8d0b9effe7e3",
+      "triangles": 1696,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.369806798611638,
+        16.998842358589172,
+        13.330243062227964
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/little_link0.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 7204,
+        "proxy_hits": 7396,
+        "common": 7188,
+        "missing": 16,
+        "extra": 208,
+        "abs_mm_p50": 0.023687462179513077,
+        "abs_mm_p95": 0.9613755354219718,
+        "max_out_mm": 16.08000446680455,
+        "max_in_mm": 7.181448652957501
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_little_link1",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/little_link1.STL",
+      "sha256": "854de5c1882fae9c62d70766d7efd635e0e58069be6aaa0372011eadda7cedcd",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          -0.03337858391685857
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.23360100000000011
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.7585142560904242
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "febfb61bc83f4753b6ed07a26dc1df8d0bdc3c15416b1c2eaf0dc5a1d7d31d3a",
+      "triangles": 19296,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        21.80308848619461,
+        16.998842358589172,
+        52.765654399991035
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/little_link1.STL"
+      ],
+      "removed_degenerate_or_duplicate": 13,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8556,
+        "proxy_hits": 8768,
+        "common": 8508,
+        "missing": 48,
+        "extra": 260,
+        "abs_mm_p50": 0.16826952693895642,
+        "abs_mm_p95": 4.295167797591952,
+        "max_out_mm": 38.554249534348635,
+        "max_in_mm": 31.475031891171458
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_little_link2",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/little_link2.STL",
+      "sha256": "fefc5797c1064c8881f772957a02ab90dd0a1e1526d9c886dddb47e136674fd7",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          -0.03439429828119881
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.23776130000000012
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.803336359359299
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 32,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "c391babcf6b36def5fc65f2d7757f6286cd8fcaa997e63a36b49d060abfc35bf",
+      "triangles": 17710,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        19.290064461529255,
+        16.38577925041318,
+        36.70609137043357
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/middle_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/little_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/ring_link2.STL",
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/index_link2.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 32,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8138,
+        "proxy_hits": 8316,
+        "common": 8102,
+        "missing": 36,
+        "extra": 214,
+        "abs_mm_p50": 0.059472032165941435,
+        "abs_mm_p95": 1.1781276821183628,
+        "max_out_mm": 17.7295270198344,
+        "max_in_mm": 13.495313073955392
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_little_link3",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/little_link3.STL",
+      "sha256": "e9683c102d14f4114f46270543f620cd99816971eb76137b5575eb61a132750b",
+      "marker": false,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          -0.033147552886706746
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.2349809000000001
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.8350374952381806
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "collision_recipe": {
+        "maxConvexHulls": 64,
+        "resolution": 500000,
+        "maxNumVerticesPerCH": 64,
+        "minimumVolumePercentErrorAllowed": 0.2,
+        "fillMode": "surface",
+        "asyncACD": false
+      },
+      "cache_key": "535501a7e17a8f7ad921bd48765034ed42554b8f28f821fdbf912fd53cdada1c",
+      "triangles": 14906,
+      "watertight": false,
+      "winding_consistent": true,
+      "size_mm": [
+        24.119679583236575,
+        15.409226063638926,
+        45.129016041755676
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/little_link3.STL"
+      ],
+      "removed_degenerate_or_duplicate": 0,
+      "proxy_kind": "convex_compound",
+      "hulls": 64,
+      "surface_quality": {
+        "rays": 11560,
+        "source_hits": 8176,
+        "proxy_hits": 8178,
+        "common": 8126,
+        "missing": 50,
+        "extra": 52,
+        "abs_mm_p50": 0.06230623264398549,
+        "abs_mm_p95": 1.580458725368288,
+        "max_out_mm": 13.318923996681685,
+        "max_in_mm": 9.564032931889315
+      }
+    },
+    {
+      "original_urdf_collision_equals_visual": true,
+      "name": "left_hand_little_link4",
+      "file": "botSDK/urdf/02_project_derived/ros2_packages/linkbot_bimanual_sdk_description/meshes/left_hand/little_link4.STL",
+      "sha256": "8454f62f37477d4ec2d9fc21c3e8dbcc6a98b8af3af09ee7bd9ee3bed6da38fb",
+      "marker": true,
+      "pose": [
+        [
+          -3.6082248300317595e-15,
+          -0.9999995943157388,
+          -0.0009007598781951761,
+          -0.03717757359070989
+        ],
+        [
+          -1.0000000000000002,
+          3.608223366231735e-15,
+          3.250144158400391e-18,
+          0.2510659000000001
+        ],
+        [
+          0.0,
+          0.0009007598781951761,
+          -0.9999995943157388,
+          -0.8683638786772114
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 144,
+      "watertight": true,
+      "winding_consistent": true,
+      "size_mm": [
+        0.998864124994725,
+        2.0000005660499864,
+        0.9985793731175363
+      ],
+      "vendor_identical": [
+        "botSDK/urdf/01_vendor_original/02_extracted_packages/L20_8_l_s/meshes/little_link4.STL"
+      ],
+      "hulls": 0
+    }
+  ],
+  "source_joint_map": {
+    "L1_Joint": {
+      "parent": "base_link",
+      "child": "L1_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0 0.164 0",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "L2_Joint": {
+      "parent": "L1_Link",
+      "child": "L2_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0 0.058 0",
+        "rpy": "0 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "L3_Joint": {
+      "parent": "L2_Link",
+      "child": "L3_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-2.5018E-05 0 -0.123",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 -1",
+      "mimic": null
+    },
+    "L4_Joint": {
+      "parent": "L3_Link",
+      "child": "L4_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "2.4267E-05 0 -0.1621",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "L5_Joint": {
+      "parent": "L4_Link",
+      "child": "L5_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0 0 -0.124",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 -1",
+      "mimic": null
+    },
+    "L6_Joint": {
+      "parent": "L5_Link",
+      "child": "L6_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0 0 -0.0881",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "L7_Joint": {
+      "parent": "L6_Link",
+      "child": "L7_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-2.6563E-05 0 -0.0655",
+        "rpy": "0 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "L8_Joint": {
+      "parent": "L7_Link",
+      "child": "L8_Link",
+      "type": "fixed",
+      "origin": {
+        "xyz": "2.5732E-05 0 -0.0455",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 0",
+      "mimic": null
+    },
+    "R1_Joint": {
+      "parent": "base_link",
+      "child": "R1_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "3.32E-05 -0.164 0",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 -1 0",
+      "mimic": null
+    },
+    "R2_Joint": {
+      "parent": "R1_Link",
+      "child": "R2_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-3.32E-05 -0.058001 0",
+        "rpy": "0 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "R3_Joint": {
+      "parent": "R2_Link",
+      "child": "R3_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "2.5018E-05 0 -0.123",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 -1",
+      "mimic": null
+    },
+    "R4_Joint": {
+      "parent": "R3_Link",
+      "child": "R4_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-2.5308E-05 0 -0.1621",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "R5_Joint": {
+      "parent": "R4_Link",
+      "child": "R5_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0 0 -0.124",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 -1",
+      "mimic": null
+    },
+    "R6_Joint": {
+      "parent": "R5_Link",
+      "child": "R6_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0 0 -0.0881",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "R7_Joint": {
+      "parent": "R6_Link",
+      "child": "R7_Link",
+      "type": "revolute",
+      "origin": {
+        "xyz": "2.5631E-05 0 -0.0655",
+        "rpy": "0 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "R8_Joint": {
+      "parent": "R7_Link",
+      "child": "R8_Link",
+      "type": "fixed",
+      "origin": {
+        "xyz": "-2.5732E-05 0 -0.0455",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 0",
+      "mimic": null
+    },
+    "right_hand_thumb_joint0": {
+      "parent": "right_hand_base_link",
+      "child": "right_hand_thumb_link0",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.00061519 0.0050818 0.057392",
+        "rpy": "0 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "right_hand_thumb_joint1": {
+      "parent": "right_hand_thumb_link0",
+      "child": "right_hand_thumb_link1",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.024508 0.00083336 -0.013255",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 1",
+      "mimic": null
+    },
+    "right_hand_thumb_joint2": {
+      "parent": "right_hand_thumb_link1",
+      "child": "right_hand_thumb_link2",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.01108 0.03081 0.017153",
+        "rpy": "0.61686 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "right_hand_thumb_joint3": {
+      "parent": "right_hand_thumb_link2",
+      "child": "right_hand_thumb_link3",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.0011 0.05623 0",
+        "rpy": "-0.17586 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "right_hand_thumb_joint4": {
+      "parent": "right_hand_thumb_link3",
+      "child": "right_hand_thumb_link4",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.0020324 0.034203 -8.0964E-05",
+        "rpy": "0 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": {
+        "joint": "right_hand_thumb_joint3",
+        "multiplier": "1.11",
+        "offset": "-0.04545"
+      }
+    },
+    "right_hand_thumb_joint5": {
+      "parent": "right_hand_thumb_link4",
+      "child": "right_hand_thumb_link5",
+      "type": "fixed",
+      "origin": {
+        "xyz": "-0.0069527 0.036217 -0.0053966",
+        "rpy": "0 0.015256 0"
+      },
+      "axis": "0 0 0",
+      "mimic": null
+    },
+    "right_hand_index_joint0": {
+      "parent": "right_hand_base_link",
+      "child": "right_hand_index_link0",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.029165 0.026698 0.15931",
+        "rpy": "0 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "right_hand_index_joint1": {
+      "parent": "right_hand_index_link0",
+      "child": "right_hand_index_link1",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.01637 -0.004725 0",
+        "rpy": "0.00090091 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "right_hand_index_joint2": {
+      "parent": "right_hand_index_link1",
+      "child": "right_hand_index_link2",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.0041603 0.00097466 0.044823",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "right_hand_index_joint3": {
+      "parent": "right_hand_index_link2",
+      "child": "right_hand_index_link3",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.0027804 -0.0012747 0.0317",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": {
+        "joint": "right_hand_index_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      }
+    },
+    "right_hand_index_joint4": {
+      "parent": "right_hand_index_link3",
+      "child": "right_hand_index_link4",
+      "type": "fixed",
+      "origin": {
+        "xyz": "-0.016085 0.00605 0.03333",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 0",
+      "mimic": null
+    },
+    "right_hand_middle_joint0": {
+      "parent": "right_hand_base_link",
+      "child": "right_hand_middle_link0",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.033899 0.0050981 0.1638",
+        "rpy": "0.00090091 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "right_hand_middle_joint1": {
+      "parent": "right_hand_middle_link0",
+      "child": "right_hand_middle_link1",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.01637 -0.004725 0",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "right_hand_middle_joint2": {
+      "parent": "right_hand_middle_link1",
+      "child": "right_hand_middle_link2",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.0041603 0.00097466 0.044823",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "right_hand_middle_joint3": {
+      "parent": "right_hand_middle_link2",
+      "child": "right_hand_middle_link3",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.0027804 -0.0012747 0.0317",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": {
+        "joint": "right_hand_middle_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      }
+    },
+    "right_hand_middle_joint4": {
+      "parent": "right_hand_middle_link3",
+      "child": "right_hand_middle_link4",
+      "type": "fixed",
+      "origin": {
+        "xyz": "-0.016085 0.00605 0.03333",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 0",
+      "mimic": null
+    },
+    "right_hand_ring_joint0": {
+      "parent": "right_hand_base_link",
+      "child": "right_hand_ring_link0",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.031594 -0.016502 0.15931",
+        "rpy": "0.00090091 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "right_hand_ring_joint1": {
+      "parent": "right_hand_ring_link0",
+      "child": "right_hand_ring_link1",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.01637 -0.004725 0",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "right_hand_ring_joint2": {
+      "parent": "right_hand_ring_link1",
+      "child": "right_hand_ring_link2",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.0041603 0.00097466 0.044823",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "right_hand_ring_joint3": {
+      "parent": "right_hand_ring_link2",
+      "child": "right_hand_ring_link3",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.0027804 -0.0012747 0.0317",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": {
+        "joint": "right_hand_ring_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      }
+    },
+    "right_hand_ring_joint4": {
+      "parent": "right_hand_ring_link3",
+      "child": "right_hand_ring_link4",
+      "type": "fixed",
+      "origin": {
+        "xyz": "-0.016084766889664 0.00604996184218905 0.0333295244560526",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 0",
+      "mimic": null
+    },
+    "right_hand_little_joint0": {
+      "parent": "right_hand_base_link",
+      "child": "right_hand_little_link0",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.027971 -0.038102 0.15031",
+        "rpy": "0 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "right_hand_little_joint1": {
+      "parent": "right_hand_little_link0",
+      "child": "right_hand_little_link1",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.01637 -0.004725 0",
+        "rpy": "0.00090091 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "right_hand_little_joint2": {
+      "parent": "right_hand_little_link1",
+      "child": "right_hand_little_link2",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.0041603 0.00097466 0.044823",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "right_hand_little_joint3": {
+      "parent": "right_hand_little_link2",
+      "child": "right_hand_little_link3",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.0027804 -0.0012747 0.0317",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": {
+        "joint": "right_hand_little_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      }
+    },
+    "right_hand_little_joint4": {
+      "parent": "right_hand_little_link3",
+      "child": "right_hand_little_link4",
+      "type": "fixed",
+      "origin": {
+        "xyz": "-0.016085 0.00605 0.03333",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 0",
+      "mimic": null
+    },
+    "right_hand_mount_joint": {
+      "parent": "R8_Link",
+      "child": "right_hand_base_link",
+      "type": "fixed",
+      "origin": {
+        "xyz": "0 0 0",
+        "rpy": "3.14159265358979 0 1.5707963267949"
+      },
+      "axis": null,
+      "mimic": null
+    },
+    "left_hand_thumb_joint0": {
+      "parent": "left_hand_base_link",
+      "child": "left_hand_thumb_link0",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.00061519 -0.0050819 0.057392",
+        "rpy": "0 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "left_hand_thumb_joint1": {
+      "parent": "left_hand_thumb_link0",
+      "child": "left_hand_thumb_link1",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.024508 -0.00083336 -0.012686",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 1",
+      "mimic": null
+    },
+    "left_hand_thumb_joint2": {
+      "parent": "left_hand_thumb_link1",
+      "child": "left_hand_thumb_link2",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.01108 -0.03081 0.016584",
+        "rpy": "0.61686 0 -3.1416"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "left_hand_thumb_joint3": {
+      "parent": "left_hand_thumb_link2",
+      "child": "left_hand_thumb_link3",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.0011 0.05623 0",
+        "rpy": "-0.17823 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "left_hand_thumb_joint4": {
+      "parent": "left_hand_thumb_link3",
+      "child": "left_hand_thumb_link4",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.0020324 0.034203 0",
+        "rpy": "-0.1458 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": {
+        "joint": "left_hand_thumb_joint3",
+        "multiplier": "1.11",
+        "offset": "-0.04545"
+      }
+    },
+    "left_hand_thumb_joint5": {
+      "parent": "left_hand_thumb_link4",
+      "child": "left_hand_thumb_link5",
+      "type": "fixed",
+      "origin": {
+        "xyz": "0.0069527 0.036617 0",
+        "rpy": "0 -0.01634 0"
+      },
+      "axis": "0 0 0",
+      "mimic": null
+    },
+    "left_hand_index_joint0": {
+      "parent": "left_hand_base_link",
+      "child": "left_hand_index_link0",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.029165 -0.026698 0.15931",
+        "rpy": "-0.00090076 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "left_hand_index_joint1": {
+      "parent": "left_hand_index_link0",
+      "child": "left_hand_index_link1",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.01637 -0.004725 0",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "left_hand_index_joint2": {
+      "parent": "left_hand_index_link1",
+      "child": "left_hand_index_link2",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.0041603 0.00097534 0.044823",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "left_hand_index_joint3": {
+      "parent": "left_hand_index_link2",
+      "child": "left_hand_index_link3",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.0027804 -0.0012753 0.0317",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": {
+        "joint": "left_hand_index_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      }
+    },
+    "left_hand_index_joint4": {
+      "parent": "left_hand_index_link3",
+      "child": "left_hand_index_link4",
+      "type": "fixed",
+      "origin": {
+        "xyz": "-0.016085 0.004 0.03333",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 0",
+      "mimic": null
+    },
+    "left_hand_middle_joint0": {
+      "parent": "left_hand_base_link",
+      "child": "left_hand_middle_link0",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.033899 -0.0050981 0.1638",
+        "rpy": "-0.00090076 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "left_hand_middle_joint1": {
+      "parent": "left_hand_middle_link0",
+      "child": "left_hand_middle_link1",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.01637 -0.004725 0",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "left_hand_middle_joint2": {
+      "parent": "left_hand_middle_link1",
+      "child": "left_hand_middle_link2",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.0041603 0.00097534 0.044823",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "left_hand_middle_joint3": {
+      "parent": "left_hand_middle_link2",
+      "child": "left_hand_middle_link3",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.0027804 -0.0012753 0.0317",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": {
+        "joint": "left_hand_middle_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      }
+    },
+    "left_hand_middle_joint4": {
+      "parent": "left_hand_middle_link3",
+      "child": "left_hand_middle_link4",
+      "type": "fixed",
+      "origin": {
+        "xyz": "-0.016085 0.004 0.03333",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 0",
+      "mimic": null
+    },
+    "left_hand_ring_joint0": {
+      "parent": "left_hand_base_link",
+      "child": "left_hand_ring_link0",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.031594 0.016502 0.15931",
+        "rpy": "-0.00090076 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "left_hand_ring_joint1": {
+      "parent": "left_hand_ring_link0",
+      "child": "left_hand_ring_link1",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.01637 -0.004725 0",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "left_hand_ring_joint2": {
+      "parent": "left_hand_ring_link1",
+      "child": "left_hand_ring_link2",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.0041603 0.00097534 0.044823",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "left_hand_ring_joint3": {
+      "parent": "left_hand_ring_link2",
+      "child": "left_hand_ring_link3",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.0027804 -0.0012753 0.0317",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": {
+        "joint": "left_hand_ring_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      }
+    },
+    "left_hand_ring_joint4": {
+      "parent": "left_hand_ring_link3",
+      "child": "left_hand_ring_link4",
+      "type": "fixed",
+      "origin": {
+        "xyz": "-0.016085 0.004 0.03333",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 0",
+      "mimic": null
+    },
+    "left_hand_little_joint0": {
+      "parent": "left_hand_base_link",
+      "child": "left_hand_little_link0",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.027971 0.038102 0.15031",
+        "rpy": "-0.00090076 0 0"
+      },
+      "axis": "1 0 0",
+      "mimic": null
+    },
+    "left_hand_little_joint1": {
+      "parent": "left_hand_little_link0",
+      "child": "left_hand_little_link1",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.01637 -0.004725 0",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "left_hand_little_joint2": {
+      "parent": "left_hand_little_link1",
+      "child": "left_hand_little_link2",
+      "type": "revolute",
+      "origin": {
+        "xyz": "-0.0041603 0.00097534 0.044823",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": null
+    },
+    "left_hand_little_joint3": {
+      "parent": "left_hand_little_link2",
+      "child": "left_hand_little_link3",
+      "type": "revolute",
+      "origin": {
+        "xyz": "0.0027804 -0.0012753 0.0317",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 1 0",
+      "mimic": {
+        "joint": "left_hand_little_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      }
+    },
+    "left_hand_little_joint4": {
+      "parent": "left_hand_little_link3",
+      "child": "left_hand_little_link4",
+      "type": "fixed",
+      "origin": {
+        "xyz": "-0.016085 0.004 0.03333",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 0",
+      "mimic": null
+    },
+    "left_hand_mount_joint": {
+      "parent": "L8_Link",
+      "child": "left_hand_base_link",
+      "type": "fixed",
+      "origin": {
+        "xyz": "0 0 0",
+        "rpy": "3.14159265358979 0 -1.5707963267949"
+      },
+      "axis": null,
+      "mimic": null
+    }
+  },
+  "counts": {
+    "links": 71,
+    "joints": {
+      "revolute": 56,
+      "fixed": 14
+    },
+    "mimic": 10,
+    "markers": 10,
+    "hulls": 2730,
+    "stl_triangles": 1255764,
+    "closed": 30,
+    "source_identical_to_vendor": 71
+  }
+}

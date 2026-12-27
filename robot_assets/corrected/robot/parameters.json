@@ -1,0 +1,5621 @@
+{
+  "source": "be70bb422e9b6587c41fd0f3ed64cba85c5f9f39",
+  "urdf_sha256": "8a2f502846898827d51296ad8f9d32c7db72a28f2f5965505afd0e470d020ff1",
+  "prior_sha256": "47afda7fdc52fcbf4ba78be02d83acafae515fd386c8c9afc731c3cfc1e77588",
+  "joints": {
+    "L1_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 80.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.25,
+      "urdf_coulomb_nm": 0.4,
+      "stiffness_nm_rad": 600,
+      "drive_damping_nm_s_rad": 40,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -2.91,
+      "upper_rad": 2.91,
+      "source_lower_rad": -2.91,
+      "source_upper_rad": 2.91,
+      "source_effort_nm": 80.0,
+      "parent": "base_link",
+      "child": "L1_Link",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.45999999999999996,
+      "dynamic_friction_Nm": 0.4,
+      "viscous_friction_Nm_s_rad": 0.25
+    },
+    "L2_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 80.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.25,
+      "urdf_coulomb_nm": 0.4,
+      "stiffness_nm_rad": 600,
+      "drive_damping_nm_s_rad": 40,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -0.07,
+      "upper_rad": 3.2,
+      "source_lower_rad": -0.07,
+      "source_upper_rad": 3.2,
+      "source_effort_nm": 80.0,
+      "parent": "L1_Link",
+      "child": "L2_Link",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.45999999999999996,
+      "dynamic_friction_Nm": 0.4,
+      "viscous_friction_Nm_s_rad": 0.25
+    },
+    "L3_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 36.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.12,
+      "urdf_coulomb_nm": 0.18,
+      "stiffness_nm_rad": 300,
+      "drive_damping_nm_s_rad": 20,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -2.69,
+      "upper_rad": 2.69,
+      "source_lower_rad": -2.69,
+      "source_upper_rad": 2.69,
+      "source_effort_nm": 36.0,
+      "parent": "L2_Link",
+      "child": "L3_Link",
+      "axis_child": "0 0 -1",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.207,
+      "dynamic_friction_Nm": 0.18,
+      "viscous_friction_Nm_s_rad": 0.12
+    },
+    "L4_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 36.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.12,
+      "urdf_coulomb_nm": 0.18,
+      "stiffness_nm_rad": 300,
+      "drive_damping_nm_s_rad": 20,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -2.05,
+      "upper_rad": 2.05,
+      "source_lower_rad": -2.05,
+      "source_upper_rad": 2.05,
+      "source_effort_nm": 36.0,
+      "parent": "L3_Link",
+      "child": "L4_Link",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.207,
+      "dynamic_friction_Nm": 0.18,
+      "viscous_friction_Nm_s_rad": 0.12
+    },
+    "L5_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 36.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.12,
+      "urdf_coulomb_nm": 0.18,
+      "stiffness_nm_rad": 150,
+      "drive_damping_nm_s_rad": 10,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -2.69,
+      "upper_rad": 2.69,
+      "source_lower_rad": -2.69,
+      "source_upper_rad": 2.69,
+      "source_effort_nm": 36.0,
+      "parent": "L4_Link",
+      "child": "L5_Link",
+      "axis_child": "0 0 -1",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.207,
+      "dynamic_friction_Nm": 0.18,
+      "viscous_friction_Nm_s_rad": 0.12
+    },
+    "L6_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 18.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.06,
+      "urdf_coulomb_nm": 0.09,
+      "stiffness_nm_rad": 80,
+      "drive_damping_nm_s_rad": 6,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -1.59,
+      "upper_rad": 1.59,
+      "source_lower_rad": -1.59,
+      "source_upper_rad": 1.59,
+      "source_effort_nm": 18.0,
+      "parent": "L5_Link",
+      "child": "L6_Link",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.1035,
+      "dynamic_friction_Nm": 0.09,
+      "viscous_friction_Nm_s_rad": 0.06
+    },
+    "L7_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 18.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.06,
+      "urdf_coulomb_nm": 0.09,
+      "stiffness_nm_rad": 60,
+      "drive_damping_nm_s_rad": 5,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -1.59,
+      "upper_rad": 1.59,
+      "source_lower_rad": -1.59,
+      "source_upper_rad": 1.59,
+      "source_effort_nm": 18.0,
+      "parent": "L6_Link",
+      "child": "L7_Link",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.1035,
+      "dynamic_friction_Nm": 0.09,
+      "viscous_friction_Nm_s_rad": 0.06
+    },
+    "R1_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 80.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.25,
+      "urdf_coulomb_nm": 0.4,
+      "stiffness_nm_rad": 600,
+      "drive_damping_nm_s_rad": 40,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -2.91,
+      "upper_rad": 2.91,
+      "source_lower_rad": -2.91,
+      "source_upper_rad": 2.91,
+      "source_effort_nm": 80.0,
+      "parent": "base_link",
+      "child": "R1_Link",
+      "axis_child": "0 -1 0",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.45999999999999996,
+      "dynamic_friction_Nm": 0.4,
+      "viscous_friction_Nm_s_rad": 0.25
+    },
+    "R2_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 80.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.25,
+      "urdf_coulomb_nm": 0.4,
+      "stiffness_nm_rad": 600,
+      "drive_damping_nm_s_rad": 40,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -3.2,
+      "upper_rad": 0.07,
+      "source_lower_rad": -3.2,
+      "source_upper_rad": 0.07,
+      "source_effort_nm": 80.0,
+      "parent": "R1_Link",
+      "child": "R2_Link",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.45999999999999996,
+      "dynamic_friction_Nm": 0.4,
+      "viscous_friction_Nm_s_rad": 0.25
+    },
+    "R3_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 36.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.12,
+      "urdf_coulomb_nm": 0.18,
+      "stiffness_nm_rad": 300,
+      "drive_damping_nm_s_rad": 20,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -2.69,
+      "upper_rad": 2.69,
+      "source_lower_rad": -2.69,
+      "source_upper_rad": 2.69,
+      "source_effort_nm": 36.0,
+      "parent": "R2_Link",
+      "child": "R3_Link",
+      "axis_child": "0 0 -1",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.207,
+      "dynamic_friction_Nm": 0.18,
+      "viscous_friction_Nm_s_rad": 0.12
+    },
+    "R4_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 36.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.12,
+      "urdf_coulomb_nm": 0.18,
+      "stiffness_nm_rad": 300,
+      "drive_damping_nm_s_rad": 20,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -2.05,
+      "upper_rad": 2.05,
+      "source_lower_rad": -2.05,
+      "source_upper_rad": 2.05,
+      "source_effort_nm": 36.0,
+      "parent": "R3_Link",
+      "child": "R4_Link",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.207,
+      "dynamic_friction_Nm": 0.18,
+      "viscous_friction_Nm_s_rad": 0.12
+    },
+    "R5_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 36.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.12,
+      "urdf_coulomb_nm": 0.18,
+      "stiffness_nm_rad": 150,
+      "drive_damping_nm_s_rad": 10,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -2.69,
+      "upper_rad": 2.69,
+      "source_lower_rad": -2.69,
+      "source_upper_rad": 2.69,
+      "source_effort_nm": 36.0,
+      "parent": "R4_Link",
+      "child": "R5_Link",
+      "axis_child": "0 0 -1",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.207,
+      "dynamic_friction_Nm": 0.18,
+      "viscous_friction_Nm_s_rad": 0.12
+    },
+    "R6_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 18.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.06,
+      "urdf_coulomb_nm": 0.09,
+      "stiffness_nm_rad": 80,
+      "drive_damping_nm_s_rad": 6,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -1.59,
+      "upper_rad": 1.59,
+      "source_lower_rad": -1.59,
+      "source_upper_rad": 1.59,
+      "source_effort_nm": 18.0,
+      "parent": "R5_Link",
+      "child": "R6_Link",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.1035,
+      "dynamic_friction_Nm": 0.09,
+      "viscous_friction_Nm_s_rad": 0.06
+    },
+    "R7_Joint": {
+      "role": "arm",
+      "effort_limit_nm": 18.0,
+      "velocity_limit_rad_s": 1.5,
+      "urdf_viscous_nm_s_rad": 0.06,
+      "urdf_coulomb_nm": 0.09,
+      "stiffness_nm_rad": 60,
+      "drive_damping_nm_s_rad": 5,
+      "armature_kg_m2": 0.01,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "arm torque ceilings retained from delivered SDK; other actuator values are explicit conservative engineering priors",
+      "lower_rad": -1.59,
+      "upper_rad": 1.59,
+      "source_lower_rad": -1.59,
+      "source_upper_rad": 1.59,
+      "source_effort_nm": 18.0,
+      "parent": "R6_Link",
+      "child": "R7_Link",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.0,
+      "static_friction_Nm": 0.1035,
+      "dynamic_friction_Nm": 0.09,
+      "viscous_friction_Nm_s_rad": 0.06
+    },
+    "right_hand_thumb_joint0": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.25,
+      "velocity_limit_rad_s": 0.5,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": -0.49,
+      "upper_rad": 1.05,
+      "source_lower_rad": -0.49,
+      "source_upper_rad": 1.05,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_base_link",
+      "child": "right_hand_thumb_link0",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.9280259138955238,
+      "sdk_reference": {
+        "channel": 5,
+        "range_encoder_raw": [
+          247,
+          255
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_thumb_joint1": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.25,
+      "velocity_limit_rad_s": 0.4,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": -1.45,
+      "upper_rad": 0.0,
+      "source_lower_rad": -1.45,
+      "source_upper_rad": 0.0,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_thumb_link0",
+      "child": "right_hand_thumb_link1",
+      "axis_child": "0 0 1",
+      "mimic": null,
+      "home_rad": -0.43111859742420844,
+      "sdk_reference": {
+        "channel": 10,
+        "range_encoder_raw": [
+          235,
+          242
+        ],
+        "deadband_encoder_raw": 3,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_thumb_joint2": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.4,
+      "velocity_limit_rad_s": 1.0685,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.0,
+      "upper_rad": 0.84,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 0.84,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_thumb_link1",
+      "child": "right_hand_thumb_link2",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.4068238550627362,
+      "sdk_reference": {
+        "channel": 0,
+        "range_encoder_raw": [
+          50,
+          250
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_thumb_joint3": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.3,
+      "velocity_limit_rad_s": 1.6148,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.04094594594594594,
+      "upper_rad": 1.2481531531531531,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.32,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_thumb_link2",
+      "child": "right_hand_thumb_link3",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.4763973444830817,
+      "sdk_reference": {
+        "channel": 15,
+        "range_encoder_raw": [
+          75,
+          250
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_thumb_joint4": {
+      "role": "passive",
+      "effort_limit_nm": 0.0,
+      "velocity_limit_rad_s": 1.7924280000000001,
+      "urdf_viscous_nm_s_rad": 0.001,
+      "urdf_coulomb_nm": 0.0005,
+      "stiffness_nm_rad": 0.0,
+      "drive_damping_nm_s_rad": 0.0,
+      "armature_kg_m2": 5e-05,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "mimic": {
+        "joint": "right_hand_thumb_joint3",
+        "multiplier": "1.11",
+        "offset": "-0.04545"
+      },
+      "lower_rad": 0.0,
+      "upper_rad": 1.34,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.34,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_thumb_link3",
+      "child": "right_hand_thumb_link4",
+      "axis_child": "1 0 0",
+      "home_rad": 0.4833510523762208,
+      "base_armature_kg_m2": 0.0,
+      "static_friction_Nm": 0.000575,
+      "dynamic_friction_Nm": 0.0005,
+      "viscous_friction_Nm_s_rad": 0.001
+    },
+    "right_hand_index_joint0": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.15,
+      "velocity_limit_rad_s": 0.2,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 4.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": -0.26,
+      "upper_rad": 0.26,
+      "source_lower_rad": -0.26,
+      "source_upper_rad": 0.26,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_base_link",
+      "child": "right_hand_index_link0",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.008723819487700873,
+      "sdk_reference": {
+        "channel": 6,
+        "range_encoder_raw": [
+          185,
+          200
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_index_joint1": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.6,
+      "velocity_limit_rad_s": 3.1523,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.0,
+      "upper_rad": 1.66,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.66,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_index_link0",
+      "child": "right_hand_index_link1",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.18281789990931385,
+      "sdk_reference": {
+        "channel": 1,
+        "range_encoder_raw": [
+          15,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_index_joint2": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.35,
+      "velocity_limit_rad_s": 2.4061,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.04835106382978723,
+      "upper_rad": 1.36,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.36,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_index_link1",
+      "child": "right_hand_index_link2",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.1326183156953967,
+      "sdk_reference": {
+        "channel": 16,
+        "range_encoder_raw": [
+          5,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_index_joint3": {
+      "role": "passive",
+      "effort_limit_nm": 0.0,
+      "velocity_limit_rad_s": 2.2617339999999997,
+      "urdf_viscous_nm_s_rad": 0.001,
+      "urdf_coulomb_nm": 0.0005,
+      "stiffness_nm_rad": 0.0,
+      "drive_damping_nm_s_rad": 0.0,
+      "armature_kg_m2": 5e-05,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "mimic": {
+        "joint": "right_hand_index_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      },
+      "lower_rad": 0.0,
+      "upper_rad": 1.48,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.48,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_index_link2",
+      "child": "right_hand_index_link3",
+      "axis_child": "0 1 0",
+      "home_rad": 0.0792112167536729,
+      "base_armature_kg_m2": 0.0,
+      "static_friction_Nm": 0.000575,
+      "dynamic_friction_Nm": 0.0005,
+      "viscous_friction_Nm_s_rad": 0.001
+    },
+    "right_hand_middle_joint0": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.15,
+      "velocity_limit_rad_s": 0.2,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 4.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": -0.26,
+      "upper_rad": 0.26,
+      "source_lower_rad": -0.26,
+      "source_upper_rad": 0.26,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_base_link",
+      "child": "right_hand_middle_link0",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.008723819487700873,
+      "sdk_reference": {
+        "channel": 7,
+        "range_encoder_raw": [
+          140,
+          156
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_middle_joint1": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.6,
+      "velocity_limit_rad_s": 3.1158,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.0,
+      "upper_rad": 1.66,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.66,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_middle_link0",
+      "child": "right_hand_middle_link1",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.18281789990931385,
+      "sdk_reference": {
+        "channel": 2,
+        "range_encoder_raw": [
+          5,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_middle_joint2": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.35,
+      "velocity_limit_rad_s": 2.3382,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.04835106382978723,
+      "upper_rad": 1.36,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.36,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_middle_link1",
+      "child": "right_hand_middle_link2",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.1326183156953967,
+      "sdk_reference": {
+        "channel": 17,
+        "range_encoder_raw": [
+          5,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_middle_joint3": {
+      "role": "passive",
+      "effort_limit_nm": 0.0,
+      "velocity_limit_rad_s": 2.197908,
+      "urdf_viscous_nm_s_rad": 0.001,
+      "urdf_coulomb_nm": 0.0005,
+      "stiffness_nm_rad": 0.0,
+      "drive_damping_nm_s_rad": 0.0,
+      "armature_kg_m2": 5e-05,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "mimic": {
+        "joint": "right_hand_middle_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      },
+      "lower_rad": 0.0,
+      "upper_rad": 1.48,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.48,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_middle_link2",
+      "child": "right_hand_middle_link3",
+      "axis_child": "0 1 0",
+      "home_rad": 0.0792112167536729,
+      "base_armature_kg_m2": 0.0,
+      "static_friction_Nm": 0.000575,
+      "dynamic_friction_Nm": 0.0005,
+      "viscous_friction_Nm_s_rad": 0.001
+    },
+    "right_hand_ring_joint0": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.15,
+      "velocity_limit_rad_s": 0.2,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 4.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": -0.26,
+      "upper_rad": 0.26,
+      "source_lower_rad": -0.26,
+      "source_upper_rad": 0.26,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_base_link",
+      "child": "right_hand_ring_link0",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.008723819487700873,
+      "sdk_reference": {
+        "channel": 8,
+        "range_encoder_raw": [
+          97,
+          113
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_ring_joint1": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.6,
+      "velocity_limit_rad_s": 3.0806,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.0,
+      "upper_rad": 1.66,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.66,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_ring_link0",
+      "child": "right_hand_ring_link1",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.18281789990931385,
+      "sdk_reference": {
+        "channel": 3,
+        "range_encoder_raw": [
+          5,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_ring_joint2": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.35,
+      "velocity_limit_rad_s": 2.5159,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.04835106382978723,
+      "upper_rad": 1.36,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.36,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_ring_link1",
+      "child": "right_hand_ring_link2",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.1326183156953967,
+      "sdk_reference": {
+        "channel": 18,
+        "range_encoder_raw": [
+          10,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_ring_joint3": {
+      "role": "passive",
+      "effort_limit_nm": 0.0,
+      "velocity_limit_rad_s": 2.3649459999999998,
+      "urdf_viscous_nm_s_rad": 0.001,
+      "urdf_coulomb_nm": 0.0005,
+      "stiffness_nm_rad": 0.0,
+      "drive_damping_nm_s_rad": 0.0,
+      "armature_kg_m2": 5e-05,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "mimic": {
+        "joint": "right_hand_ring_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      },
+      "lower_rad": 0.0,
+      "upper_rad": 1.48,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.48,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_ring_link2",
+      "child": "right_hand_ring_link3",
+      "axis_child": "0 1 0",
+      "home_rad": 0.0792112167536729,
+      "base_armature_kg_m2": 0.0,
+      "static_friction_Nm": 0.000575,
+      "dynamic_friction_Nm": 0.0005,
+      "viscous_friction_Nm_s_rad": 0.001
+    },
+    "right_hand_little_joint0": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.15,
+      "velocity_limit_rad_s": 0.2,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 4.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": -0.26,
+      "upper_rad": 0.26,
+      "source_lower_rad": -0.26,
+      "source_upper_rad": 0.26,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_base_link",
+      "child": "right_hand_little_link0",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.008723819487700873,
+      "sdk_reference": {
+        "channel": 9,
+        "range_encoder_raw": [
+          42,
+          50
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_little_joint1": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.6,
+      "velocity_limit_rad_s": 3.0013,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.0,
+      "upper_rad": 1.66,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.66,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_little_link0",
+      "child": "right_hand_little_link1",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.18281789990931385,
+      "sdk_reference": {
+        "channel": 4,
+        "range_encoder_raw": [
+          15,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_little_joint2": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.35,
+      "velocity_limit_rad_s": 2.4225,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.04835106382978723,
+      "upper_rad": 1.36,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.36,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_little_link1",
+      "child": "right_hand_little_link2",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.1326183156953967,
+      "sdk_reference": {
+        "channel": 19,
+        "range_encoder_raw": [
+          5,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10 mirrored",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "right_hand_little_joint3": {
+      "role": "passive",
+      "effort_limit_nm": 0.0,
+      "velocity_limit_rad_s": 2.27715,
+      "urdf_viscous_nm_s_rad": 0.001,
+      "urdf_coulomb_nm": 0.0005,
+      "stiffness_nm_rad": 0.0,
+      "drive_damping_nm_s_rad": 0.0,
+      "armature_kg_m2": 5e-05,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "mimic": {
+        "joint": "right_hand_little_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      },
+      "lower_rad": 0.0,
+      "upper_rad": 1.48,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.48,
+      "source_effort_nm": 100.0,
+      "parent": "right_hand_little_link2",
+      "child": "right_hand_little_link3",
+      "axis_child": "0 1 0",
+      "home_rad": 0.0792112167536729,
+      "base_armature_kg_m2": 0.0,
+      "static_friction_Nm": 0.000575,
+      "dynamic_friction_Nm": 0.0005,
+      "viscous_friction_Nm_s_rad": 0.001
+    },
+    "left_hand_thumb_joint0": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.25,
+      "velocity_limit_rad_s": 0.5,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": -1.05,
+      "upper_rad": 0.49,
+      "source_lower_rad": -1.05,
+      "source_upper_rad": 0.49,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_base_link",
+      "child": "left_hand_thumb_link0",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.06495369592343447,
+      "sdk_reference": {
+        "channel": 5,
+        "range_encoder_raw": [
+          247,
+          255
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_thumb_joint1": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.25,
+      "velocity_limit_rad_s": 0.4,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.0,
+      "upper_rad": 1.45,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.45,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_thumb_link0",
+      "child": "left_hand_thumb_link1",
+      "axis_child": "0 0 1",
+      "mimic": null,
+      "home_rad": 1.3195533464760274,
+      "sdk_reference": {
+        "channel": 10,
+        "range_encoder_raw": [
+          235,
+          242
+        ],
+        "deadband_encoder_raw": 3,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_thumb_joint2": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.4,
+      "velocity_limit_rad_s": 1.0685,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.0,
+      "upper_rad": 0.84,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 0.84,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_thumb_link1",
+      "child": "left_hand_thumb_link2",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.5237822931236746,
+      "sdk_reference": {
+        "channel": 0,
+        "range_encoder_raw": [
+          50,
+          250
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_thumb_joint3": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.3,
+      "velocity_limit_rad_s": 1.6148,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.04094594594594594,
+      "upper_rad": 1.2481531531531531,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.32,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_thumb_link2",
+      "child": "left_hand_thumb_link3",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": 0.1980834940360186,
+      "sdk_reference": {
+        "channel": 15,
+        "range_encoder_raw": [
+          75,
+          250
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_thumb_joint4": {
+      "role": "passive",
+      "effort_limit_nm": 0.0,
+      "velocity_limit_rad_s": 1.7924280000000001,
+      "urdf_viscous_nm_s_rad": 0.001,
+      "urdf_coulomb_nm": 0.0005,
+      "stiffness_nm_rad": 0.0,
+      "drive_damping_nm_s_rad": 0.0,
+      "armature_kg_m2": 5e-05,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "mimic": {
+        "joint": "left_hand_thumb_joint3",
+        "multiplier": "1.11",
+        "offset": "-0.04545"
+      },
+      "lower_rad": 0.0,
+      "upper_rad": 1.34,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.34,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_thumb_link3",
+      "child": "left_hand_thumb_link4",
+      "axis_child": "1 0 0",
+      "home_rad": 0.17442267837998068,
+      "base_armature_kg_m2": 0.0,
+      "static_friction_Nm": 0.000575,
+      "dynamic_friction_Nm": 0.0005,
+      "viscous_friction_Nm_s_rad": 0.001
+    },
+    "left_hand_index_joint0": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.15,
+      "velocity_limit_rad_s": 0.2,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 4.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": -0.26,
+      "upper_rad": 0.26,
+      "source_lower_rad": -0.26,
+      "source_upper_rad": 0.26,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_base_link",
+      "child": "left_hand_index_link0",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": -0.05562942439882358,
+      "sdk_reference": {
+        "channel": 6,
+        "range_encoder_raw": [
+          185,
+          200
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_index_joint1": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.6,
+      "velocity_limit_rad_s": 3.1523,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.0,
+      "upper_rad": 1.66,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.66,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_index_link0",
+      "child": "left_hand_index_link1",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.8956547238043342,
+      "sdk_reference": {
+        "channel": 1,
+        "range_encoder_raw": [
+          15,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_index_joint2": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.35,
+      "velocity_limit_rad_s": 2.4061,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.04835106382978723,
+      "upper_rad": 1.36,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.36,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_index_link1",
+      "child": "left_hand_index_link2",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.3872127834262422,
+      "sdk_reference": {
+        "channel": 16,
+        "range_encoder_raw": [
+          5,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_index_joint3": {
+      "role": "passive",
+      "effort_limit_nm": 0.0,
+      "velocity_limit_rad_s": 2.2617339999999997,
+      "urdf_viscous_nm_s_rad": 0.001,
+      "urdf_coulomb_nm": 0.0005,
+      "stiffness_nm_rad": 0.0,
+      "drive_damping_nm_s_rad": 0.0,
+      "armature_kg_m2": 5e-05,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "mimic": {
+        "joint": "left_hand_index_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      },
+      "lower_rad": 0.0,
+      "upper_rad": 1.48,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.48,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_index_link2",
+      "child": "left_hand_index_link3",
+      "axis_child": "0 1 0",
+      "home_rad": 0.3185300164206677,
+      "base_armature_kg_m2": 0.0,
+      "static_friction_Nm": 0.000575,
+      "dynamic_friction_Nm": 0.0005,
+      "viscous_friction_Nm_s_rad": 0.001
+    },
+    "left_hand_middle_joint0": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.15,
+      "velocity_limit_rad_s": 0.2,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 4.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": -0.26,
+      "upper_rad": 0.26,
+      "source_lower_rad": -0.26,
+      "source_upper_rad": 0.26,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_base_link",
+      "child": "left_hand_middle_link0",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": -0.05562942439882358,
+      "sdk_reference": {
+        "channel": 7,
+        "range_encoder_raw": [
+          140,
+          156
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_middle_joint1": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.6,
+      "velocity_limit_rad_s": 3.1158,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.0,
+      "upper_rad": 1.66,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.66,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_middle_link0",
+      "child": "left_hand_middle_link1",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.8956547238043342,
+      "sdk_reference": {
+        "channel": 2,
+        "range_encoder_raw": [
+          5,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_middle_joint2": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.35,
+      "velocity_limit_rad_s": 2.3382,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.04835106382978723,
+      "upper_rad": 1.36,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.36,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_middle_link1",
+      "child": "left_hand_middle_link2",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.3872127834262422,
+      "sdk_reference": {
+        "channel": 17,
+        "range_encoder_raw": [
+          5,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_middle_joint3": {
+      "role": "passive",
+      "effort_limit_nm": 0.0,
+      "velocity_limit_rad_s": 2.197908,
+      "urdf_viscous_nm_s_rad": 0.001,
+      "urdf_coulomb_nm": 0.0005,
+      "stiffness_nm_rad": 0.0,
+      "drive_damping_nm_s_rad": 0.0,
+      "armature_kg_m2": 5e-05,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "mimic": {
+        "joint": "left_hand_middle_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      },
+      "lower_rad": 0.0,
+      "upper_rad": 1.48,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.48,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_middle_link2",
+      "child": "left_hand_middle_link3",
+      "axis_child": "0 1 0",
+      "home_rad": 0.3185300164206677,
+      "base_armature_kg_m2": 0.0,
+      "static_friction_Nm": 0.000575,
+      "dynamic_friction_Nm": 0.0005,
+      "viscous_friction_Nm_s_rad": 0.001
+    },
+    "left_hand_ring_joint0": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.15,
+      "velocity_limit_rad_s": 0.2,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 4.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": -0.26,
+      "upper_rad": 0.26,
+      "source_lower_rad": -0.26,
+      "source_upper_rad": 0.26,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_base_link",
+      "child": "left_hand_ring_link0",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": -0.05562942439882358,
+      "sdk_reference": {
+        "channel": 8,
+        "range_encoder_raw": [
+          97,
+          113
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_ring_joint1": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.6,
+      "velocity_limit_rad_s": 3.0806,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.0,
+      "upper_rad": 1.66,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.66,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_ring_link0",
+      "child": "left_hand_ring_link1",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.8956547238043342,
+      "sdk_reference": {
+        "channel": 3,
+        "range_encoder_raw": [
+          5,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_ring_joint2": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.35,
+      "velocity_limit_rad_s": 2.5159,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.04835106382978723,
+      "upper_rad": 1.36,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.36,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_ring_link1",
+      "child": "left_hand_ring_link2",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.3872127834262422,
+      "sdk_reference": {
+        "channel": 18,
+        "range_encoder_raw": [
+          10,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_ring_joint3": {
+      "role": "passive",
+      "effort_limit_nm": 0.0,
+      "velocity_limit_rad_s": 2.3649459999999998,
+      "urdf_viscous_nm_s_rad": 0.001,
+      "urdf_coulomb_nm": 0.0005,
+      "stiffness_nm_rad": 0.0,
+      "drive_damping_nm_s_rad": 0.0,
+      "armature_kg_m2": 5e-05,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "mimic": {
+        "joint": "left_hand_ring_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      },
+      "lower_rad": 0.0,
+      "upper_rad": 1.48,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.48,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_ring_link2",
+      "child": "left_hand_ring_link3",
+      "axis_child": "0 1 0",
+      "home_rad": 0.3185300164206677,
+      "base_armature_kg_m2": 0.0,
+      "static_friction_Nm": 0.000575,
+      "dynamic_friction_Nm": 0.0005,
+      "viscous_friction_Nm_s_rad": 0.001
+    },
+    "left_hand_little_joint0": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.15,
+      "velocity_limit_rad_s": 0.2,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 4.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": -0.26,
+      "upper_rad": 0.26,
+      "source_lower_rad": -0.26,
+      "source_upper_rad": 0.26,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_base_link",
+      "child": "left_hand_little_link0",
+      "axis_child": "1 0 0",
+      "mimic": null,
+      "home_rad": -0.05562942439882358,
+      "sdk_reference": {
+        "channel": 9,
+        "range_encoder_raw": [
+          42,
+          50
+        ],
+        "deadband_encoder_raw": 2,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_little_joint1": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.6,
+      "velocity_limit_rad_s": 3.0013,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.0,
+      "upper_rad": 1.66,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.66,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_little_link0",
+      "child": "left_hand_little_link1",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.8956547238043342,
+      "sdk_reference": {
+        "channel": 4,
+        "range_encoder_raw": [
+          15,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_little_joint2": {
+      "role": "hand_active",
+      "effort_limit_nm": 0.35,
+      "velocity_limit_rad_s": 2.4225,
+      "urdf_viscous_nm_s_rad": 0.005,
+      "urdf_coulomb_nm": 0.003,
+      "stiffness_nm_rad": 6.0,
+      "drive_damping_nm_s_rad": 0.12,
+      "armature_kg_m2": 0.0002,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "lower_rad": 0.04835106382978723,
+      "upper_rad": 1.36,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.36,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_little_link1",
+      "child": "left_hand_little_link2",
+      "axis_child": "0 1 0",
+      "mimic": null,
+      "home_rad": 0.3872127834262422,
+      "sdk_reference": {
+        "channel": 19,
+        "range_encoder_raw": [
+          5,
+          250
+        ],
+        "deadband_encoder_raw": 1,
+        "speed_source": "left G20 firmware 1.0.10",
+        "command_interface": "SI drive; raw encoder deadband retained as source evidence"
+      },
+      "static_friction_Nm": 0.00345,
+      "dynamic_friction_Nm": 0.003,
+      "viscous_friction_Nm_s_rad": 0.005
+    },
+    "left_hand_little_joint3": {
+      "role": "passive",
+      "effort_limit_nm": 0.0,
+      "velocity_limit_rad_s": 2.27715,
+      "urdf_viscous_nm_s_rad": 0.001,
+      "urdf_coulomb_nm": 0.0005,
+      "stiffness_nm_rad": 0.0,
+      "drive_damping_nm_s_rad": 0.0,
+      "armature_kg_m2": 5e-05,
+      "physx_joint_friction_coefficient": 0.0,
+      "source": "engineering prior; limits are operating ceilings, not rated hardware maxima",
+      "mimic": {
+        "joint": "left_hand_little_joint2",
+        "multiplier": "0.94",
+        "offset": "-0.04545"
+      },
+      "lower_rad": 0.0,
+      "upper_rad": 1.48,
+      "source_lower_rad": 0.0,
+      "source_upper_rad": 1.48,
+      "source_effort_nm": 100.0,
+      "parent": "left_hand_little_link2",
+      "child": "left_hand_little_link3",
+      "axis_child": "0 1 0",
+      "home_rad": 0.3185300164206677,
+      "base_armature_kg_m2": 0.0,
+      "static_friction_Nm": 0.000575,
+      "dynamic_friction_Nm": 0.0005,
+      "viscous_friction_Nm_s_rad": 0.001
+    }
+  },
+  "physical_parts": {
+    "base_link": {
+      "old_kg": 10.8067081992573,
+      "mass_kg": 56.454353985474725,
+      "owner": "base_link",
+      "com_m": [
+        0.00039230250205984685,
+        2.759004450801917e-06,
+        -0.8858421095970823
+      ],
+      "tensor": [
+        [
+          6.747412805841384,
+          3.534640016535784e-08,
+          0.0017748718998955727
+        ],
+        [
+          3.534640016535784e-08,
+          6.750705605702507,
+          -6.171711096125569e-05
+        ],
+        [
+          0.0017748718998955727,
+          -6.171711096125569e-05,
+          1.840229209691329
+        ]
+      ],
+      "evidence": "Unweighed 70 kg system estimate; see mass_model.json"
+    },
+    "L1_Link": {
+      "old_kg": 1.3997199601261,
+      "mass_kg": 1.3997199601261,
+      "owner": "L1_Link",
+      "com_m": [
+        0.00235600060651345,
+        0.0538143182293528,
+        0.00010452198160641
+      ],
+      "tensor": [
+        [
+          0.00114445383866051,
+          -2.33503672142218e-06,
+          -9.94413789148138e-09
+        ],
+        [
+          -2.33503672142218e-06,
+          0.000654874787984474,
+          1.05907637546798e-06
+        ],
+        [
+          -9.94413789148138e-09,
+          1.05907637546798e-06,
+          0.000691494366096022
+        ]
+      ]
+    },
+    "L2_Link": {
+      "old_kg": 1.14210487960353,
+      "mass_kg": 1.14210487960353,
+      "owner": "L2_Link",
+      "com_m": [
+        0.001618419731441,
+        8.17586538826021e-06,
+        -0.0795739675465699
+      ],
+      "tensor": [
+        [
+          0.000999259952314694,
+          4.38390447469883e-06,
+          -1.34113970553355e-06
+        ],
+        [
+          4.38390447469883e-06,
+          0.000929597687983869,
+          2.7922699166407e-07
+        ],
+        [
+          -1.34113970553355e-06,
+          2.7922699166407e-07,
+          0.000490873838603504
+        ]
+      ]
+    },
+    "L3_Link": {
+      "old_kg": 1.2798435287888,
+      "mass_kg": 1.2798435287888,
+      "owner": "L3_Link",
+      "com_m": [
+        0.000181280975708543,
+        0.0012493056236523,
+        -0.128548942292033
+      ],
+      "tensor": [
+        [
+          0.00158095142201815,
+          7.74063763820645e-07,
+          -8.68119829913453e-07
+        ],
+        [
+          7.74063763820645e-07,
+          0.00163152743924312,
+          -2.41539579836192e-06
+        ],
+        [
+          -8.68119829913453e-07,
+          -2.41539579836192e-06,
+          0.000344148864762278
+        ]
+      ]
+    },
+    "L4_Link": {
+      "old_kg": 0.935504485205333,
+      "mass_kg": 0.935504485205333,
+      "owner": "L4_Link",
+      "com_m": [
+        -3.38229166406629e-06,
+        0.00077842370454409,
+        -0.08460011635447
+      ],
+      "tensor": [
+        [
+          0.000508246005403967,
+          -4.123494432482e-06,
+          -1.601236457745e-07
+        ],
+        [
+          -4.123494432482e-06,
+          0.000524130562919452,
+          -3.45757221458974e-07
+        ],
+        [
+          -1.601236457745e-07,
+          -3.45757221458974e-07,
+          0.000333983371716017
+        ]
+      ]
+    },
+    "L5_Link": {
+      "old_kg": 0.298012293033296,
+      "mass_kg": 0.298012293033296,
+      "owner": "L5_Link",
+      "com_m": [
+        -7.8967109106414e-05,
+        0.00127705818106172,
+        -0.0361222642165061
+      ],
+      "tensor": [
+        [
+          0.000356324975203863,
+          8.49346343481351e-07,
+          -1.06208641170066e-06
+        ],
+        [
+          8.49346343481351e-07,
+          0.000385006059216245,
+          2.16302454958746e-06
+        ],
+        [
+          -1.06208641170066e-06,
+          2.16302454958746e-06,
+          0.000101746640600842
+        ]
+      ]
+    },
+    "L6_Link": {
+      "old_kg": 0.344326210144814,
+      "mass_kg": 0.344326210144814,
+      "owner": "L6_Link",
+      "com_m": [
+        0.00423270788750624,
+        -0.00438646585481159,
+        -0.0324823655341541
+      ],
+      "tensor": [
+        [
+          0.000194396852170226,
+          1.34053122918212e-06,
+          9.47054882668167e-06
+        ],
+        [
+          1.34053122918212e-06,
+          0.000233882186601331,
+          2.86885239016126e-07
+        ],
+        [
+          9.47054882668167e-06,
+          2.86885239016126e-07,
+          0.000101458599044909
+        ]
+      ]
+    },
+    "L7_Link": {
+      "old_kg": 0.143310943627726,
+      "mass_kg": 0.143310943627726,
+      "owner": "L7_Link",
+      "com_m": [
+        -0.00330667550396703,
+        2.7195733834362e-07,
+        -0.0202430179985484
+      ],
+      "tensor": [
+        [
+          6.98168229201036e-05,
+          2.70503363331007e-07,
+          -3.17975733412514e-08
+        ],
+        [
+          2.70503363331007e-07,
+          5.48675476764208e-05,
+          1.01362000675163e-12
+        ],
+        [
+          -3.17975733412514e-08,
+          1.01362000675163e-12,
+          4.4020607930097e-05
+        ]
+      ]
+    },
+    "L8_Link": {
+      "old_kg": 0.03,
+      "mass_kg": 0.03,
+      "owner": "L7_Link",
+      "com_m": [
+        1.08546552465473e-10,
+        -1.13853898531247e-09,
+        0.000500000000024592
+      ],
+      "tensor": [
+        [
+          4.211875e-06,
+          4.12444590244e-19,
+          -3.87314980256e-12
+        ],
+        [
+          4.12444590244e-19,
+          4.211875e-06,
+          -4.47982094751e-13
+        ],
+        [
+          -3.87314980256e-12,
+          -4.47982094751e-13,
+          8.41875e-06
+        ]
+      ]
+    },
+    "R1_Link": {
+      "old_kg": 1.39972022686362,
+      "mass_kg": 1.39972022686362,
+      "owner": "R1_Link",
+      "com_m": [
+        -0.00238919607727967,
+        -0.0538157456440336,
+        0.00010452196048521
+      ],
+      "tensor": [
+        [
+          0.00114445390268402,
+          -2.33503672059843e-06,
+          9.94413679130844e-09
+        ],
+        [
+          -2.33503672059843e-06,
+          0.000654874566780468,
+          -1.0590763545097e-06
+        ],
+        [
+          9.94413679130844e-09,
+          -1.0590763545097e-06,
+          0.000691494652521253
+        ]
+      ]
+    },
+    "R2_Link": {
+      "old_kg": 1.14210467744301,
+      "mass_kg": 1.14210467744301,
+      "owner": "R2_Link",
+      "com_m": [
+        -0.00161840435618426,
+        -8.19852199768212e-06,
+        -0.0795740266968583
+      ],
+      "tensor": [
+        [
+          0.00099926032712546,
+          4.38390428673455e-06,
+          1.34112399215467e-06
+        ],
+        [
+          4.38390428673455e-06,
+          0.000929597930299551,
+          -2.7915125849712e-07
+        ],
+        [
+          1.34112399215467e-06,
+          -2.7915125849712e-07,
+          0.000490873969400915
+        ]
+      ]
+    },
+    "R3_Link": {
+      "old_kg": 1.27984352653686,
+      "mass_kg": 1.27984352653686,
+      "owner": "R3_Link",
+      "com_m": [
+        -0.000181281046893987,
+        -0.00124930020984915,
+        -0.128548942421424
+      ],
+      "tensor": [
+        [
+          0.00158095142360156,
+          7.74064683830126e-07,
+          8.68119825601561e-07
+        ],
+        [
+          7.74064683830126e-07,
+          0.00163152744277086,
+          2.41539423740222e-06
+        ],
+        [
+          8.68119825601561e-07,
+          2.41539423740222e-06,
+          0.000344148863355523
+        ]
+      ]
+    },
+    "R4_Link": {
+      "old_kg": 0.935504488206621,
+      "mass_kg": 0.935504488206621,
+      "owner": "R4_Link",
+      "com_m": [
+        4.42383386005531e-06,
+        -0.000778418113624724,
+        -0.0846001182728231
+      ],
+      "tensor": [
+        [
+          0.00050824600575807,
+          -4.12349458829714e-06,
+          1.60122816329668e-07
+        ],
+        [
+          -4.12349458829714e-06,
+          0.000524130564978714,
+          3.4575721962879e-07
+        ],
+        [
+          1.60122816329668e-07,
+          3.4575721962879e-07,
+          0.000333983373234424
+        ]
+      ]
+    },
+    "R5_Link": {
+      "old_kg": 0.298013716041534,
+      "mass_kg": 0.298013716041534,
+      "owner": "R5_Link",
+      "com_m": [
+        7.89161129038714e-05,
+        -0.00127720103461224,
+        -0.0361226257678754
+      ],
+      "tensor": [
+        [
+          0.000356325710016729,
+          8.49345579615723e-07,
+          1.06208408022809e-06
+        ],
+        [
+          8.49345579615723e-07,
+          0.000385006832605378,
+          -2.16308499009301e-06
+        ],
+        [
+          1.06208408022809e-06,
+          -2.16308499009301e-06,
+          0.000101746689163179
+        ]
+      ]
+    },
+    "R6_Link": {
+      "old_kg": 0.344326135276304,
+      "mass_kg": 0.344326135276304,
+      "owner": "R6_Link",
+      "com_m": [
+        -0.00423362800835291,
+        0.00438647668797748,
+        -0.0324823687491156
+      ],
+      "tensor": [
+        [
+          0.000194396918256628,
+          1.34060453386023e-06,
+          -9.47065531650411e-06
+        ],
+        [
+          1.34060453386023e-06,
+          0.000233882313857475,
+          -2.86903332334497e-07
+        ],
+        [
+          -9.47065531650411e-06,
+          -2.86903332334497e-07,
+          0.00010145861997438
+        ]
+      ]
+    },
+    "R7_Link": {
+      "old_kg": 0.143310943627727,
+      "mass_kg": 0.143310943627727,
+      "owner": "R7_Link",
+      "com_m": [
+        0.00330667550394679,
+        -1.18809317478652e-06,
+        -0.0202430179967651
+      ],
+      "tensor": [
+        [
+          6.98168229201036e-05,
+          2.70503363330993e-07,
+          3.17975733407385e-08
+        ],
+        [
+          2.70503363330993e-07,
+          5.48675476764227e-05,
+          -1.01361997649667e-12
+        ],
+        [
+          3.17975733407385e-08,
+          -1.01361997649667e-12,
+          4.4020607930099e-05
+        ]
+      ]
+    },
+    "R8_Link": {
+      "old_kg": 0.03,
+      "mass_kg": 0.03,
+      "owner": "R7_Link",
+      "com_m": [
+        -1.03808180585258e-10,
+        5.33808552916071e-11,
+        0.000499999999999834
+      ],
+      "tensor": [
+        [
+          4.211875e-06,
+          4.12444160417e-19,
+          3.87314985227e-12
+        ],
+        [
+          4.12444160417e-19,
+          4.211875e-06,
+          4.47982095234e-13
+        ],
+        [
+          3.87314985227e-12,
+          4.47982095234e-13,
+          8.41875e-06
+        ]
+      ]
+    },
+    "right_hand_base_link": {
+      "old_kg": 0.55,
+      "mass_kg": 0.66,
+      "owner": "right_hand_base_link",
+      "com_m": [
+        -0.0127852022516513,
+        -0.00212998519270446,
+        0.0863282588039704
+      ],
+      "tensor": [
+        [
+          0.001851123724884,
+          -7.81329390624e-06,
+          0.00016876413843239997
+        ],
+        [
+          -7.81329390624e-06,
+          0.001354019627664,
+          -4.653472495596001e-06
+        ],
+        [
+          0.00016876413843239997,
+          -4.653472495596001e-06,
+          0.000709867145412
+        ]
+      ]
+    },
+    "right_hand_thumb_link0": {
+      "old_kg": 0.028,
+      "mass_kg": 0.0364,
+      "owner": "right_hand_thumb_link0",
+      "com_m": [
+        0.0161038298946624,
+        0.00352514373565277,
+        -0.00248013283577719
+      ],
+      "tensor": [
+        [
+          1.3000382716100001e-05,
+          3.2345390949560003e-07,
+          -3.838946582146e-07
+        ],
+        [
+          3.2345390949560003e-07,
+          7.934260821513e-06,
+          1.1421262552167001e-06
+        ],
+        [
+          -3.838946582146e-07,
+          1.1421262552167001e-06,
+          6.25428146746e-06
+        ]
+      ]
+    },
+    "right_hand_thumb_link1": {
+      "old_kg": 0.02,
+      "mass_kg": 0.026,
+      "owner": "right_hand_thumb_link1",
+      "com_m": [
+        0.000856701469321857,
+        0.00946477311999894,
+        0.0114156470010393
+      ],
+      "tensor": [
+        [
+          4.112284831212999e-06,
+          -4.3635769705319995e-07,
+          -2.7222463549449997e-07
+        ],
+        [
+          -4.3635769705319995e-07,
+          2.0409182200029996e-06,
+          -6.450357577910999e-07
+        ],
+        [
+          -2.7222463549449997e-07,
+          -6.450357577910999e-07,
+          3.036602387637e-06
+        ]
+      ]
+    },
+    "right_hand_thumb_link2": {
+      "old_kg": 0.034,
+      "mass_kg": 0.0442,
+      "owner": "right_hand_thumb_link2",
+      "com_m": [
+        -0.0106878010457298,
+        0.0269837379180417,
+        0.000327955695968538
+      ],
+      "tensor": [
+        [
+          1.78952349355e-05,
+          3.997050673031e-09,
+          5.435137801249e-08
+        ],
+        [
+          3.997050673031e-09,
+          4.605514230798e-06,
+          1.1681156422195e-06
+        ],
+        [
+          5.435137801249e-08,
+          1.1681156422195e-06,
+          1.498545568585e-05
+        ]
+      ]
+    },
+    "right_hand_thumb_link3": {
+      "old_kg": 0.02,
+      "mass_kg": 0.026,
+      "owner": "right_hand_thumb_link3",
+      "com_m": [
+        -0.00967480044776162,
+        0.0128718586711236,
+        -0.000963407059747318
+      ],
+      "tensor": [
+        [
+          3.1286166898739994e-06,
+          -2.6356838607189993e-08,
+          -6.758233928562998e-09
+        ],
+        [
+          -2.6356838607189993e-08,
+          1.2568592920688997e-06,
+          -4.3149342291509997e-07
+        ],
+        [
+          -6.758233928562998e-09,
+          -4.3149342291509997e-07,
+          2.3089270088429996e-06
+        ]
+      ]
+    },
+    "right_hand_thumb_link4": {
+      "old_kg": 0.018,
+      "mass_kg": 0.023399999999999997,
+      "owner": "right_hand_thumb_link4",
+      "com_m": [
+        -0.00797759287268471,
+        0.0120956330468776,
+        -0.000394493754244635
+      ],
+      "tensor": [
+        [
+          1.442414258129e-06,
+          3.174145950066e-09,
+          -1.0016089531266001e-09
+        ],
+        [
+          3.174145950066e-09,
+          1.0279823370752e-06,
+          3.846278591519e-07
+        ],
+        [
+          -1.0016089531266001e-09,
+          3.846278591519e-07,
+          1.48691432214e-06
+        ]
+      ]
+    },
+    "right_hand_thumb_link5": {
+      "old_kg": 0.01,
+      "mass_kg": 0.0,
+      "owner": "right_hand_thumb_link4",
+      "com_m": [
+        -0.00099996406000857,
+        8.47813016183196e-06,
+        -4.20496970576778e-15
+      ],
+      "tensor": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "right_hand_index_link0": {
+      "old_kg": 0.012,
+      "mass_kg": 0.016457142857142858,
+      "owner": "right_hand_index_link0",
+      "com_m": [
+        0.01119545448323,
+        -2.49545246543137e-06,
+        0.00228191059901953
+      ],
+      "tensor": [
+        [
+          6.710957553504e-07,
+          1.1594948057513142e-10,
+          -9.056755036841142e-08
+        ],
+        [
+          1.1594948057513142e-10,
+          4.7314192466605716e-07,
+          -2.911979106665143e-10
+        ],
+        [
+          -9.056755036841142e-08,
+          -2.911979106665143e-10,
+          7.721244740557714e-07
+        ]
+      ]
+    },
+    "right_hand_index_link1": {
+      "old_kg": 0.024,
+      "mass_kg": 0.032914285714285715,
+      "owner": "right_hand_index_link1",
+      "com_m": [
+        -0.00105239665196925,
+        0.00471408033085759,
+        0.0231603281397831
+      ],
+      "tensor": [
+        [
+          5.104335790587429e-06,
+          -6.377397301275429e-11,
+          1.3271763940649143e-07
+        ],
+        [
+          -6.377397301275429e-11,
+          5.178694566624e-06,
+          -1.1648655522048e-09
+        ],
+        [
+          1.3271763940649143e-07,
+          -1.1648655522048e-09,
+          9.98125806415543e-07
+        ]
+      ]
+    },
+    "right_hand_index_link2": {
+      "old_kg": 0.018,
+      "mass_kg": 0.024685714285714283,
+      "owner": "right_hand_index_link2",
+      "com_m": [
+        -0.000202761525458138,
+        0.0037452006452898,
+        0.0168359467232476
+      ],
+      "tensor": [
+        [
+          2.4361559997805716e-06,
+          7.058588445668572e-11,
+          1.4174589766902858e-07
+        ],
+        [
+          7.058588445668572e-11,
+          1.8795378659931427e-06,
+          -1.1243102869741715e-10
+        ],
+        [
+          1.4174589766902858e-07,
+          -1.1243102869741715e-10,
+          1.0118886519661713e-06
+        ]
+      ]
+    },
+    "right_hand_index_link3": {
+      "old_kg": 0.016,
+      "mass_kg": 0.021942857142857142,
+      "owner": "right_hand_index_link3",
+      "com_m": [
+        -0.00922986560355689,
+        0.00504641978922789,
+        0.01038005922224
+      ],
+      "tensor": [
+        [
+          1.3707393674249143e-06,
+          1.3674665347721142e-10,
+          5.041092293472001e-07
+        ],
+        [
+          1.3674665347721142e-10,
+          1.4927920680000002e-06,
+          -3.794073164571429e-10
+        ],
+        [
+          5.041092293472001e-07,
+          -3.794073164571429e-10,
+          8.603768897842286e-07
+        ]
+      ]
+    },
+    "right_hand_index_link4": {
+      "old_kg": 0.01,
+      "mass_kg": 0.0,
+      "owner": "right_hand_index_link3",
+      "com_m": [
+        -1.86380633149241e-11,
+        -0.00100000002734269,
+        -2.95946600559205e-12
+      ],
+      "tensor": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      ]
+    },
+    "right_hand_middle_link0": {
+      "old_kg": 0.012,
+      "mass_kg": 0.016457142857142858,
+      "owner": "right_hand_middle_link0",
+      "com_m": [
+        0.0111954544832301,
+        -4.39666709647207e-07,
+        0.00228191192115146
+      ],
+      "tensor": [
+        [
+          6.710957553504e-07,
+          3.435667158528e-11,
+          -9.056761807419429e-08
+        ],
+        [
+          3.435667158528e-11,
+          4.7314164264685713e-07,
+          -2.1842663820754283e-11
+        ],
+        [
+          -9.056761807419429e-08,
+          -2.1842663820754283e-11,
+          7.721247560763428e-07
+        ]
+      ]
+    },
+    "right_hand_middle_link1": {
+      "old_kg": 0.024,
+      "mass_kg": 0.032914285714285715,
+      "owner": "right_hand_middle_link1",
+      "com_m": [
+        -0.00105236331065115,
+        0.00471408033272567,
+        0.0231603296543958
+      ],
+      "tensor": [
+        [
+          5.104336171968e-06,
+          -6.377564419981714e-11,
+          1.3271172539149713e-07
+        ],
+        [
+          -6.377564419981714e-11,
+          5.178694504745143e-06,
+          -1.1648657973490287e-09
+        ],
+        [
+          1.3271172539149713e-07,
+          -1.1648657973490287e-09,
+          9.981253631506285e-07
+        ]
+      ]
+    },
+    "right_hand_middle_link2": {
+      "old_kg": 0.018,
+      "mass_kg": 0.024685714285714283,
+      "owner": "right_hand_middle_link2",
+      "com_m": [
+        -0.000202737288641956,
+        0.00374520064615379,
+        0.0168359470149295
+      ],
+      "tensor": [
+        [
+          2.436156413033143e-06,
+          7.058573040288e-11,
+          1.4174384853120002e-07
+        ],
+        [
+          7.058573040288e-11,
+          1.8795378710811428e-06,
+          -1.1243116803840001e-10
+        ],
+        [
+          1.4174384853120002e-07,
+          -1.1243116803840001e-10,
+          1.0118882437961142e-06
+        ]
+      ]
+    },
+    "right_hand_middle_link3": {
+      "old_kg": 0.016,
+      "mass_kg": 0.021942857142857142,
+      "owner": "right_hand_middle_link3",
+      "com_m": [
+        -0.00922986560355694,
+        0.00504641978922791,
+        0.0103800592222401
+      ],
+      "tensor": [
+        [
+          1.3707393674262859e-06,
+          1.3674665348118858e-10,
+          5.041092293472001e-07
+        ],
+        [
+          1.3674665348118858e-10,
+          1.4927920680000002e-06,
+          -3.79407316464e-10
+        ],
+        [
+          5.041092293472001e-07,
+          -3.79407316464e-10,
+          8.603768897842286e-07
+        ]
+      ]
+    },
+    "right_hand_middle_link4": {
+      "old_kg": 0.01,
+      "mass_kg": 0.0,
+      "owner": "right_hand_middle_link3",
+      "com_m": [
+        -1.8638070253818e-11,
+        -0.00100000002734258,
+        -4.79522921370545e-10
+      ],
+      "tensor": [
+        [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          0.0
+        ]
+      ]
+    },
+    "right_hand_ring_link0": {
+      "old_kg": 0.012,
+      "mass_kg": 0.016457142857142858,
+      "owner": "right_hand_ring_link0",
+      "com_m": [
+        0.0111954544832297,
+        -4.39666710074058e-07,
+        0.00228191192115088
+      ],
+      "tensor": [
+        [
+          6.710957553504e-07,
+          3.435667161270857e-11,
+          -9.056761807419429e-08
+        ],
+        [
+          3.435667161270857e-11,
+          4.7314164264685713e-07,
+          -2.184266377577143e-11
+        ],
+        [
+          -9.056761807419429e-08,
+          -2.184266377577143e-11,
+          7.721247560763428e-07
+        ]
+      ]
+    },
+    "right_hand_ring_link1": {
+      "old_kg": 0.024,
+      "mass_kg": 0.032914285714285715,
+      "owner": "right_hand_ring_link1",
+      "com_m": [
+        -0.0010523966519671,
+        0.00471408033085737,
+        0.0231603281397865
+      ],
+      "tensor": [
+        [
+          5.1043357905462854e-06,
+          -6.377398196338286e-11,
+          1.3271763468521144e-07
+        ],
+        [
+          -6.377398196338286e-11,
+          5.178694571424e-06,
+          -1.1648655518633142e-09
+        ],
+        [
+          1.3271763468521144e-07,
+          -1.1648655518633142e-09,
+          9.981258112566857e-07
+        ]
+      ]
+    },
+    "right_hand_ring_link2": {
+      "old_kg": 0.018,
+      "mass_kg": 0.024685714285714283,
+      "owner": "right_hand_ring_link2",
+      "com_m": [
+        -0.000202761525458488,
+        0.00374520064529259,
+        0.0168359467232387
+      ],
+      "tensor": [
+        [
+          2.4361560103268573e-06,
+          7.058588553462858e-11,
+          1.4174589838765715e-07
+        ],
+        [
+          7.058588553462858e-11,
+          1.8795378765257143e-06,
+          -1.1243102121394287e-10
+        ],
+        [
+          1.4174589838765715e-07,
+          -1.1243102121394287e-10,
+          1.0118886519497143e-06
+        ]
+      ]
+    },
+    "right_hand_ring_link3": {
+      "old_kg": 0.016,
+      "mass_kg": 0.021942857142857142,
+      "owner": "right_hand_ring_link3",
+      "com_m": [
+        -0.00922985066054392,
+        0.00504641978927279,
+        0.0103800725094067
+      ],
+      "tensor": [
+        [
+          1.3707408188461714e-06,
+          1.367461094742857e-10,
+          5.041084946345143e-07
+        ],
+        [
+          1.367461094742857e-10,
+          1.4927920680000002e-06,
+          -3.794075160603429e-10
+        ],
+        [
+          5.041084946345143e-07,
+          -3.794075160603429e-10,
+          8.603754383684572e-07
+        ]
+      ]
+    },
+    "right_hand_ring_link4": {
+      "old_kg": 0.01,
+      "mass_kg": 0.0,
+      "owner": "right_hand_ring_link3",
+      "com_m": [
+        -1.86380494371363e-11,
+        -0.0010000000273427,
+        -2.95946600559205e-12
+      ],
+      "tensor": [
+        [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      ]
+    },
+    "right_hand_little_link0": {
+      "old_kg": 0.012,
+      "mass_kg": 0.016457142857142858,
+      "owner": "right_hand_little_link0",
+      "com_m": [
+        0.01119545448323,
+        -2.49545246554239e-06,
+        0.00228191059901939
+      ],
+      "tensor": [
+        [
+          6.710957553504e-07,
+          1.1594948057951999e-10,
+          -9.056755036841142e-08
+        ],
+        [
+          1.1594948057951999e-10,
+          4.7314192466605716e-07,
+          -2.9119791067885713e-10
+        ],
+        [
+          -9.056755036841142e-08,
+          -2.9119791067885713e-10,
+          7.721244740557714e-07
+        ]
+      ]
+    },
+    "right_hand_little_link1": {
+      "old_kg": 0.024,
+      "mass_kg": 0.032914285714285715,
+      "owner": "right_hand_little_link1",
+      "com_m": [
+        -0.00105236331065163,
+        0.00471408033272601,
+        0.0231603296543959
+      ],
+      "tensor": [
+        [
+          5.104336171707428e-06,
+          -6.377564443186286e-11,
+          1.3271173228292572e-07
+        ],
+        [
+          -6.377564443186286e-11,
+          5.178694547122286e-06,
+          -1.1648657970843429e-09
+        ],
+        [
+          1.3271173228292572e-07,
+          -1.1648657970843429e-09,
+          9.981254057952e-07
+        ]
+      ]
+    },
+    "right_hand_little_link2": {
+      "old_kg": 0.018,
+      "mass_kg": 0.024685714285714283,
+      "owner": "right_hand_little_link2",
+      "com_m": [
+        -0.000202761525458565,
+        0.0037452006452903,
+        0.0168359467232404
+      ],
+      "tensor": [
+        [
+          2.436155984969143e-06,
+          7.058588501554286e-11,
+          1.4174589982217143e-07
+        ],
+        [
+          7.058588501554286e-11,
+          1.8795378509485715e-06,
+          -1.1243100979172571e-10
+        ],
+        [
+          1.4174589982217143e-07,
+          -1.1243100979172571e-10,
+          1.0118886517248e-06
+        ]
+      ]
+    },
+    "right_hand_little_link3": {
+      "old_kg": 0.016,
+      "mass_kg": 0.021942857142857142,
+      "owner": "right_hand_little_link3",
+      "com_m": [
+        -0.00922985066054395,
+        0.00504641978927281,
+        0.0103800725094066
+      ],
+      "tensor": [
+        [
+          1.370740818847543e-06,
+          1.3674610947277716e-10,
+          5.041084946345143e-07
+        ],
+        [
+          1.3674610947277716e-10,
+          1.4927920680000002e-06,
+          -3.794075160576e-10
+        ],
+        [
+          5.041084946345143e-07,
+          -3.794075160576e-10,
+          8.603754383712e-07
+        ]
+      ]
+    },
+    "right_hand_little_link4": {
+      "old_kg": 0.01,
+      "mass_kg": 0.0,
+      "owner": "right_hand_little_link3",
+      "com_m": [
+        -1.8638073723265e-11,
+        -0.00100000002734258,
+        -4.79522921370545e-10
+      ],
+      "tensor": [
+        [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      ]
+    },
+    "left_hand_base_link": {
+      "old_kg": 0.55,
+      "mass_kg": 0.66,
+      "owner": "left_hand_base_link",
+      "com_m": [
+        -0.0127930441628704,
+        0.0021602273711325,
+        0.0863273002317186
+      ],
+      "tensor": [
+        [
+          0.0018508641231599998,
+          7.615796109432e-06,
+          0.0001687047627768
+        ],
+        [
+          7.615796109432e-06,
+          0.001353266103456,
+          4.84070419434e-06
+        ],
+        [
+          0.0001687047627768,
+          4.84070419434e-06,
+          0.0007103402989836
+        ]
+      ]
+    },
+    "left_hand_thumb_link0": {
+      "old_kg": 0.028,
+      "mass_kg": 0.0364,
+      "owner": "left_hand_thumb_link0",
+      "com_m": [
+        0.0155790258185461,
+        -0.0035327846142178,
+        -0.00267486257157412
+      ],
+      "tensor": [
+        [
+          1.38045283636e-05,
+          -3.928411561997e-07,
+          -4.1413112708760007e-07
+        ],
+        [
+          -3.928411561997e-07,
+          8.497544726203001e-06,
+          -1.2319399223833e-06
+        ],
+        [
+          -4.1413112708760007e-07,
+          -1.2319399223833e-06,
+          6.497128141608001e-06
+        ]
+      ]
+    },
+    "left_hand_thumb_link1": {
+      "old_kg": 0.02,
+      "mass_kg": 0.026,
+      "owner": "left_hand_thumb_link1",
+      "com_m": [
+        0.000857564128510006,
+        -0.00946442687786838,
+        0.0108456836981784
+      ],
+      "tensor": [
+        [
+          4.111670764070999e-06,
+          4.3626777455039994e-07,
+          -2.721065328254e-07
+        ],
+        [
+          4.3626777455039994e-07,
+          2.040646507666e-06,
+          6.449450286330999e-07
+        ],
+        [
+          -2.721065328254e-07,
+          6.449450286330999e-07,
+          3.0361497871509996e-06
+        ]
+      ]
+    },
+    "left_hand_thumb_link2": {
+      "old_kg": 0.034,
+      "mass_kg": 0.0442,
+      "owner": "left_hand_thumb_link2",
+      "com_m": [
+        0.0106870418318758,
+        0.0269834538803911,
+        0.00033048215606199
+      ],
+      "tensor": [
+        [
+          1.789889707177e-05,
+          -4.0473629877460005e-09,
+          -5.388989839675e-08
+        ],
+        [
+          -4.0473629877460005e-09,
+          4.605259724104e-06,
+          1.1683273271345e-06
+        ],
+        [
+          -5.388989839675e-08,
+          1.1683273271345e-06,
+          1.4989343756140002e-05
+        ]
+      ]
+    },
+    "left_hand_thumb_link3": {
+      "old_kg": 0.02,
+      "mass_kg": 0.026,
+      "owner": "left_hand_thumb_link3",
+      "com_m": [
+        0.00967485658407713,
+        0.0128741665018989,
+        -0.000932984044305266
+      ],
+      "tensor": [
+        [
+          3.1286321452359995e-06,
+          2.6343680982319996e-08,
+          6.821162000106999e-09
+        ],
+        [
+          2.6343680982319996e-08,
+          1.2589115710794998e-06,
+          -4.3397379202319997e-07
+        ],
+        [
+          6.821162000106999e-09,
+          -4.3397379202319997e-07,
+          2.3068884532979996e-06
+        ]
+      ]
+    },
+    "left_hand_thumb_link4": {
+      "old_kg": 0.018,
+      "mass_kg": 0.023399999999999997,
+      "owner": "left_hand_thumb_link4",
+      "com_m": [
+        0.00797760775773447,
+        0.0120213324367316,
+        0.00139546271700011
+      ],
+      "tensor": [
+        [
+          1.442417627521e-06,
+          -3.2807770099000005e-09,
+          5.235012173183001e-10
+        ],
+        [
+          -3.2807770099000005e-09,
+          9.256683256522e-07,
+          3.008575249836e-07
+        ],
+        [
+          5.235012173183001e-10,
+          3.008575249836e-07,
+          1.5892326559589998e-06
+        ]
+      ]
+    },
+    "left_hand_thumb_link5": {
+      "old_kg": 0.01,
+      "mass_kg": 0.0,
+      "owner": "left_hand_thumb_link4",
+      "com_m": [
+        0.000999981191460296,
+        6.13324756065792e-06,
+        -2.77555756156289e-17
+      ],
+      "tensor": [
+        [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "left_hand_index_link0": {
+      "old_kg": 0.012,
+      "mass_kg": 0.016457142857142858,
+      "owner": "left_hand_index_link0",
+      "com_m": [
+        0.0111955668518647,
+        4.36805173843757e-07,
+        0.00228165749649656
+      ],
+      "tensor": [
+        [
+          6.710899455757715e-07,
+          7.557006524612571e-11,
+          -9.057541285878856e-08
+        ],
+        [
+          7.557006524612571e-11,
+          4.7318793598080003e-07,
+          -1.7055715605257142e-11
+        ],
+        [
+          -9.057541285878856e-08,
+          -1.7055715605257142e-11,
+          7.721835766957715e-07
+        ]
+      ]
+    },
+    "left_hand_index_link1": {
+      "old_kg": 0.024,
+      "mass_kg": 0.032914285714285715,
+      "owner": "left_hand_index_link1",
+      "com_m": [
+        -0.00105237534023375,
+        0.00473636467392175,
+        0.0231603662859881
+      ],
+      "tensor": [
+        [
+          5.104327350130285e-06,
+          5.019729940059429e-11,
+          1.327067128128e-07
+        ],
+        [
+          5.019729940059429e-11,
+          5.178678832484572e-06,
+          1.1235159645024e-09
+        ],
+        [
+          1.327067128128e-07,
+          1.1235159645024e-09,
+          9.98120261786057e-07
+        ]
+      ]
+    },
+    "left_hand_index_link2": {
+      "old_kg": 0.018,
+      "mass_kg": 0.024685714285714283,
+      "owner": "left_hand_index_link2",
+      "com_m": [
+        -0.000202635841371351,
+        0.0037545878248961,
+        0.0168357728740804
+      ],
+      "tensor": [
+        [
+          2.436189672370286e-06,
+          -4.4315861840365714e-11,
+          1.4175056257234287e-07
+        ],
+        [
+          -4.4315861840365714e-11,
+          1.8795488735588572e-06,
+          7.602177629129142e-11
+        ],
+        [
+          1.4175056257234287e-07,
+          7.602177629129142e-11,
+          1.0118941369645714e-06
+        ]
+      ]
+    },
+    "left_hand_index_link3": {
+      "old_kg": 0.016,
+      "mass_kg": 0.021942857142857142,
+      "owner": "left_hand_index_link3",
+      "com_m": [
+        -0.00922997284932537,
+        0.00500357237540312,
+        0.0103801305387597
+      ],
+      "tensor": [
+        [
+          1.3707541937924572e-06,
+          -1.3380390843757715e-10,
+          5.041233468822857e-07
+        ],
+        [
+          -1.3380390843757715e-10,
+          1.4927916278537145e-06,
+          3.8304185289462857e-10
+        ],
+        [
+          5.041233468822857e-07,
+          3.8304185289462857e-10,
+          8.603689744539428e-07
+        ]
+      ]
+    },
+    "left_hand_index_link4": {
+      "old_kg": 0.01,
+      "mass_kg": 0.0,
+      "owner": "left_hand_index_link3",
+      "com_m": [
+        0.0,
+        0.00099999999999989,
+        -4.76510442215528e-10
+      ],
+      "tensor": [
+        [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "left_hand_middle_link0": {
+      "old_kg": 0.012,
+      "mass_kg": 0.016457142857142858,
+      "owner": "left_hand_middle_link0",
+      "com_m": [
+        0.0111955668518647,
+        4.36805173850696e-07,
+        0.0022816574964965
+      ],
+      "tensor": [
+        [
+          6.710899455757715e-07,
+          7.557006524722285e-11,
+          -9.057541285878856e-08
+        ],
+        [
+          7.557006524722285e-11,
+          4.7318793598080003e-07,
+          -1.7055715605805715e-11
+        ],
+        [
+          -9.057541285878856e-08,
+          -1.7055715605805715e-11,
+          7.721835766957715e-07
+        ]
+      ]
+    },
+    "left_hand_middle_link1": {
+      "old_kg": 0.024,
+      "mass_kg": 0.032914285714285715,
+      "owner": "left_hand_middle_link1",
+      "com_m": [
+        -0.00105237534023371,
+        0.00473636467392218,
+        0.0231603662859878
+      ],
+      "tensor": [
+        [
+          5.104327350020572e-06,
+          5.0197306539565714e-11,
+          1.3270671026893715e-07
+        ],
+        [
+          5.0197306539565714e-11,
+          5.178678787405715e-06,
+          1.1235159645147427e-09
+        ],
+        [
+          1.3270671026893715e-07,
+          1.1235159645147427e-09,
+          9.981202168141715e-07
+        ]
+      ]
+    },
+    "left_hand_middle_link2": {
+      "old_kg": 0.018,
+      "mass_kg": 0.024685714285714283,
+      "owner": "left_hand_middle_link2",
+      "com_m": [
+        -0.000202635841371486,
+        0.00375458782489305,
+        0.0168357728740898
+      ],
+      "tensor": [
+        [
+          2.4361896760594286e-06,
+          -4.431586574304001e-11,
+          1.4175056382034287e-07
+        ],
+        [
+          -4.431586574304001e-11,
+          1.8795488772754286e-06,
+          7.602176284950858e-11
+        ],
+        [
+          1.4175056382034287e-07,
+          7.602176284950858e-11,
+          1.0118941369865142e-06
+        ]
+      ]
+    },
+    "left_hand_middle_link3": {
+      "old_kg": 0.016,
+      "mass_kg": 0.021942857142857142,
+      "owner": "left_hand_middle_link3",
+      "com_m": [
+        -0.00922997282245438,
+        0.00500357245527429,
+        0.010380130248028
+      ],
+      "tensor": [
+        [
+          1.3707542112178286e-06,
+          -1.3380075046546285e-10,
+          5.041233546637714e-07
+        ],
+        [
+          -1.3380075046546285e-10,
+          1.4927916530057143e-06,
+          3.8303807920045713e-10
+        ],
+        [
+          5.041233546637714e-07,
+          3.8303807920045713e-10,
+          8.603689829472001e-07
+        ]
+      ]
+    },
+    "left_hand_middle_link4": {
+      "old_kg": 0.01,
+      "mass_kg": 0.0,
+      "owner": "left_hand_middle_link3",
+      "com_m": [
+        0.0,
+        0.000999999999999883,
+        -4.76510386704376e-10
+      ],
+      "tensor": [
+        [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "left_hand_ring_link0": {
+      "old_kg": 0.012,
+      "mass_kg": 0.016457142857142858,
+      "owner": "left_hand_ring_link0",
+      "com_m": [
+        0.0111955668518646,
+        4.36805173745745e-07,
+        0.00228165749649642
+      ],
+      "tensor": [
+        [
+          6.710899455757715e-07,
+          7.557006525024e-11,
+          -9.057541285878856e-08
+        ],
+        [
+          7.557006525024e-11,
+          4.7318793598080003e-07,
+          -1.705571559798857e-11
+        ],
+        [
+          -9.057541285878856e-08,
+          -1.705571559798857e-11,
+          7.721835766957715e-07
+        ]
+      ]
+    },
+    "left_hand_ring_link1": {
+      "old_kg": 0.024,
+      "mass_kg": 0.032914285714285715,
+      "owner": "left_hand_ring_link1",
+      "com_m": [
+        -0.00105237534023149,
+        0.00473636467616235,
+        0.0231603662859896
+      ],
+      "tensor": [
+        [
+          5.104327349033143e-06,
+          5.019730631149715e-11,
+          1.3270671075963427e-07
+        ],
+        [
+          5.019730631149715e-11,
+          5.178678780630857e-06,
+          1.1235159638989715e-09
+        ],
+        [
+          1.3270671075963427e-07,
+          1.1235159638989715e-09,
+          9.981202110171429e-07
+        ]
+      ]
+    },
+    "left_hand_ring_link2": {
+      "old_kg": 0.018,
+      "mass_kg": 0.024685714285714283,
+      "owner": "left_hand_ring_link2",
+      "com_m": [
+        -0.000202635841371684,
+        0.00375458782489404,
+        0.0168357728740914
+      ],
+      "tensor": [
+        [
+          2.436189684109714e-06,
+          -4.431586267337143e-11,
+          1.4175056288777143e-07
+        ],
+        [
+          -4.431586267337143e-11,
+          1.8795488854080003e-06,
+          7.602176092553143e-11
+        ],
+        [
+          1.4175056288777143e-07,
+          7.602176092553143e-11,
+          1.0118941370605713e-06
+        ]
+      ]
+    },
+    "left_hand_ring_link3": {
+      "old_kg": 0.016,
+      "mass_kg": 0.021942857142857142,
+      "owner": "left_hand_ring_link3",
+      "com_m": [
+        -0.00922997285560196,
+        0.00500357234655459,
+        0.0103801306224766
+      ],
+      "tensor": [
+        [
+          1.3707541872905143e-06,
+          -1.3380445670509716e-10,
+          5.041233438747429e-07
+        ],
+        [
+          -1.3380445670509716e-10,
+          1.4927916187337141e-06,
+          3.830422639542857e-10
+        ],
+        [
+          5.041233438747429e-07,
+          3.830422639542857e-10,
+          8.603689710651428e-07
+        ]
+      ]
+    },
+    "left_hand_ring_link4": {
+      "old_kg": 0.01,
+      "mass_kg": 0.0,
+      "owner": "left_hand_ring_link3",
+      "com_m": [
+        0.0,
+        0.000999999999999886,
+        -4.76510497726679e-10
+      ],
+      "tensor": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "left_hand_little_link0": {
+      "old_kg": 0.012,
+      "mass_kg": 0.016457142857142858,
+      "owner": "left_hand_little_link0",
+      "com_m": [
+        0.0111955668518647,
+        4.36805173847227e-07,
+        0.00228165749649656
+      ],
+      "tensor": [
+        [
+          6.710899455757715e-07,
+          7.557006524736001e-11,
+          -9.057541285878856e-08
+        ],
+        [
+          7.557006524736001e-11,
+          4.7318793598080003e-07,
+          -1.7055715604982857e-11
+        ],
+        [
+          -9.057541285878856e-08,
+          -1.7055715604982857e-11,
+          7.721835766957715e-07
+        ]
+      ]
+    },
+    "left_hand_little_link1": {
+      "old_kg": 0.024,
+      "mass_kg": 0.032914285714285715,
+      "owner": "left_hand_little_link1",
+      "com_m": [
+        -0.00105237534023381,
+        0.00473636467392194,
+        0.0231603662859876
+      ],
+      "tensor": [
+        [
+          5.104327349595429e-06,
+          5.019730246299428e-11,
+          1.3270671178998857e-07
+        ],
+        [
+          5.019730246299428e-11,
+          5.1786787912320005e-06,
+          1.1235159646505143e-09
+        ],
+        [
+          1.3270671178998857e-07,
+          1.1235159646505143e-09,
+          9.98120221072457e-07
+        ]
+      ]
+    },
+    "left_hand_little_link2": {
+      "old_kg": 0.018,
+      "mass_kg": 0.024685714285714283,
+      "owner": "left_hand_little_link2",
+      "com_m": [
+        -0.00020263584137074,
+        0.00375458782489637,
+        0.0168357728740876
+      ],
+      "tensor": [
+        [
+          2.436189668310857e-06,
+          -4.43158615872e-11,
+          1.4175056267520001e-07
+        ],
+        [
+          -4.43158615872e-11,
+          1.8795488694445715e-06,
+          7.602176366962286e-11
+        ],
+        [
+          1.4175056267520001e-07,
+          7.602176366962286e-11,
+          1.0118941369014856e-06
+        ]
+      ]
+    },
+    "left_hand_little_link3": {
+      "old_kg": 0.016,
+      "mass_kg": 0.021942857142857142,
+      "owner": "left_hand_little_link3",
+      "com_m": [
+        -0.00922997282245441,
+        0.00500357245527423,
+        0.0103801302480281
+      ],
+      "tensor": [
+        [
+          1.3707542112150857e-06,
+          -1.338007504572343e-10,
+          5.041233546637714e-07
+        ],
+        [
+          -1.338007504572343e-10,
+          1.4927916530057143e-06,
+          3.830380791963429e-10
+        ],
+        [
+          5.041233546637714e-07,
+          3.830380791963429e-10,
+          8.603689829458286e-07
+        ]
+      ]
+    },
+    "left_hand_little_link4": {
+      "old_kg": 0.01,
+      "mass_kg": 0.0,
+      "owner": "left_hand_little_link3",
+      "com_m": [
+        0.0,
+        0.000999999999999883,
+        -4.76510331193225e-10
+      ],
+      "tensor": [
+        [
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "rigid_bodies": {
+    "base_link": {
+      "mass": 56.454353985474725,
+      "com": [
+        0.00039230250205984685,
+        2.759004450801917e-06,
+        -0.8858421095970823
+      ],
+      "inertia": [
+        [
+          6.747412805841384,
+          3.534640016535784e-08,
+          0.0017748718998955727
+        ],
+        [
+          3.534640016535784e-08,
+          6.750705605702507,
+          -6.171711096125569e-05
+        ],
+        [
+          0.0017748718998955727,
+          -6.171711096125569e-05,
+          1.840229209691329
+        ]
+      ]
+    },
+    "L1_Link": {
+      "mass": 1.3997199601261,
+      "com": [
+        0.00235600060651345,
+        0.05381431822935281,
+        0.00010452198160641
+      ],
+      "inertia": [
+        [
+          0.00114445383866051,
+          -2.33503672142218e-06,
+          -9.94413789148138e-09
+        ],
+        [
+          -2.33503672142218e-06,
+          0.000654874787984474,
+          1.05907637546798e-06
+        ],
+        [
+          -9.94413789148138e-09,
+          1.05907637546798e-06,
+          0.000691494366096022
+        ]
+      ]
+    },
+    "L2_Link": {
+      "mass": 1.14210487960353,
+      "com": [
+        0.001618419731441,
+        8.17586538826021e-06,
+        -0.0795739675465699
+      ],
+      "inertia": [
+        [
+          0.000999259952314694,
+          4.38390447469883e-06,
+          -1.34113970553355e-06
+        ],
+        [
+          4.38390447469883e-06,
+          0.000929597687983869,
+          2.7922699166407e-07
+        ],
+        [
+          -1.34113970553355e-06,
+          2.7922699166407e-07,
+          0.000490873838603504
+        ]
+      ]
+    },
+    "L3_Link": {
+      "mass": 1.2798435287888,
+      "com": [
+        0.000181280975708543,
+        0.0012493056236523,
+        -0.128548942292033
+      ],
+      "inertia": [
+        [
+          0.00158095142201815,
+          7.74063763820645e-07,
+          -8.68119829913453e-07
+        ],
+        [
+          7.74063763820645e-07,
+          0.00163152743924312,
+          -2.41539579836192e-06
+        ],
+        [
+          -8.68119829913453e-07,
+          -2.41539579836192e-06,
+          0.000344148864762278
+        ]
+      ]
+    },
+    "L4_Link": {
+      "mass": 0.935504485205333,
+      "com": [
+        -3.38229166406629e-06,
+        0.0007784237045440902,
+        -0.08460011635447
+      ],
+      "inertia": [
+        [
+          0.000508246005403967,
+          -4.123494432482e-06,
+          -1.601236457745e-07
+        ],
+        [
+          -4.123494432482e-06,
+          0.000524130562919452,
+          -3.45757221458974e-07
+        ],
+        [
+          -1.601236457745e-07,
+          -3.45757221458974e-07,
+          0.000333983371716017
+        ]
+      ]
+    },
+    "L5_Link": {
+      "mass": 0.298012293033296,
+      "com": [
+        -7.8967109106414e-05,
+        0.00127705818106172,
+        -0.0361222642165061
+      ],
+      "inertia": [
+        [
+          0.000356324975203863,
+          8.49346343481351e-07,
+          -1.06208641170066e-06
+        ],
+        [
+          8.49346343481351e-07,
+          0.000385006059216245,
+          2.16302454958746e-06
+        ],
+        [
+          -1.06208641170066e-06,
+          2.16302454958746e-06,
+          0.000101746640600842
+        ]
+      ]
+    },
+    "L6_Link": {
+      "mass": 0.344326210144814,
+      "com": [
+        0.00423270788750624,
+        -0.00438646585481159,
+        -0.0324823655341541
+      ],
+      "inertia": [
+        [
+          0.000194396852170226,
+          1.34053122918212e-06,
+          9.47054882668167e-06
+        ],
+        [
+          1.34053122918212e-06,
+          0.000233882186601331,
+          2.86885239016126e-07
+        ],
+        [
+          9.47054882668167e-06,
+          2.86885239016126e-07,
+          0.000101458599044909
+        ]
+      ]
+    },
+    "L7_Link": {
+      "mass": 0.173310943627726,
+      "com": [
+        -0.00272983813707721,
+        2.24684637910655e-07,
+        -0.02452843382109541
+      ],
+      "inertia": [
+        [
+          8.923312378490034e-05,
+          2.705259393776325e-07,
+          2.014786642746203e-06
+        ],
+        [
+          2.705259393776325e-07,
+          7.455932903726738e-05,
+          -1.671553718655553e-10
+        ],
+        [
+          2.014786642746203e-06,
+          -1.671553718655553e-10,
+          5.271483842984712e-05
+        ]
+      ]
+    },
+    "R1_Link": {
+      "mass": 1.39972022686362,
+      "com": [
+        -0.00238919607727967,
+        -0.0538157456440336,
+        0.00010452196048521
+      ],
+      "inertia": [
+        [
+          0.00114445390268402,
+          -2.33503672059843e-06,
+          9.94413679130844e-09
+        ],
+        [
+          -2.33503672059843e-06,
+          0.000654874566780468,
+          -1.0590763545097e-06
+        ],
+        [
+          9.94413679130844e-09,
+          -1.0590763545097e-06,
+          0.000691494652521253
+        ]
+      ]
+    },
+    "R2_Link": {
+      "mass": 1.14210467744301,
+      "com": [
+        -0.00161840435618426,
+        -8.19852199768212e-06,
+        -0.0795740266968583
+      ],
+      "inertia": [
+        [
+          0.00099926032712546,
+          4.38390428673455e-06,
+          1.34112399215467e-06
+        ],
+        [
+          4.38390428673455e-06,
+          0.000929597930299551,
+          -2.7915125849712e-07
+        ],
+        [
+          1.34112399215467e-06,
+          -2.7915125849712e-07,
+          0.000490873969400915
+        ]
+      ]
+    },
+    "R3_Link": {
+      "mass": 1.27984352653686,
+      "com": [
+        -0.000181281046893987,
+        -0.00124930020984915,
+        -0.128548942421424
+      ],
+      "inertia": [
+        [
+          0.00158095142360156,
+          7.74064683830126e-07,
+          8.68119825601561e-07
+        ],
+        [
+          7.74064683830126e-07,
+          0.00163152744277086,
+          2.41539423740222e-06
+        ],
+        [
+          8.68119825601561e-07,
+          2.41539423740222e-06,
+          0.000344148863355523
+        ]
+      ]
+    },
+    "R4_Link": {
+      "mass": 0.935504488206621,
+      "com": [
+        4.42383386005531e-06,
+        -0.000778418113624724,
+        -0.08460011827282309
+      ],
+      "inertia": [
+        [
+          0.00050824600575807,
+          -4.12349458829714e-06,
+          1.60122816329668e-07
+        ],
+        [
+          -4.12349458829714e-06,
+          0.000524130564978714,
+          3.4575721962879e-07
+        ],
+        [
+          1.60122816329668e-07,
+          3.4575721962879e-07,
+          0.000333983373234424
+        ]
+      ]
+    },
+    "R5_Link": {
+      "mass": 0.298013716041534,
+      "com": [
+        7.89161129038714e-05,
+        -0.00127720103461224,
+        -0.0361226257678754
+      ],
+      "inertia": [
+        [
+          0.000356325710016729,
+          8.49345579615723e-07,
+          1.06208408022809e-06
+        ],
+        [
+          8.49345579615723e-07,
+          0.000385006832605378,
+          -2.16308499009301e-06
+        ],
+        [
+          1.06208408022809e-06,
+          -2.16308499009301e-06,
+          0.000101746689163179
+        ]
+      ]
+    },
+    "R6_Link": {
+      "mass": 0.344326135276304,
+      "com": [
+        -0.00423362800835291,
+        0.00438647668797748,
+        -0.0324823687491156
+      ],
+      "inertia": [
+        [
+          0.000194396918256628,
+          1.34060453386023e-06,
+          -9.47065531650411e-06
+        ],
+        [
+          1.34060453386023e-06,
+          0.000233882313857475,
+          -2.86903332334497e-07
+        ],
+        [
+          -9.47065531650411e-06,
+          -2.86903332334497e-07,
+          0.00010145861997438
+        ]
+      ]
+    },
+    "R7_Link": {
+      "mass": 0.173310943627727,
+      "com": [
+        0.0027298381378806857,
+        -9.824258584408268e-07,
+        -0.024528433819625058
+      ],
+      "inertia": [
+        [
+          8.923312382029093e-05,
+          2.706015839701502e-07,
+          -2.014786639973649e-06
+        ],
+        [
+          2.706015839701502e-07,
+          7.455932903870336e-05,
+          7.291309874929193e-10
+        ],
+        [
+          -2.014786639973649e-06,
+          7.291309874929193e-10,
+          5.2714838462232096e-05
+        ]
+      ]
+    },
+    "right_hand_base_link": {
+      "mass": 0.66,
+      "com": [
+        -0.012785202251651298,
+        -0.00212998519270446,
+        0.0863282588039704
+      ],
+      "inertia": [
+        [
+          0.001851123724884,
+          -7.81329390624e-06,
+          0.00016876413843239997
+        ],
+        [
+          -7.81329390624e-06,
+          0.001354019627664,
+          -4.653472495596001e-06
+        ],
+        [
+          0.00016876413843239997,
+          -4.653472495596001e-06,
+          0.000709867145412
+        ]
+      ]
+    },
+    "right_hand_thumb_link0": {
+      "mass": 0.0364,
+      "com": [
+        0.0161038298946624,
+        0.00352514373565277,
+        -0.00248013283577719
+      ],
+      "inertia": [
+        [
+          1.3000382716100001e-05,
+          3.2345390949560003e-07,
+          -3.838946582146e-07
+        ],
+        [
+          3.2345390949560003e-07,
+          7.934260821513e-06,
+          1.1421262552167001e-06
+        ],
+        [
+          -3.838946582146e-07,
+          1.1421262552167001e-06,
+          6.25428146746e-06
+        ]
+      ]
+    },
+    "right_hand_thumb_link1": {
+      "mass": 0.026,
+      "com": [
+        0.000856701469321857,
+        0.00946477311999894,
+        0.0114156470010393
+      ],
+      "inertia": [
+        [
+          4.112284831212999e-06,
+          -4.3635769705319995e-07,
+          -2.7222463549449997e-07
+        ],
+        [
+          -4.3635769705319995e-07,
+          2.0409182200029996e-06,
+          -6.450357577910999e-07
+        ],
+        [
+          -2.7222463549449997e-07,
+          -6.450357577910999e-07,
+          3.036602387637e-06
+        ]
+      ]
+    },
+    "right_hand_thumb_link2": {
+      "mass": 0.0442,
+      "com": [
+        -0.0106878010457298,
+        0.026983737918041695,
+        0.00032795569596853926
+      ],
+      "inertia": [
+        [
+          1.78952349355e-05,
+          3.997050673030995e-09,
+          5.435137801248999e-08
+        ],
+        [
+          3.997050673030995e-09,
+          4.605514230798e-06,
+          1.1681156422194987e-06
+        ],
+        [
+          5.435137801248999e-08,
+          1.1681156422194987e-06,
+          1.4985455685849997e-05
+        ]
+      ]
+    },
+    "right_hand_thumb_link3": {
+      "mass": 0.026,
+      "com": [
+        -0.009674800447761622,
+        0.012871858671123544,
+        -0.0009634070597473181
+      ],
+      "inertia": [
+        [
+          3.1286166898739994e-06,
+          -2.6356838607189993e-08,
+          -6.7582339285629975e-09
+        ],
+        [
+          -2.6356838607189993e-08,
+          1.2568592920688997e-06,
+          -4.3149342291510007e-07
+        ],
+        [
+          -6.7582339285629975e-09,
+          -4.3149342291510007e-07,
+          2.3089270088429987e-06
+        ]
+      ]
+    },
+    "right_hand_thumb_link4_pad": {
+      "mass": 0.002,
+      "com": [
+        -0.00797759287268471,
+        0.0120956330468776,
+        -0.000394493754244635
+      ],
+      "inertia": [
+        [
+          1.2328326992555558e-07,
+          2.7129452564666674e-10,
+          -8.560760283133336e-11
+        ],
+        [
+          2.7129452564666674e-10,
+          8.786173821155557e-08,
+          3.2874175995888896e-08
+        ],
+        [
+          -8.560760283133336e-11,
+          3.2874175995888896e-08,
+          1.2708669420000002e-07
+        ]
+      ]
+    },
+    "right_hand_thumb_link4": {
+      "mass": 0.021399999999999995,
+      "com": [
+        -0.00797759287268471,
+        0.012095633046877599,
+        -0.0003944937542447462
+      ],
+      "inertia": [
+        [
+          1.3191309882034444e-06,
+          2.9028514244193335e-09,
+          -9.160013502952666e-10
+        ],
+        [
+          2.9028514244193335e-09,
+          9.401205988636444e-07,
+          3.5175368315601095e-07
+        ],
+        [
+          -9.160013502952666e-10,
+          3.5175368315601095e-07,
+          1.3598276279399995e-06
+        ]
+      ]
+    },
+    "right_hand_index_link0": {
+      "mass": 0.016457142857142858,
+      "com": [
+        0.01119545448323,
+        -2.49545246543137e-06,
+        0.00228191059901953
+      ],
+      "inertia": [
+        [
+          6.710957553504e-07,
+          1.1594948057513142e-10,
+          -9.056755036841142e-08
+        ],
+        [
+          1.1594948057513142e-10,
+          4.7314192466605716e-07,
+          -2.911979106665143e-10
+        ],
+        [
+          -9.056755036841142e-08,
+          -2.911979106665143e-10,
+          7.721244740557714e-07
+        ]
+      ]
+    },
+    "right_hand_index_link1": {
+      "mass": 0.032914285714285715,
+      "com": [
+        -0.00105239665196925,
+        0.004714080330857589,
+        0.023160328139783096
+      ],
+      "inertia": [
+        [
+          5.104335790587429e-06,
+          -6.377397301275429e-11,
+          1.327176394064914e-07
+        ],
+        [
+          -6.377397301275429e-11,
+          5.178694566623998e-06,
+          -1.1648655522047994e-09
+        ],
+        [
+          1.327176394064914e-07,
+          -1.1648655522047994e-09,
+          9.981258064155425e-07
+        ]
+      ]
+    },
+    "right_hand_index_link2": {
+      "mass": 0.024685714285714283,
+      "com": [
+        -0.00020276152545813797,
+        0.003745200645289796,
+        0.016835946723247487
+      ],
+      "inertia": [
+        [
+          2.4361559997805716e-06,
+          7.058588445668569e-11,
+          1.4174589766902855e-07
+        ],
+        [
+          7.058588445668569e-11,
+          1.8795378659931423e-06,
+          -1.1243102869741706e-10
+        ],
+        [
+          1.4174589766902855e-07,
+          -1.1243102869741706e-10,
+          1.011888651966171e-06
+        ]
+      ]
+    },
+    "right_hand_index_link3_pad": {
+      "mass": 0.002,
+      "com": [
+        -0.00922986560355689,
+        0.00504641978922789,
+        0.01038005922224
+      ],
+      "inertia": [
+        [
+          1.2493718192675002e-07,
+          1.2463887686725e-11,
+          4.594745579987501e-08
+        ],
+        [
+          1.2463887686725e-11,
+          1.3606177703125004e-07,
+          -3.458139603125001e-11
+        ],
+        [
+          4.594745579987501e-08,
+          -3.458139603125001e-11,
+          7.841976860012502e-08
+        ]
+      ]
+    },
+    "right_hand_index_link3": {
+      "mass": 0.019942857142857144,
+      "com": [
+        -0.00922986560355689,
+        0.0050464197892278895,
+        0.010380059222239998
+      ],
+      "inertia": [
+        [
+          1.2458021854981642e-06,
+          1.2428276579048636e-10,
+          4.58161773547325e-07
+        ],
+        [
+          1.2428276579048636e-10,
+          1.3567302909687497e-06,
+          -3.448259204258927e-10
+        ],
+        [
+          4.58161773547325e-07,
+          -3.448259204258927e-10,
+          7.819571211841033e-07
+        ]
+      ]
+    },
+    "right_hand_middle_link0": {
+      "mass": 0.016457142857142858,
+      "com": [
+        0.0111954544832301,
+        -4.396667096472071e-07,
+        0.0022819119211514595
+      ],
+      "inertia": [
+        [
+          6.710957553504e-07,
+          3.435667158528e-11,
+          -9.056761807419427e-08
+        ],
+        [
+          3.435667158528e-11,
+          4.7314164264685703e-07,
+          -2.18426638207543e-11
+        ],
+        [
+          -9.056761807419427e-08,
+          -2.18426638207543e-11,
+          7.721247560763426e-07
+        ]
+      ]
+    },
+    "right_hand_middle_link1": {
+      "mass": 0.032914285714285715,
+      "com": [
+        -0.00105236331065115,
+        0.004714080332725669,
+        0.023160329654395795
+      ],
+      "inertia": [
+        [
+          5.104336171968e-06,
+          -6.377564419981714e-11,
+          1.327117253914971e-07
+        ],
+        [
+          -6.377564419981714e-11,
+          5.178694504745141e-06,
+          -1.164865797349028e-09
+        ],
+        [
+          1.327117253914971e-07,
+          -1.164865797349028e-09,
+          9.98125363150628e-07
+        ]
+      ]
+    },
+    "right_hand_middle_link2": {
+      "mass": 0.024685714285714283,
+      "com": [
+        -0.000202737288641956,
+        0.003745200646153789,
+        0.016835947014929385
+      ],
+      "inertia": [
+        [
+          2.436156413033143e-06,
+          7.058573040287997e-11,
+          1.417438485312e-07
+        ],
+        [
+          7.058573040287997e-11,
+          1.8795378710811424e-06,
+          -1.1243116803839992e-10
+        ],
+        [
+          1.417438485312e-07,
+          -1.1243116803839992e-10,
+          1.0118882437961138e-06
+        ]
+      ]
+    },
+    "right_hand_middle_link3_pad": {
+      "mass": 0.002,
+      "com": [
+        -0.00922986560355694,
+        0.00504641978922791,
+        0.0103800592222401
+      ],
+      "inertia": [
+        [
+          1.2493718192687504e-07,
+          1.2463887687087502e-11,
+          4.594745579987501e-08
+        ],
+        [
+          1.2463887687087502e-11,
+          1.3606177703125004e-07,
+          -3.4581396031875e-11
+        ],
+        [
+          4.594745579987501e-08,
+          -3.4581396031875e-11,
+          7.841976860012502e-08
+        ]
+      ]
+    },
+    "right_hand_middle_link3": {
+      "mass": 0.019942857142857144,
+      "com": [
+        -0.00922986560355694,
+        0.0050464197892279095,
+        0.010380059222240098
+      ],
+      "inertia": [
+        [
+          1.2458021854994108e-06,
+          1.2428276579410104e-10,
+          4.58161773547325e-07
+        ],
+        [
+          1.2428276579410104e-10,
+          1.3567302909687497e-06,
+          -3.4482592043212485e-10
+        ],
+        [
+          4.58161773547325e-07,
+          -3.4482592043212485e-10,
+          7.819571211841033e-07
+        ]
+      ]
+    },
+    "right_hand_ring_link0": {
+      "mass": 0.016457142857142858,
+      "com": [
+        0.0111954544832297,
+        -4.3966671007058865e-07,
+        0.0022819119211508797
+      ],
+      "inertia": [
+        [
+          6.710957553504e-07,
+          3.435667161270857e-11,
+          -9.056761807419427e-08
+        ],
+        [
+          3.435667161270857e-11,
+          4.7314164264685703e-07,
+          -2.1842663775771446e-11
+        ],
+        [
+          -9.056761807419427e-08,
+          -2.1842663775771446e-11,
+          7.721247560763426e-07
+        ]
+      ]
+    },
+    "right_hand_ring_link1": {
+      "mass": 0.032914285714285715,
+      "com": [
+        -0.0010523966519671,
+        0.004714080330857373,
+        0.023160328139786496
+      ],
+      "inertia": [
+        [
+          5.1043357905462854e-06,
+          -6.377398196338286e-11,
+          1.327176346852114e-07
+        ],
+        [
+          -6.377398196338286e-11,
+          5.178694571423998e-06,
+          -1.1648655518633136e-09
+        ],
+        [
+          1.327176346852114e-07,
+          -1.1648655518633136e-09,
+          9.981258112566852e-07
+        ]
+      ]
+    },
+    "right_hand_ring_link2": {
+      "mass": 0.024685714285714283,
+      "com": [
+        -0.000202761525458488,
+        0.0037452006452925895,
+        0.016835946723238696
+      ],
+      "inertia": [
+        [
+          2.4361560103268573e-06,
+          7.058588553462855e-11,
+          1.4174589838765713e-07
+        ],
+        [
+          7.058588553462855e-11,
+          1.8795378765257139e-06,
+          -1.1243102121394278e-10
+        ],
+        [
+          1.4174589838765713e-07,
+          -1.1243102121394278e-10,
+          1.011888651949714e-06
+        ]
+      ]
+    },
+    "right_hand_ring_link3_pad": {
+      "mass": 0.002,
+      "com": [
+        -0.00922985066054392,
+        0.00504641978927279,
+        0.0103800725094067
+      ],
+      "inertia": [
+        [
+          1.2493731421775002e-07,
+          1.2463838103125e-11,
+          4.5947388833875004e-08
+        ],
+        [
+          1.2463838103125e-11,
+          1.3606177703125004e-07,
+          -3.458141422425001e-11
+        ],
+        [
+          4.5947388833875004e-08,
+          -3.458141422425001e-11,
+          7.841963630962502e-08
+        ]
+      ]
+    },
+    "right_hand_ring_link3": {
+      "mass": 0.019942857142857144,
+      "com": [
+        -0.00922985066054392,
+        0.005046419789272789,
+        0.010380072509406698
+      ],
+      "inertia": [
+        [
+          1.2458035046284214e-06,
+          1.2428227137116065e-10,
+          4.581611058006392e-07
+        ],
+        [
+          1.2428227137116065e-10,
+          1.3567302909687497e-06,
+          -3.4482610183609274e-10
+        ],
+        [
+          4.581611058006392e-07,
+          -3.4482610183609274e-10,
+          7.81955802058832e-07
+        ]
+      ]
+    },
+    "right_hand_little_link0": {
+      "mass": 0.016457142857142858,
+      "com": [
+        0.01119545448323,
+        -2.49545246554239e-06,
+        0.00228191059901939
+      ],
+      "inertia": [
+        [
+          6.710957553504e-07,
+          1.1594948057951999e-10,
+          -9.056755036841142e-08
+        ],
+        [
+          1.1594948057951999e-10,
+          4.7314192466605716e-07,
+          -2.9119791067885713e-10
+        ],
+        [
+          -9.056755036841142e-08,
+          -2.9119791067885713e-10,
+          7.721244740557714e-07
+        ]
+      ]
+    },
+    "right_hand_little_link1": {
+      "mass": 0.032914285714285715,
+      "com": [
+        -0.00105236331065163,
+        0.004714080332726009,
+        0.023160329654395895
+      ],
+      "inertia": [
+        [
+          5.104336171707428e-06,
+          -6.377564443186286e-11,
+          1.327117322829257e-07
+        ],
+        [
+          -6.377564443186286e-11,
+          5.178694547122284e-06,
+          -1.1648657970843422e-09
+        ],
+        [
+          1.327117322829257e-07,
+          -1.1648657970843422e-09,
+          9.981254057951996e-07
+        ]
+      ]
+    },
+    "right_hand_little_link2": {
+      "mass": 0.024685714285714283,
+      "com": [
+        -0.000202761525458565,
+        0.0037452006452902997,
+        0.016835946723240396
+      ],
+      "inertia": [
+        [
+          2.436155984969143e-06,
+          7.058588501554283e-11,
+          1.417458998221714e-07
+        ],
+        [
+          7.058588501554283e-11,
+          1.879537850948571e-06,
+          -1.1243100979172562e-10
+        ],
+        [
+          1.417458998221714e-07,
+          -1.1243100979172562e-10,
+          1.0118886517247995e-06
+        ]
+      ]
+    },
+    "right_hand_little_link3_pad": {
+      "mass": 0.002,
+      "com": [
+        -0.00922985066054395,
+        0.00504641978927281,
+        0.0103800725094066
+      ],
+      "inertia": [
+        [
+          1.2493731421787504e-07,
+          1.2463838102987504e-11,
+          4.5947388833875004e-08
+        ],
+        [
+          1.2463838102987504e-11,
+          1.3606177703125004e-07,
+          -3.4581414224000006e-11
+        ],
+        [
+          4.5947388833875004e-08,
+          -3.4581414224000006e-11,
+          7.841963630987501e-08
+        ]
+      ]
+    },
+    "right_hand_little_link3": {
+      "mass": 0.019942857142857144,
+      "com": [
+        -0.009229850660543978,
+        0.005046419789272809,
+        0.010380072509406599
+      ],
+      "inertia": [
+        [
+          1.245803504629668e-06,
+          1.242822713697896e-10,
+          4.581611058006392e-07
+        ],
+        [
+          1.242822713697896e-10,
+          1.3567302909687497e-06,
+          -3.448261018335999e-10
+        ],
+        [
+          4.581611058006392e-07,
+          -3.448261018335999e-10,
+          7.819558020613247e-07
+        ]
+      ]
+    },
+    "left_hand_base_link": {
+      "mass": 0.66,
+      "com": [
+        -0.0127930441628704,
+        0.0021602273711325,
+        0.0863273002317186
+      ],
+      "inertia": [
+        [
+          0.0018508641231599998,
+          7.615796109432e-06,
+          0.0001687047627768
+        ],
+        [
+          7.615796109432e-06,
+          0.001353266103456,
+          4.84070419434e-06
+        ],
+        [
+          0.0001687047627768,
+          4.84070419434e-06,
+          0.0007103402989836
+        ]
+      ]
+    },
+    "left_hand_thumb_link0": {
+      "mass": 0.0364,
+      "com": [
+        0.015579025818546102,
+        -0.0035327846142178,
+        -0.00267486257157412
+      ],
+      "inertia": [
+        [
+          1.38045283636e-05,
+          -3.928411561997e-07,
+          -4.1413112708760007e-07
+        ],
+        [
+          -3.928411561997e-07,
+          8.497544726203001e-06,
+          -1.2319399223833e-06
+        ],
+        [
+          -4.1413112708760007e-07,
+          -1.2319399223833e-06,
+          6.497128141608001e-06
+        ]
+      ]
+    },
+    "left_hand_thumb_link1": {
+      "mass": 0.026,
+      "com": [
+        0.000857564128510006,
+        -0.00946442687786838,
+        0.0108456836981784
+      ],
+      "inertia": [
+        [
+          4.111670764070999e-06,
+          4.3626777455039994e-07,
+          -2.721065328254e-07
+        ],
+        [
+          4.3626777455039994e-07,
+          2.040646507666e-06,
+          6.449450286330999e-07
+        ],
+        [
+          -2.721065328254e-07,
+          6.449450286330999e-07,
+          3.0361497871509996e-06
+        ]
+      ]
+    },
+    "left_hand_thumb_link2": {
+      "mass": 0.0442,
+      "com": [
+        0.010687041831875799,
+        0.026983453880391098,
+        0.00033048215606198695
+      ],
+      "inertia": [
+        [
+          1.7898897071769994e-05,
+          -4.0473629877460005e-09,
+          -5.3889898396749996e-08
+        ],
+        [
+          -4.0473629877460005e-09,
+          4.605259724104e-06,
+          1.1683273271344998e-06
+        ],
+        [
+          -5.3889898396749996e-08,
+          1.1683273271344998e-06,
+          1.4989343756140002e-05
+        ]
+      ]
+    },
+    "left_hand_thumb_link3": {
+      "mass": 0.026,
+      "com": [
+        0.0096748565840771,
+        0.012874166501898899,
+        -0.0009329840443052658
+      ],
+      "inertia": [
+        [
+          3.1286321452359987e-06,
+          2.6343680982319992e-08,
+          6.821162000106999e-09
+        ],
+        [
+          2.6343680982319992e-08,
+          1.2589115710794998e-06,
+          -4.3397379202319987e-07
+        ],
+        [
+          6.821162000106999e-09,
+          -4.3397379202319987e-07,
+          2.3068884532979996e-06
+        ]
+      ]
+    },
+    "left_hand_thumb_link4_pad": {
+      "mass": 0.002,
+      "com": [
+        0.00797760775773447,
+        0.0120213324367316,
+        0.00139546271700011
+      ],
+      "inertia": [
+        [
+          1.232835579077778e-07,
+          -2.8040829144444455e-10,
+          4.4743693787888905e-11
+        ],
+        [
+          -2.8040829144444455e-10,
+          7.911695091044445e-08,
+          2.571431837466667e-08
+        ],
+        [
+          4.4743693787888905e-11,
+          2.571431837466667e-08,
+          1.3583185093666667e-07
+        ]
+      ]
+    },
+    "left_hand_thumb_link4": {
+      "mass": 0.021399999999999995,
+      "com": [
+        0.007977607757734442,
+        0.012021332436731655,
+        0.0013954627170002201
+      ],
+      "inertia": [
+        [
+          1.3191340696132222e-06,
+          -3.000368718455556e-09,
+          4.787575235304112e-10
+        ],
+        [
+          -3.000368718455556e-09,
+          8.465513747417555e-07,
+          2.751432066089331e-07
+        ],
+        [
+          4.787575235304112e-10,
+          2.751432066089331e-07,
+          1.4534008050223326e-06
+        ]
+      ]
+    },
+    "left_hand_index_link0": {
+      "mass": 0.016457142857142858,
+      "com": [
+        0.0111955668518647,
+        4.368051738472262e-07,
+        0.002281657496496671
+      ],
+      "inertia": [
+        [
+          6.710899455757715e-07,
+          7.557006524612573e-11,
+          -9.057541285878856e-08
+        ],
+        [
+          7.557006524612573e-11,
+          4.7318793598080003e-07,
+          -1.7055715605257187e-11
+        ],
+        [
+          -9.057541285878856e-08,
+          -1.7055715605257187e-11,
+          7.721835766957715e-07
+        ]
+      ]
+    },
+    "left_hand_index_link1": {
+      "mass": 0.032914285714285715,
+      "com": [
+        -0.00105237534023375,
+        0.00473636467392175,
+        0.0231603662859881
+      ],
+      "inertia": [
+        [
+          5.104327350130285e-06,
+          5.0197299400594275e-11,
+          1.327067128128e-07
+        ],
+        [
+          5.0197299400594275e-11,
+          5.178678832484572e-06,
+          1.1235159645024002e-09
+        ],
+        [
+          1.327067128128e-07,
+          1.1235159645024002e-09,
+          9.98120261786057e-07
+        ]
+      ]
+    },
+    "left_hand_index_link2": {
+      "mass": 0.024685714285714283,
+      "com": [
+        -0.000202635841371351,
+        0.0037545878248961,
+        0.0168357728740804
+      ],
+      "inertia": [
+        [
+          2.436189672370286e-06,
+          -4.4315861840365726e-11,
+          1.4175056257234287e-07
+        ],
+        [
+          -4.4315861840365726e-11,
+          1.8795488735588572e-06,
+          7.602177629129148e-11
+        ],
+        [
+          1.4175056257234287e-07,
+          7.602177629129148e-11,
+          1.0118941369645714e-06
+        ]
+      ]
+    },
+    "left_hand_index_link3_pad": {
+      "mass": 0.002,
+      "com": [
+        -0.00922997284932537,
+        0.00500357237540312,
+        0.0103801305387597
+      ],
+      "inertia": [
+        [
+          1.2493853328837502e-07,
+          -1.2195668737800002e-11,
+          4.5948742554375e-08
+        ],
+        [
+          -1.2195668737800002e-11,
+          1.3606173691375004e-07,
+          3.4912668883625e-11
+        ],
+        [
+          4.5948742554375e-08,
+          3.4912668883625e-11,
+          7.841904715075001e-08
+        ]
+      ]
+    },
+    "left_hand_index_link3": {
+      "mass": 0.019942857142857144,
+      "com": [
+        -0.00922997284932537,
+        0.00500357237540312,
+        0.0103801305387597
+      ],
+      "inertia": [
+        [
+          1.245815660504082e-06,
+          -1.216082396997772e-10,
+          4.5817460432791065e-07
+        ],
+        [
+          -1.216082396997772e-10,
+          1.3567298909399644e-06,
+          3.481291840110036e-10
+        ],
+        [
+          4.5817460432791065e-07,
+          3.481291840110036e-10,
+          7.819499273031927e-07
+        ]
+      ]
+    },
+    "left_hand_middle_link0": {
+      "mass": 0.016457142857142858,
+      "com": [
+        0.0111955668518647,
+        4.368051738498284e-07,
+        0.0022816574964965
+      ],
+      "inertia": [
+        [
+          6.710899455757715e-07,
+          7.557006524722286e-11,
+          -9.057541285878856e-08
+        ],
+        [
+          7.557006524722286e-11,
+          4.7318793598080003e-07,
+          -1.705571560580576e-11
+        ],
+        [
+          -9.057541285878856e-08,
+          -1.705571560580576e-11,
+          7.721835766957715e-07
+        ]
+      ]
+    },
+    "left_hand_middle_link1": {
+      "mass": 0.032914285714285715,
+      "com": [
+        -0.00105237534023371,
+        0.004736364673922182,
+        0.02316036628598769
+      ],
+      "inertia": [
+        [
+          5.104327350020572e-06,
+          5.01973065395657e-11,
+          1.3270671026893715e-07
+        ],
+        [
+          5.01973065395657e-11,
+          5.178678787405715e-06,
+          1.123515964514743e-09
+        ],
+        [
+          1.3270671026893715e-07,
+          1.123515964514743e-09,
+          9.981202168141715e-07
+        ]
+      ]
+    },
+    "left_hand_middle_link2": {
+      "mass": 0.024685714285714283,
+      "com": [
+        -0.000202635841371486,
+        0.003754587824893048,
+        0.0168357728740898
+      ],
+      "inertia": [
+        [
+          2.4361896760594286e-06,
+          -4.431586574304002e-11,
+          1.4175056382034287e-07
+        ],
+        [
+          -4.431586574304002e-11,
+          1.8795488772754286e-06,
+          7.602176284950863e-11
+        ],
+        [
+          1.4175056382034287e-07,
+          7.602176284950863e-11,
+          1.0118941369865142e-06
+        ]
+      ]
+    },
+    "left_hand_middle_link3_pad": {
+      "mass": 0.002,
+      "com": [
+        -0.00922997282245438,
+        0.00500357245527429,
+        0.010380130248028
+      ],
+      "inertia": [
+        [
+          1.24938534876625e-07,
+          -1.2195380901800001e-11,
+          4.5948743263625006e-08
+        ],
+        [
+          -1.2195380901800001e-11,
+          1.3606173920625e-07,
+          3.4912324927125004e-11
+        ],
+        [
+          4.5948743263625006e-08,
+          3.4912324927125004e-11,
+          7.841904792487502e-08
+        ]
+      ]
+    },
+    "left_hand_middle_link3": {
+      "mass": 0.019942857142857144,
+      "com": [
+        -0.00922997282245438,
+        0.00500357245527429,
+        0.010380130248028
+      ],
+      "inertia": [
+        [
+          1.2458156763412036e-06,
+          -1.216053695636629e-10,
+          4.581746114001464e-07
+        ],
+        [
+          -1.216053695636629e-10,
+          1.3567299137994643e-06,
+          3.481257542733321e-10
+        ],
+        [
+          4.581746114001464e-07,
+          3.481257542733321e-10,
+          7.81949935022325e-07
+        ]
+      ]
+    },
+    "left_hand_ring_link0": {
+      "mass": 0.016457142857142858,
+      "com": [
+        0.0111955668518646,
+        4.3680517374227527e-07,
+        0.00228165749649642
+      ],
+      "inertia": [
+        [
+          6.710899455757715e-07,
+          7.557006525024002e-11,
+          -9.057541285878856e-08
+        ],
+        [
+          7.557006525024002e-11,
+          4.7318793598080003e-07,
+          -1.7055715597988616e-11
+        ],
+        [
+          -9.057541285878856e-08,
+          -1.7055715597988616e-11,
+          7.721835766957715e-07
+        ]
+      ]
+    },
+    "left_hand_ring_link1": {
+      "mass": 0.032914285714285715,
+      "com": [
+        -0.00105237534023149,
+        0.004736364676162352,
+        0.0231603662859896
+      ],
+      "inertia": [
+        [
+          5.104327349033143e-06,
+          5.0197306311497136e-11,
+          1.3270671075963427e-07
+        ],
+        [
+          5.0197306311497136e-11,
+          5.178678780630857e-06,
+          1.1235159638989717e-09
+        ],
+        [
+          1.3270671075963427e-07,
+          1.1235159638989717e-09,
+          9.981202110171429e-07
+        ]
+      ]
+    },
+    "left_hand_ring_link2": {
+      "mass": 0.024685714285714283,
+      "com": [
+        -0.00020263584137168397,
+        0.00375458782489404,
+        0.01683577287409151
+      ],
+      "inertia": [
+        [
+          2.436189684109714e-06,
+          -4.431586267337144e-11,
+          1.4175056288777143e-07
+        ],
+        [
+          -4.431586267337144e-11,
+          1.8795488854080003e-06,
+          7.602176092553148e-11
+        ],
+        [
+          1.4175056288777143e-07,
+          7.602176092553148e-11,
+          1.0118941370605713e-06
+        ]
+      ]
+    },
+    "left_hand_ring_link3_pad": {
+      "mass": 0.002,
+      "com": [
+        -0.00922997285560196,
+        0.00500357234655459,
+        0.0103801306224766
+      ],
+      "inertia": [
+        [
+          1.2493853269575e-07,
+          -1.2195718710100002e-11,
+          4.594874228025001e-08
+        ],
+        [
+          -1.2195718710100002e-11,
+          1.360617360825e-07,
+          3.4912706350000005e-11
+        ],
+        [
+          4.594874228025001e-08,
+          3.4912706350000005e-11,
+          7.841904684187501e-08
+        ]
+      ]
+    },
+    "left_hand_ring_link3": {
+      "mass": 0.019942857142857144,
+      "com": [
+        -0.00922997285560196,
+        0.00500357234655459,
+        0.0103801306224766
+      ],
+      "inertia": [
+        [
+          1.2458156545947643e-06,
+          -1.216087379949972e-10,
+          4.581746015944929e-07
+        ],
+        [
+          -1.216087379949972e-10,
+          1.356729882651214e-06,
+          3.481295576042857e-10
+        ],
+        [
+          4.581746015944929e-07,
+          3.481295576042857e-10,
+          7.819499242232677e-07
+        ]
+      ]
+    },
+    "left_hand_little_link0": {
+      "mass": 0.016457142857142858,
+      "com": [
+        0.0111955668518647,
+        4.3680517384028783e-07,
+        0.00228165749649656
+      ],
+      "inertia": [
+        [
+          6.710899455757715e-07,
+          7.557006524736002e-11,
+          -9.057541285878856e-08
+        ],
+        [
+          7.557006524736002e-11,
+          4.7318793598080003e-07,
+          -1.7055715604982903e-11
+        ],
+        [
+          -9.057541285878856e-08,
+          -1.7055715604982903e-11,
+          7.721835766957715e-07
+        ]
+      ]
+    },
+    "left_hand_little_link1": {
+      "mass": 0.032914285714285715,
+      "com": [
+        -0.00105237534023381,
+        0.00473636467392194,
+        0.0231603662859876
+      ],
+      "inertia": [
+        [
+          5.104327349595429e-06,
+          5.019730246299427e-11,
+          1.3270671178998857e-07
+        ],
+        [
+          5.019730246299427e-11,
+          5.1786787912320005e-06,
+          1.1235159646505145e-09
+        ],
+        [
+          1.3270671178998857e-07,
+          1.1235159646505145e-09,
+          9.98120221072457e-07
+        ]
+      ]
+    },
+    "left_hand_little_link2": {
+      "mass": 0.024685714285714283,
+      "com": [
+        -0.00020263584137074,
+        0.0037545878248963637,
+        0.0168357728740876
+      ],
+      "inertia": [
+        [
+          2.436189668310857e-06,
+          -4.431586158720001e-11,
+          1.4175056267520001e-07
+        ],
+        [
+          -4.431586158720001e-11,
+          1.8795488694445715e-06,
+          7.602176366962291e-11
+        ],
+        [
+          1.4175056267520001e-07,
+          7.602176366962291e-11,
+          1.0118941369014856e-06
+        ]
+      ]
+    },
+    "left_hand_little_link3_pad": {
+      "mass": 0.002,
+      "com": [
+        -0.00922997282245441,
+        0.00500357245527423,
+        0.0103801302480281
+      ],
+      "inertia": [
+        [
+          1.24938534876375e-07,
+          -1.2195380901050002e-11,
+          4.5948743263625006e-08
+        ],
+        [
+          -1.2195380901050002e-11,
+          1.3606173920625e-07,
+          3.4912324926750006e-11
+        ],
+        [
+          4.5948743263625006e-08,
+          3.4912324926750006e-11,
+          7.841904792475001e-08
+        ]
+      ]
+    },
+    "left_hand_little_link3": {
+      "mass": 0.019942857142857144,
+      "com": [
+        -0.00922997282245441,
+        0.00500357245527423,
+        0.0103801302480281
+      ],
+      "inertia": [
+        [
+          1.2458156763387106e-06,
+          -1.2160536955618434e-10,
+          4.581746114001464e-07
+        ],
+        [
+          -1.2160536955618434e-10,
+          1.3567299137994643e-06,
+          3.481257542695929e-10
+        ],
+        [
+          4.581746114001464e-07,
+          3.481257542695929e-10,
+          7.819499350210786e-07
+        ]
+      ]
+    }
+  },
+  "pads": {
+    "right_hand_thumb_link4": {
+      "normal": [
+        -0.0,
+        0.14738019896008073,
+        0.9890799143418529
+      ],
+      "length": [
+        0.0,
+        0.9890799143418529,
+        -0.14738019896008073
+      ],
+      "width": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "split_m": 0.002927397434186838,
+      "cells": 2334
+    },
+    "right_hand_index_link3": {
+      "normal": [
+        0.9006081720994635,
+        -0.0,
+        0.4346319366402602
+      ],
+      "length": [
+        -0.4346319366402601,
+        0.0,
+        0.9006081720994634
+      ],
+      "width": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "split_m": -0.00041637604204175445,
+      "cells": 1993
+    },
+    "right_hand_middle_link3": {
+      "normal": [
+        0.9006081720994635,
+        -0.0,
+        0.4346319366402602
+      ],
+      "length": [
+        -0.4346319366402601,
+        0.0,
+        0.9006081720994634
+      ],
+      "width": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "split_m": -0.00041637604204175445,
+      "cells": 1993
+    },
+    "right_hand_ring_link3": {
+      "normal": [
+        0.9006082103212422,
+        -0.0,
+        0.4346318574402587
+      ],
+      "length": [
+        -0.4346318574402587,
+        0.0,
+        0.9006082103212422
+      ],
+      "width": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "split_m": -0.0004163471590727945,
+      "cells": 1993
+    },
+    "right_hand_little_link3": {
+      "normal": [
+        0.9006081720994635,
+        -0.0,
+        0.4346319366402602
+      ],
+      "length": [
+        -0.4346319366402601,
+        0.0,
+        0.9006081720994634
+      ],
+      "width": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "split_m": -0.00041634521238462707,
+      "cells": 1993
+    },
+    "left_hand_thumb_link4": {
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "length": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "width": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "split_m": 0.0029187328182160854,
+      "cells": 2336
+    },
+    "left_hand_index_link3": {
+      "normal": [
+        0.9006081720994635,
+        -0.0,
+        0.4346319366402602
+      ],
+      "length": [
+        -0.4346319366402601,
+        0.0,
+        0.9006081720994634
+      ],
+      "width": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "split_m": -0.0004183612730201929,
+      "cells": 1993
+    },
+    "left_hand_middle_link3": {
+      "normal": [
+        0.9006081720994635,
+        -0.0,
+        0.4346319366402602
+      ],
+      "length": [
+        -0.4346319366402601,
+        0.0,
+        0.9006081720994634
+      ],
+      "width": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "split_m": -0.0004183612730201929,
+      "cells": 1993
+    },
+    "left_hand_ring_link3": {
+      "normal": [
+        0.9006081720994635,
+        -0.0,
+        0.4346319366402602
+      ],
+      "length": [
+        -0.4346319366402601,
+        0.0,
+        0.9006081720994634
+      ],
+      "width": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "split_m": -0.0004183612730201929,
+      "cells": 1993
+    },
+    "left_hand_little_link3": {
+      "normal": [
+        0.9006081720994635,
+        -0.0,
+        0.4346319366402602
+      ],
+      "length": [
+        -0.4346319366402601,
+        0.0,
+        0.9006081720994634
+      ],
+      "width": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "split_m": -0.0004183612730201929,
+      "cells": 1993
+    }
+  },
+  "pad_spring_N_m": 12000,
+  "pad_damper_Ns_m": 4,
+  "pad_travel_m": 0.0025,
+  "entry": "LinkBot_Tomato.usdc",
+  "passive_armature_source": "Engineering sensitivity trial, reflected transmission inertia at passive axis. No hardware measurement."
+}

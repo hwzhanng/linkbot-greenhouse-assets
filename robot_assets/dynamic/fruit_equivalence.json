@@ -1,0 +1,12 @@
+{
+  "fixture": "finite_tip.usdc",
+  "fixture_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870",
+  "source_layers": {
+    "LinkBot.usdc": "19822cad8fe15a21e3238e11b26887fde8afab6a747b47326e945f9ed866b9d9",
+    "finite_tip.usdc": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870"
+  },
+  "release": "LinkBot_Tomato.usdc",
+  "release_sha256": "9673ac1572d9311fcd950eea63f3e27ca42c10aba41b81c7d3238aaadbba1a96",
+  "flattened_world_metres_z_up_sha256": "a0f9fd7f1e2d57dabd23f2b9e988b6f908a8841c594c94695319060434ebe882",
+  "equal_composed_scene": true
+}

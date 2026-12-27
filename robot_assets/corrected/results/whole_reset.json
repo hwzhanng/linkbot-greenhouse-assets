@@ -1,0 +1,22 @@
+[
+  {
+    "triggered": 132,
+    "station_fruits": 36,
+    "station_sectors": 936,
+    "checked_canopy_bodies": 87437,
+    "active_after_reset": 2992,
+    "checked_native_bodies": 88409,
+    "max_pose_error": 0.0,
+    "max_velocity_error": 0.0
+  },
+  {
+    "triggered": 132,
+    "station_fruits": 36,
+    "station_sectors": 936,
+    "checked_canopy_bodies": 87437,
+    "active_after_reset": 2992,
+    "checked_native_bodies": 88409,
+    "max_pose_error": 0.0,
+    "max_velocity_error": 0.0
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "upstream_sha": "be70bb422e9b6587c41fd0f3ed64cba85c5f9f39",
+  "products": {
+    "LinkBot_Tomato.usdc": {
+      "default_prim": "/Robot",
+      "up_axis": "Z",
+      "m_per_unit": 1.0,
+      "kg_per_unit": 1.0,
+      "rigid_bodies": 69,
+      "collision_shapes": 164524,
+      "dependencies": {
+        "dynamic/LinkBot_Tomato.usdc": "9673ac1572d9311fcd950eea63f3e27ca42c10aba41b81c7d3238aaadbba1a96"
+      }
+    },
+    "LinkBot_SI.usdc": {
+      "default_prim": "/Robot",
+      "up_axis": "Z",
+      "m_per_unit": 1.0,
+      "kg_per_unit": 1.0,
+      "rigid_bodies": 69,
+      "collision_shapes": 177003,
+      "dependencies": {
+        "dynamic/LinkBot_SI.usdc": "935f0c33598eaa545b08010707991d0b78cda8d660d7d2c7e5d560d7569ac096"
+      }
+    },
+    "LinkBot.usdc": {
+      "default_prim": "/Robot",
+      "up_axis": "Y",
+      "m_per_unit": 0.01,
+      "kg_per_unit": 1.0,
+      "rigid_bodies": 69,
+      "collision_shapes": 177003,
+      "dependencies": {
+        "dynamic/LinkBot.usdc": "19822cad8fe15a21e3238e11b26887fde8afab6a747b47326e945f9ed866b9d9"
+      }
+    },
+    "precision.usda": {
+      "default_prim": "/Robot",
+      "up_axis": "Z",
+      "m_per_unit": 1.0,
+      "kg_per_unit": 1.0,
+      "rigid_bodies": 69,
+      "collision_shapes": 185276,
+      "dependencies": {
+        "dynamic/cad_housings.usdc": "34e8c470ae6f6638614fd03da6ee41fefed65f7f4d3a6dc30c3fd3a919ef33db",
+        "dynamic/linkbot.usda": "3d6fa7859bd876c43cfe838f3954d8a55d8e3fd774085b3fdaa412fffe7c6b13",
+        "dynamic/precision.usda": "e2a2dd6757f5424acf5b3011af4b09a2253ed8f689d8bb4e2802f4020b21f216",
+        "dynamic/robot.usda": "3c6240ca3e839f34b81b6a40cab152ddbb9587567f6a88290051642a90cd5620",
+        "dynamic/robot.usdc": "e14c3297aefe8dba1372fa3ab2dfb90edd5755d007909b0d172bdf5b3a975661",
+        "dynamic/segmented.usdc": "d3a5098a8eae069ed68c42044aad1dbf0215d63a757297540276c5ee4796ed6e",
+        "rebuilt/convex_geometry.usdc": "44b2ec425ac2f93a650697c45d178fb8b4a0b7d673552d018674b40f4c3990dc",
+        "rebuilt/shells.usdc": "2dcd3e2ebd7f580583c173fb95af584180f4045a1e8479742dbb9a073faa0336"
+      }
+    },
+    "linkbot.usda": {
+      "default_prim": "/Robot",
+      "up_axis": "Z",
+      "m_per_unit": 1.0,
+      "kg_per_unit": 1.0,
+      "rigid_bodies": 69,
+      "collision_shapes": 27067,
+      "dependencies": {
+        "dynamic/linkbot.usda": "3d6fa7859bd876c43cfe838f3954d8a55d8e3fd774085b3fdaa412fffe7c6b13",
+        "dynamic/robot.usda": "3c6240ca3e839f34b81b6a40cab152ddbb9587567f6a88290051642a90cd5620",
+        "dynamic/robot.usdc": "e14c3297aefe8dba1372fa3ab2dfb90edd5755d007909b0d172bdf5b3a975661",
+        "dynamic/segmented.usdc": "d3a5098a8eae069ed68c42044aad1dbf0215d63a757297540276c5ee4796ed6e",
+        "rebuilt/convex_geometry.usdc": "44b2ec425ac2f93a650697c45d178fb8b4a0b7d673552d018674b40f4c3990dc",
+        "rebuilt/shells.usdc": "2dcd3e2ebd7f580583c173fb95af584180f4045a1e8479742dbb9a073faa0336"
+      }
+    },
+    "standalone.usda": {
+      "default_prim": "/World",
+      "up_axis": "Z",
+      "m_per_unit": 1.0,
+      "kg_per_unit": 1.0,
+      "rigid_bodies": 69,
+      "collision_shapes": 164525,
+      "dependencies": {
+        "dynamic/LinkBot_Tomato.usdc": "9673ac1572d9311fcd950eea63f3e27ca42c10aba41b81c7d3238aaadbba1a96",
+        "dynamic/standalone.usda": "1a52f4e1b228e2fe4b3104837dcfaca6b88539044182776f723372cb4288dd61"
+      }
+    }
+  },
+  "physics_sources": {
+    "canopy_parameters.json": "edcad3105598eb1e754df8f578c145fcb078fd643ad7a90abaf53ee17913dbd1",
+    "parameters.json": "77794c82b4866eb0661fe7c77f498ff357d557c71571869ee3064c84bdf5a801",
+    "harvest_parameters.json": "182d0764fd3718dac4e006f3cbdc6f8f818c131ef97c94fcd8473ff69571956f",
+    "fruit_elasticity.json": "a674375354cc5fe77aa7faa5730185fd9875592dc390fb3614393e3241001121",
+    "canopy_fracture.py": "da70f73013e67a92634a9813662b98311823771b16b21139b55cfb6e0c6be566",
+    "stem_response.py": "b095649def4a357ab350254444c12defbe3c45fef1e30669a9a45dae1be371da",
+    "crop_recontact.py": "5b439e033cc4114440eb5aa80c835ed25e40b5e643f4350b819e48661747f801",
+    "hand_greenhouse.py": "b89f157eae1c8a27e047a6be894d60a34b95ca6e6490f78d74826a9e9138b505",
+    "fruit_contact.py": "da6fbf4e3fe6f176f183f7859c85e89bdef3f1976c5daef68738377d63cfa631",
+    "build/canopy_organs.json": "59a28b3d4a1e232f9cb6bd8ed14896bf3394cb7993b2cea170a72c7197527a98",
+    "build/canopy_physics_values.json": "37ac94e7be5f95cac4652d5ec9857db27197a29fc3defc45a6198b7ed1f8b123",
+    "scenes/greenhouse_hand.usda": "0f1931c152323b57548149f9d690fd603bafce5dc9872c35c3e8c673b1be2cd6",
+    "results/harvest/camera/R02-P03_v0.jpg": "77a8ce01fd357ade2d12ce1bc0b7e2b1b38a5518a070dc6076b4e2086ead4c4f",
+    "results/harvest/camera/R02-P03_v0.npz": "ca0a6560dc882207a097220721b7db76424f36baa2013f0565b2bf54cf3c926d"
+  },
+  "parameters_sha256": "4efcd8a13f3d355a1891ab2aa430be00a84d5a24d22b111d7d95cf50274d0d55"
+}

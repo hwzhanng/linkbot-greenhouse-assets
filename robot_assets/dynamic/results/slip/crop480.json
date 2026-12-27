@@ -1,0 +1,64 @@
+{
+  "site": "R02-P03",
+  "fruit_count": 27,
+  "target": "F_R02_P03_T02_02",
+  "id": "R02-P03/T02.02",
+  "hz": 480,
+  "steps": 2784,
+  "filtered_control": false,
+  "measured_detection": {
+    "center": [
+      -2.248835229572063,
+      -4.443473075404175,
+      1.1695015816218723
+    ],
+    "radius": 0.03797695352401232,
+    "uv": [
+      220.15731879376892,
+      41.6223435850726
+    ],
+    "radius_px": 36.901774114748214,
+    "hue": 3.0,
+    "saturation": 241.0,
+    "visible_red": 0.3398784478728378,
+    "foreground_occlusion": 0.6012155212716223,
+    "eye": [
+      -2.78,
+      -4.6400000000000015,
+      0.9709999999999999
+    ],
+    "score": 0.26847218312111
+  },
+  "detached_at_s": null,
+  "fractures": {},
+  "ground_contacts": [],
+  "actor_impulses_Ns": {
+    "T_R02_P03_T02": 16.331311861910972,
+    "F_R02_P03_T02_02": 3.8457318221218784,
+    "F_R02_P03_T02_03": 8.12123604284865
+  },
+  "target_surface_torque_impulse_Nms": 0.013062830816201094,
+  "rearmed": 1,
+  "first_fruit_xyz": [
+    -2.2430670261383057,
+    -4.439130783081055,
+    1.1634678840637207
+  ],
+  "last_fruit_xyz": [
+    -2.2405333518981934,
+    -4.441279411315918,
+    1.1614768505096436
+  ],
+  "peak_target_displacement_mm": 51.096778362989426,
+  "physics_steps_s": 34.177177104728244,
+  "physics_p95_ms": 43.58815270206833,
+  "memory_start": {
+    "rss_max_MiB": 3710.0234375,
+    "process_gpu": "655"
+  },
+  "memory_end": {
+    "rss_max_MiB": 3716.49609375,
+    "process_gpu": "655"
+  },
+  "contact_rows": 2309
+}

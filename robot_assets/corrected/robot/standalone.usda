@@ -1,0 +1,63 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def PhysicsScene "Physics" (
+        prepend apiSchemas = ["PhysxSceneAPI"]
+    )
+    {
+        vector3f physics:gravityDirection = (0, 0, -1)
+        float physics:gravityMagnitude = 9.81
+        custom token physxScene:solverType = "TGS"
+        custom float physxScene:frictionOffsetThreshold = 0.001
+        custom float physxScene:frictionCorrelationDistance = 0.001
+        custom bool physxScene:enableExternalForcesEveryIteration = true
+        float physxScene:bounceThreshold = 0.1
+        bool physxScene:enableCCD = true
+        uint physxScene:maxVelocityIterationCount = 0
+        custom uint physxScene:timeStepsPerSecond = 960
+    }
+
+    def Xform "Robot" (
+        prepend references = @LinkBot_Tomato.usdc@
+    )
+    {
+    }
+
+    def Cube "Floor" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.16, 0.19, 0.22)]
+        double size = 1
+        float3 xformOp:scale = (3, 3, 0.05)
+        double3 xformOp:translate = (0, 0, -1.2765000104904174)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def DomeLight "Skylight"
+    {
+        float inputs:intensity = 450
+    }
+
+    def DistantLight "Key"
+    {
+        float inputs:intensity = 1600
+        float3 xformOp:rotateXYZ = (35, -35, -25)
+        uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+    }
+
+    def Camera "Overview"
+    {
+        float focalLength = 36
+        matrix4d xformOp:transform = ( (0.6925318281897136, 0.7213873210309517, 0, 0), (-0.27516339706670395, 0.26415686118403575, 0.9243950765793325, -0), (0.6668468878677659, -0.6401730123530552, 0.3814364198603622, 0), (2.4999999999999996, -2.3999999999999995, 1.3500000000000005, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+}
+

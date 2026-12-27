@@ -1,0 +1,580 @@
+{
+  "target": "F_R02_P03_T02_02",
+  "nfruit": 27,
+  "configured": {
+    "friction_offset_threshold": 0.001,
+    "friction_correlation_distance": 0.001,
+    "enable_external_forces_every_iteration": true,
+    "enable_ccd": true,
+    "bounce_threshold_velocity": 0.1
+  },
+  "scene": {
+    "physxScene:solverType": "TGS",
+    "physxScene:timeStepsPerSecond": 960,
+    "physxScene:frictionType": "patch",
+    "physxScene:frictionOffsetThreshold": 0.0010000000474974513,
+    "physxScene:frictionCorrelationDistance": 0.0010000000474974513,
+    "physxScene:enableExternalForcesEveryIteration": true,
+    "physxScene:enableCCD": true,
+    "physxScene:bounceThreshold": 0.10000000149011612,
+    "physxScene:minVelocityIterationCount": 0,
+    "physxScene:maxVelocityIterationCount": 0
+  },
+  "substrate_materials": {
+    "SealedConcrete": {
+      "collider": "/World/Crop/Context/Packing_slab_2_2/Packing_slab_2_2",
+      "native_static_dynamic_restitution": [
+        0.5,
+        0.4000000059604645,
+        0.03999999910593033
+      ]
+    },
+    "CompactedSoil": {
+      "collider": "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface",
+      "native_static_dynamic_restitution": [
+        0.6600000262260437,
+        0.5,
+        0.019999999552965164
+      ]
+    },
+    "Coir": {
+      "collider": "/World/Crop/Context/Coir_slab___slab_10_001/Coir___uneven_bed_002",
+      "native_static_dynamic_restitution": [
+        0.7200000286102295,
+        0.5600000023841858,
+        0.019999999552965164
+      ]
+    },
+    "SheetMetal": {
+      "collider": "/World/Crop/Context/Drain_trough___rolled_lips_002/Bent_sheet_002",
+      "native_static_dynamic_restitution": [
+        0.3499999940395355,
+        0.2800000011920929,
+        0.03999999910593033
+      ]
+    }
+  },
+  "iterations": {
+    "branch": {
+      "physxRigidBody:solverPositionIterationCount": 24,
+      "physxRigidBody:solverVelocityIterationCount": 0
+    },
+    "fruit_core": {
+      "physxRigidBody:solverPositionIterationCount": 24,
+      "physxRigidBody:solverVelocityIterationCount": 0
+    },
+    "fruit_sector": {
+      "physxRigidBody:solverPositionIterationCount": 192,
+      "physxRigidBody:solverVelocityIterationCount": 0
+    },
+    "robot": {
+      "physxArticulation:solverPositionIterationCount": 64,
+      "physxArticulation:solverVelocityIterationCount": 4
+    }
+  },
+  "shape_materials": {
+    "fruit": [
+      {
+        "material": "/World/Crop/SoftFruit/F_R02_P03_T02_02/Surface",
+        "physics:staticFriction": 0.2530447244644165,
+        "physics:dynamicFriction": 0.19911715388298035,
+        "physics:restitution": 0.0,
+        "physxMaterial:frictionCombineMode": "average",
+        "physxCollision:contactOffset": 9.999999747378752e-05,
+        "physxCollision:restOffset": 0.0,
+        "physxCollision:torsionalPatchRadius": 0.0,
+        "physxCollision:minTorsionalPatchRadius": 0.0,
+        "shape": "/World/Crop/SoftFruit/F_R02_P03_T02_02/Patch00/Contact",
+        "shape_count": 1
+      }
+    ],
+    "index_housing": [
+      {
+        "material": "/World/Robot/Materials/Housing",
+        "physics:staticFriction": 0.44999998807907104,
+        "physics:dynamicFriction": 0.3199999928474426,
+        "physics:restitution": 0.0,
+        "physxMaterial:frictionCombineMode": null,
+        "physxCollision:contactOffset": 0.00015999999595806003,
+        "physxCollision:restOffset": 0.0,
+        "physxCollision:torsionalPatchRadius": 0.0,
+        "physxCollision:minTorsionalPatchRadius": 0.0,
+        "shape": "/World/Robot/right_hand_index_link3/OuterSupport",
+        "shape_count": 1
+      }
+    ],
+    "index_pad": [
+      {
+        "material": "/World/Robot/Materials/DragonSkin30",
+        "physics:staticFriction": 4.622951030731201,
+        "physics:dynamicFriction": 4.699999809265137,
+        "physics:restitution": 0.0,
+        "physxMaterial:frictionCombineMode": "multiply",
+        "physxCollision:contactOffset": 0.00015999999595806003,
+        "physxCollision:restOffset": 0.0,
+        "physxCollision:torsionalPatchRadius": 0.004000000189989805,
+        "physxCollision:minTorsionalPatchRadius": 0.0005000000237487257,
+        "shape": "/World/Robot/right_hand_index_link3_pad/OuterSupport",
+        "shape_count": 1
+      }
+    ],
+    "leaf": [
+      {
+        "material": "/World/Crop/HandMaterials/Leaf",
+        "physics:staticFriction": 0.18000000715255737,
+        "physics:dynamicFriction": 0.14000000059604645,
+        "physics:restitution": 0.03999999910593033,
+        "physxMaterial:frictionCombineMode": null,
+        "physxCollision:contactOffset": 0.0005000000237487257,
+        "physxCollision:restOffset": 0.0,
+        "physxCollision:torsionalPatchRadius": 0.0,
+        "physxCollision:minTorsionalPatchRadius": 0.0,
+        "shape": "/World/Crop/Context/SimLeaf/L_R02_P03_18/Contacts/Blade0",
+        "shape_count": 13
+      }
+    ],
+    "pedicel": [
+      {
+        "material": "/World/Crop/HandMaterials/Pedicel",
+        "physics:staticFriction": 0.25,
+        "physics:dynamicFriction": 0.1899999976158142,
+        "physics:restitution": 0.03999999910593033,
+        "physxMaterial:frictionCombineMode": null,
+        "physxCollision:contactOffset": 0.0005000000237487257,
+        "physxCollision:restOffset": 0.0,
+        "physxCollision:torsionalPatchRadius": 0.0,
+        "physxCollision:minTorsionalPatchRadius": 0.0,
+        "shape": "/World/Crop/Context/SimPedicel/P_R02_P03_T02_02/Rod0",
+        "shape_count": 1
+      }
+    ]
+  },
+  "joint_friction": {
+    "order": [
+      "static_effort",
+      "dynamic_effort",
+      "viscous_coefficient"
+    ],
+    "nonzero_counts": [
+      56,
+      56,
+      56
+    ],
+    "native_values": {
+      "L1_Joint": [
+        0.46000000834465027,
+        0.4000000059604645,
+        0.25
+      ],
+      "R1_Joint": [
+        0.46000000834465027,
+        0.4000000059604645,
+        0.25
+      ],
+      "L2_Joint": [
+        0.46000000834465027,
+        0.4000000059604645,
+        0.25
+      ],
+      "R2_Joint": [
+        0.46000000834465027,
+        0.4000000059604645,
+        0.25
+      ],
+      "L3_Joint": [
+        0.2070000022649765,
+        0.18000000715255737,
+        0.11999999731779099
+      ],
+      "R3_Joint": [
+        0.2070000022649765,
+        0.18000000715255737,
+        0.11999999731779099
+      ],
+      "L4_Joint": [
+        0.2070000022649765,
+        0.18000000715255737,
+        0.11999999731779099
+      ],
+      "R4_Joint": [
+        0.2070000022649765,
+        0.18000000715255737,
+        0.11999999731779099
+      ],
+      "L5_Joint": [
+        0.2070000022649765,
+        0.18000000715255737,
+        0.11999999731779099
+      ],
+      "R5_Joint": [
+        0.2070000022649765,
+        0.18000000715255737,
+        0.11999999731779099
+      ],
+      "L6_Joint": [
+        0.10350000113248825,
+        0.09000000357627869,
+        0.05999999865889549
+      ],
+      "R6_Joint": [
+        0.10350000113248825,
+        0.09000000357627869,
+        0.05999999865889549
+      ],
+      "L7_Joint": [
+        0.10350000113248825,
+        0.09000000357627869,
+        0.05999999865889549
+      ],
+      "R7_Joint": [
+        0.10350000113248825,
+        0.09000000357627869,
+        0.05999999865889549
+      ],
+      "left_hand_thumb_joint0": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_index_joint0": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_middle_joint0": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_ring_joint0": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_little_joint0": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_thumb_joint0": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_index_joint0": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_middle_joint0": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_ring_joint0": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_little_joint0": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_thumb_joint1": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_index_joint1": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_middle_joint1": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_ring_joint1": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_little_joint1": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_thumb_joint1": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_index_joint1": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_middle_joint1": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_ring_joint1": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_little_joint1": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_thumb_joint2": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_index_joint2": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_middle_joint2": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_ring_joint2": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_little_joint2": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_thumb_joint2": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_index_joint2": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_middle_joint2": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_ring_joint2": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_little_joint2": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_thumb_joint3": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "left_hand_index_joint3": [
+        0.0005750000127591193,
+        0.0005000000237487257,
+        0.0010000000474974513
+      ],
+      "left_hand_middle_joint3": [
+        0.0005750000127591193,
+        0.0005000000237487257,
+        0.0010000000474974513
+      ],
+      "left_hand_ring_joint3": [
+        0.0005750000127591193,
+        0.0005000000237487257,
+        0.0010000000474974513
+      ],
+      "left_hand_little_joint3": [
+        0.0005750000127591193,
+        0.0005000000237487257,
+        0.0010000000474974513
+      ],
+      "right_hand_thumb_joint3": [
+        0.003449999960139394,
+        0.003000000026077032,
+        0.004999999888241291
+      ],
+      "right_hand_index_joint3": [
+        0.0005750000127591193,
+        0.0005000000237487257,
+        0.0010000000474974513
+      ],
+      "right_hand_middle_joint3": [
+        0.0005750000127591193,
+        0.0005000000237487257,
+        0.0010000000474974513
+      ],
+      "right_hand_ring_joint3": [
+        0.0005750000127591193,
+        0.0005000000237487257,
+        0.0010000000474974513
+      ],
+      "right_hand_little_joint3": [
+        0.0005750000127591193,
+        0.0005000000237487257,
+        0.0010000000474974513
+      ],
+      "left_hand_thumb_joint4": [
+        0.0005750000127591193,
+        0.0005000000237487257,
+        0.0010000000474974513
+      ],
+      "left_hand_index_link3_compliance": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "left_hand_middle_link3_compliance": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "left_hand_ring_link3_compliance": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "left_hand_little_link3_compliance": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right_hand_thumb_joint4": [
+        0.0005750000127591193,
+        0.0005000000237487257,
+        0.0010000000474974513
+      ],
+      "right_hand_index_link3_compliance": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right_hand_middle_link3_compliance": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right_hand_ring_link3_compliance": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right_hand_little_link3_compliance": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "left_hand_thumb_link4_compliance": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right_hand_thumb_link4_compliance": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "legacy_dimensionless": {
+      "L1_Joint": 0.0,
+      "R1_Joint": 0.0,
+      "L2_Joint": 0.0,
+      "R2_Joint": 0.0,
+      "L3_Joint": 0.0,
+      "R3_Joint": 0.0,
+      "L4_Joint": 0.0,
+      "R4_Joint": 0.0,
+      "L5_Joint": 0.0,
+      "R5_Joint": 0.0,
+      "L6_Joint": 0.0,
+      "R6_Joint": 0.0,
+      "L7_Joint": 0.0,
+      "R7_Joint": 0.0,
+      "left_hand_thumb_joint0": 0.0,
+      "left_hand_index_joint0": 0.0,
+      "left_hand_middle_joint0": 0.0,
+      "left_hand_ring_joint0": 0.0,
+      "left_hand_little_joint0": 0.0,
+      "right_hand_thumb_joint0": 0.0,
+      "right_hand_index_joint0": 0.0,
+      "right_hand_middle_joint0": 0.0,
+      "right_hand_ring_joint0": 0.0,
+      "right_hand_little_joint0": 0.0,
+      "left_hand_thumb_joint1": 0.0,
+      "left_hand_index_joint1": 0.0,
+      "left_hand_middle_joint1": 0.0,
+      "left_hand_ring_joint1": 0.0,
+      "left_hand_little_joint1": 0.0,
+      "right_hand_thumb_joint1": 0.0,
+      "right_hand_index_joint1": 0.0,
+      "right_hand_middle_joint1": 0.0,
+      "right_hand_ring_joint1": 0.0,
+      "right_hand_little_joint1": 0.0,
+      "left_hand_thumb_joint2": 0.0,
+      "left_hand_index_joint2": 0.0,
+      "left_hand_middle_joint2": 0.0,
+      "left_hand_ring_joint2": 0.0,
+      "left_hand_little_joint2": 0.0,
+      "right_hand_thumb_joint2": 0.0,
+      "right_hand_index_joint2": 0.0,
+      "right_hand_middle_joint2": 0.0,
+      "right_hand_ring_joint2": 0.0,
+      "right_hand_little_joint2": 0.0,
+      "left_hand_thumb_joint3": 0.0,
+      "left_hand_index_joint3": 0.0,
+      "left_hand_middle_joint3": 0.0,
+      "left_hand_ring_joint3": 0.0,
+      "left_hand_little_joint3": 0.0,
+      "right_hand_thumb_joint3": 0.0,
+      "right_hand_index_joint3": 0.0,
+      "right_hand_middle_joint3": 0.0,
+      "right_hand_ring_joint3": 0.0,
+      "right_hand_little_joint3": 0.0,
+      "left_hand_thumb_joint4": 0.0,
+      "left_hand_index_link3_compliance": 0.0,
+      "left_hand_middle_link3_compliance": 0.0,
+      "left_hand_ring_link3_compliance": 0.0,
+      "left_hand_little_link3_compliance": 0.0,
+      "right_hand_thumb_joint4": 0.0,
+      "right_hand_index_link3_compliance": 0.0,
+      "right_hand_middle_link3_compliance": 0.0,
+      "right_hand_ring_link3_compliance": 0.0,
+      "right_hand_little_link3_compliance": 0.0,
+      "left_hand_thumb_link4_compliance": 0.0,
+      "right_hand_thumb_link4_compliance": 0.0
+    }
+  },
+  "episodes": [
+    {
+      "actors": 782,
+      "plant_fruits": 27,
+      "filter_relations": 3,
+      "max_pose_error": 0.0,
+      "max_velocity_error": 0.0
+    },
+    {
+      "actors": 782,
+      "plant_fruits": 27,
+      "filter_relations": 3,
+      "max_pose_error": 0.0,
+      "max_velocity_error": 0.0
+    }
+  ]
+}

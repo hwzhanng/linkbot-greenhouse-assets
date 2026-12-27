@@ -1,0 +1,95 @@
+Loading user config located at: '/home/descfly/linkagent/physics/.tools/isaac/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/user.config.json'
+[Info] [carb] Logging to file: /home/descfly/linkagent/physics/.tools/isaac/lib/python3.11/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261123_105300.log
+2026-11-23T02:53:00Z [0ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: '/home/descfly/linkagent/physics/.tools/isaac/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/a80ea1b3-4d85-4056-8ded1094-0bca4b4f.dmp'
+2026-11-23T02:53:00Z [0ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: '/home/descfly/linkagent/physics/.tools/isaac/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/9c4fd8fc-5164-4c46-a2e844b7-bfe68375.dmp'
+2026-11-23T02:53:00Z [0ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: '/home/descfly/linkagent/physics/.tools/isaac/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/8cfdde07-f359-4ccd-537407a1-05b3dd72.dmp'
+2026-11-23T02:53:00Z [1ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: '/home/descfly/linkagent/physics/.tools/isaac/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/7f577a72-5323-4d94-b7669397-d0cc2cac.dmp'
+2026-11-23T02:53:01Z [473ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-11-23T02:53:01Z [662ms] [Warning] [omni.platforminfo.plugin] failed to open the default display.  Can't verify X Server version.
+2026-11-23T02:53:01Z [762ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-11-23T02:53:01Z [767ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-11-23T02:53:03Z [2,651ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: AMD Ryzen 9 9950X3D 16-Core Processor (RADV RAPHAEL_MENDOCINO)
+2026-11-23T02:53:03Z [2,651ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: AMD Ryzen 9 9950X3D 16-Core Processor (RADV RAPHAEL_MENDOCINO)
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 595.84        | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5090          | Yes: 0 |     | 32607   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2b85      | dc902398.. |
+|     |                                  |        |     |            | 1         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | AMD Ryzen 9 9950X3D 16-Core Pr.. |        |     | 22004   MB | 1002      | 0          |
+|     |                                  |        |     |            | 13c0      | 00000000.. |
+|     |                                  |        |     |            | 73        |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 7.0.0-31-generic
+| Processor: AMD Ryzen 9 9950X3D 16-Core Processor
+| Cores: 16 | Logical Cores[INFO][AppLauncher]: Using device: cpu
+[INFO][AppLauncher]: Loading experience file: /home/descfly/linkagent/physics/.tools/isaac/lib/python3.11/site-packages/isaaclab/apps/isaaclab.python.headless.kit
+
+[36m======================================================================================[0m
+[36m[1m[INFO][IsaacLab]: Logging to file: /tmp/isaaclab/logs/isaaclab_2026-11-23_10-53-03.log[0m
+[36m======================================================================================[0m
+
+chosen mount 90.0 [0, 0, 33]
+Running crop960 base [-2.468835  -3.733473   1.2449998]
+physics time 0.0
+load 0 peak speed 0.14153330028057098 pairs 0 largest Ns []
+initial contact []
+load 1 peak speed 0.16548006236553192 pairs 0 largest Ns []
+load 4 peak speed 0.21408823132514954 pairs 0 largest Ns []
+load 12 peak speed 0.29901278018951416 pairs 0 largest Ns []
+load 36 peak speed 0.14104421436786652 pairs 0 largest Ns []
+load 72 peak speed 0.030567675828933716 pairs 0 largest Ns []
+load 160 peak speed 0.005837823264300823 pairs 0 largest Ns []
+load 240 peak speed 0.005479809362441301 pairs 0 largest Ns []
+load 480 peak speed 0.35126230120658875 pairs 0 largest Ns []
+load 720 peak speed 1.1326868534088135 pairs 0 largest Ns []
+physics time 1.0
+load 960 peak speed 0.3237966299057007 pairs 0 largest Ns []
+load 1200 peak speed 1.1145907640457153 pairs 1 largest Ns [('P_R02_P03_T02_04', 0.26142340732084984)]
+load 1440 peak speed 0.7232934832572937 pairs 1 largest Ns [('P_R02_P03_T02_04', 1.6579901062098648), ('T_R02_P03_T02', 0.5667698886109851)]
+load 1680 peak speed 2.0947959423065186 pairs 1 largest Ns [('P_R02_P03_T02_04', 2.2806266481216486), ('T_R02_P03_T02', 0.5667698886109851)]
+physics time 2.0
+load 1920 peak speed 0.3657379150390625 pairs 2 largest Ns [('P_R02_P03_T02_04', 2.882917410265007), ('T_R02_P03_T02', 0.5667698886109851)]
+load 2160 peak speed 0.9674983024597168 pairs 3 largest Ns [('P_R02_P03_T02_04', 3.688584935722771), ('F_R02_P03_T02_02', 1.3466033577099603)]
+load 2400 peak speed 0.5459000468254089 pairs 3 largest Ns [('P_R02_P03_T02_04', 4.605200393102567), ('F_R02_P03_T02_02', 2.770574792036255)]
+load 2640 peak speed 0.572478711605072 pairs 3 largest Ns [('P_R02_P03_T02_04', 5.744384549589331), ('F_R02_P03_T02_02', 4.369866829819308)]
+physics time 3.0
+load 2880 peak speed 0.399995356798172 pairs 3 largest Ns [('P_R02_P03_T02_04', 7.177136165368407), ('F_R02_P03_T02_02', 6.034170321453941)]
+load 3120 peak speed 1.498431921005249 pairs 4 largest Ns [('P_R02_P03_T02_04', 9.723253050541748), ('F_R02_P03_T02_02', 7.623102801433019)]
+load 3360 peak speed 1.4998764991760254 pairs 3 largest Ns [('P_R02_P03_T02_04', 11.467636981220796), ('F_R02_P03_T02_02', 9.254749588072203)]
+load 3600 peak speed 1.2507092952728271 pairs 0 largest Ns [('P_R02_P03_T02_04', 11.757631081715775), ('F_R02_P03_T02_02', 9.355590954156947)]
+physics time 4.0
+load 3840 peak speed 0.9185550212860107 pairs 0 largest Ns [('P_R02_P03_T02_04', 11.757631081715775), ('F_R02_P03_T02_02', 9.355590954156947)]
+load 4080 peak speed 0.9685148000717163 pairs 0 largest Ns [('P_R02_P03_T02_04', 11.757631081715775), ('F_R02_P03_T02_02', 9.355590954156947)]
+load 4320 peak speed 0.3499614894390106 pairs 1 largest Ns [('P_R02_P03_T02_04', 11.757631081715775), ('F_R02_P03_T02_02', 9.355590954156947)]
+load 4560 peak speed 1.3130639791488647 pairs 0 largest Ns [('P_R02_P03_T02_04', 11.757631081715775), ('F_R02_P03_T02_02', 9.355590954156947)]
+physics time 5.0
+load 4800 peak speed 1.4401652812957764 pairs 0 largest Ns [('P_R02_P03_T02_04', 11.757631081715775), ('F_R02_P03_T02_02', 9.355590954156947)]
+load 5040 peak speed 1.9242075681686401 pairs 0 largest Ns [('P_R02_P03_T02_04', 11.757631081715775), ('F_R02_P03_T02_02', 9.355590954156947)]
+load 5280 peak speed 2.0122649669647217 pairs 0 largest Ns [('P_R02_P03_T02_04', 11.757631081715775), ('F_R02_P03_T02_02', 9.355590954156947)]
+load 5520 peak speed 0.12661625444889069 pairs 0 largest Ns [('P_R02_P03_T02_04', 11.757631081715775), ('F_R02_P03_T02_02', 9.355590954156947)]
+crop960 R02-P03/T02.02 3.4135416666666667 5680
+: 32
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 61917 | Free Memory: 48182
+| Total Page/Swap (MB): 8191 | Free Page/Swap: 4468
+|---------------------------------------------------------------------------------------------|
+2026-11-23T02:53:03Z [2,882ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+2026-11-23T02:53:03Z [2,882ms] [Warning] [gpu.foundation.plugin] Detected IOMMU is enabled. Running CUDA peer-to-peer bandwidth and latency validation.
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0 
+     0 1529.29 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0 
+     0   0.83 
+
+   CPU     0 
+     0   1.70 
+2026-11-23T02:53:03Z [3,033ms] [Warning] [omni.kvdb.plugin] Disabling key-value database because another kit process is locking it
+2026-11-23T02:53:30Z [29,699ms] [Warning] [omni.physx.plugin] Detected a rigid at /World/Crop/Context/SimBranch/B_R02_P03_0 with more than 4 velocity iterations being added to a TGS scene.The related behavior changed recently, please consult the changelog. This warning will only print once.

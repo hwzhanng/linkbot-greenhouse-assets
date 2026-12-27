@@ -1,0 +1,72 @@
+{
+  "right_hand_thumb_link4": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.6730777277765457,
+    "max_mm": 0.989599821026272,
+    "native_triangle_sweep_p95_mm": 11.751181713437019
+  },
+  "right_hand_index_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.3320301874444936,
+    "max_mm": 0.4104823592671787,
+    "native_triangle_sweep_p95_mm": 11.13181548850298
+  },
+  "right_hand_middle_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.3320301874444936,
+    "max_mm": 0.4104823592671787,
+    "native_triangle_sweep_p95_mm": 11.13181548850298
+  },
+  "right_hand_ring_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.32799093953904873,
+    "max_mm": 0.4066445755064804,
+    "native_triangle_sweep_p95_mm": 11.131800476915254
+  },
+  "right_hand_little_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.32799506151921426,
+    "max_mm": 0.4066461159920425,
+    "native_triangle_sweep_p95_mm": 11.131829398509934
+  },
+  "left_hand_thumb_link4": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.6717127915741089,
+    "max_mm": 0.9946007410870684,
+    "native_triangle_sweep_p95_mm": 11.674590556749425
+  },
+  "left_hand_index_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.33671795037499896,
+    "max_mm": 0.4114449856580903,
+    "native_triangle_sweep_p95_mm": 11.137689218674089
+  },
+  "left_hand_middle_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.33671795037499896,
+    "max_mm": 0.4114449856580903,
+    "native_triangle_sweep_p95_mm": 11.137689218674089
+  },
+  "left_hand_ring_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.33671795037499896,
+    "max_mm": 0.4114449856580903,
+    "native_triangle_sweep_p95_mm": 11.137689218674089
+  },
+  "left_hand_little_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.33671795037499896,
+    "max_mm": 0.4114449856580903,
+    "native_triangle_sweep_p95_mm": 11.137689218674089
+  }
+}

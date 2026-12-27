@@ -1,0 +1,51 @@
+#usda 1.0
+(
+    defaultPrim = "Robot"
+    subLayers = [@robot.usdc@]
+)
+over "Robot"
+{
+    over "Joints"
+    {
+        over "right_hand_thumb_joint4"
+        {
+            float physxJoint:armature = 0.00015
+        }
+        over "right_hand_index_joint3"
+        {
+            float physxJoint:armature = 0.00015
+        }
+        over "right_hand_middle_joint3"
+        {
+            float physxJoint:armature = 0.00015
+        }
+        over "right_hand_ring_joint3"
+        {
+            float physxJoint:armature = 0.00015
+        }
+        over "right_hand_little_joint3"
+        {
+            float physxJoint:armature = 0.00015
+        }
+        over "left_hand_thumb_joint4"
+        {
+            float physxJoint:armature = 0.00015
+        }
+        over "left_hand_index_joint3"
+        {
+            float physxJoint:armature = 0.00015
+        }
+        over "left_hand_middle_joint3"
+        {
+            float physxJoint:armature = 0.00015
+        }
+        over "left_hand_ring_joint3"
+        {
+            float physxJoint:armature = 0.00015
+        }
+        over "left_hand_little_joint3"
+        {
+            float physxJoint:armature = 0.00015
+        }
+    }
+}

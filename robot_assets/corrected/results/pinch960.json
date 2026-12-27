@@ -1,0 +1,281 @@
+[
+  {
+    "fruit": "R01-P01/T03.05",
+    "maturity": "Mature green",
+    "plateaus": [
+      {
+        "applied_N": 0.2,
+        "measured_N": [
+          0.19979894161224365,
+          0.1946769505739212
+        ],
+        "pad_compression_mm": [
+          0.016662633046507835,
+          0.016654886305332184
+        ],
+        "carriage_closure_mm": 0.0,
+        "fruit_closure_rel_to_0p2N_mm": 0.0
+      },
+      {
+        "applied_N": 2.45,
+        "measured_N": [
+          2.448164463043213,
+          2.3976144790649414
+        ],
+        "pad_compression_mm": [
+          0.20435716211795807,
+          0.20435959100723267
+        ],
+        "carriage_closure_mm": 0.49712806940078735,
+        "fruit_closure_rel_to_0p2N_mm": 0.1217288225889206,
+        "spring_force_N": [
+          2.452285945415497,
+          2.452315092086792
+        ]
+      },
+      {
+        "applied_N": 10,
+        "measured_N": [
+          9.992841720581055,
+          9.796717643737793
+        ],
+        "pad_compression_mm": [
+          0.8272873163223267,
+          0.8259376883506775
+        ],
+        "carriage_closure_mm": 2.211256980895996,
+        "fruit_closure_rel_to_0p2N_mm": 0.5913496017456055,
+        "spring_force_N": [
+          9.92744779586792,
+          9.91125226020813
+        ]
+      },
+      {
+        "applied_N": 20,
+        "measured_N": [
+          19.99049949645996,
+          19.604379653930664
+        ],
+        "pad_compression_mm": [
+          1.6513551473617554,
+          1.641196608543396
+        ],
+        "carriage_closure_mm": 4.527172088623047,
+        "fruit_closure_rel_to_0p2N_mm": 1.2679375410079956,
+        "spring_force_N": [
+          19.816261768341064,
+          19.694359302520752
+        ]
+      },
+      {
+        "applied_N": 0,
+        "measured_N": [
+          0.0,
+          0.0
+        ],
+        "pad_compression_mm": [
+          8.063572067840141e-07,
+          1.6065371255535865e-06
+        ],
+        "carriage_closure_mm": -0.08184008300304413,
+        "fruit_closure_rel_to_0p2N_mm": -0.04852497950196266
+      }
+    ],
+    "projected_normal_within_15pct": [
+      true,
+      true,
+      true
+    ],
+    "spring_within_15pct": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "fruit": "R01-P01/T03.02",
+    "maturity": "Pink",
+    "plateaus": [
+      {
+        "applied_N": 0.2,
+        "measured_N": [
+          0.19952641427516937,
+          0.19590991735458374
+        ],
+        "pad_compression_mm": [
+          0.01664498820900917,
+          0.01662437617778778
+        ],
+        "carriage_closure_mm": 0.0,
+        "fruit_closure_rel_to_0p2N_mm": 0.0
+      },
+      {
+        "applied_N": 2.45,
+        "measured_N": [
+          2.448498010635376,
+          2.3994665145874023
+        ],
+        "pad_compression_mm": [
+          0.20450270175933838,
+          0.20453089475631714
+        ],
+        "carriage_closure_mm": 0.7231972217559814,
+        "fruit_closure_rel_to_0p2N_mm": 0.34743303060531616,
+        "spring_force_N": [
+          2.4540324211120605,
+          2.4543707370758057
+        ]
+      },
+      {
+        "applied_N": 10,
+        "measured_N": [
+          9.9931058883667,
+          9.789807319641113
+        ],
+        "pad_compression_mm": [
+          0.8260014057159424,
+          0.796546220779419
+        ],
+        "carriage_closure_mm": 3.4459943771362305,
+        "fruit_closure_rel_to_0p2N_mm": 1.8567163944244385,
+        "spring_force_N": [
+          9.912016868591309,
+          9.558554649353027
+        ]
+      },
+      {
+        "applied_N": 20,
+        "measured_N": [
+          19.973161697387695,
+          19.581052780151367
+        ],
+        "pad_compression_mm": [
+          1.6436972618103027,
+          1.61864173412323
+        ],
+        "carriage_closure_mm": 7.268807411193848,
+        "fruit_closure_rel_to_0p2N_mm": 4.039737701416016,
+        "spring_force_N": [
+          19.724367141723633,
+          19.42370080947876
+        ]
+      },
+      {
+        "applied_N": 0,
+        "measured_N": [
+          0.0,
+          0.0
+        ],
+        "pad_compression_mm": [
+          8.06337254743994e-07,
+          -0.0
+        ],
+        "carriage_closure_mm": -0.15065661072731018,
+        "fruit_closure_rel_to_0p2N_mm": -0.117388054728508
+      }
+    ],
+    "projected_normal_within_15pct": [
+      true,
+      true,
+      true
+    ],
+    "spring_within_15pct": [
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "fruit": "R02-P03/T02.02",
+    "maturity": "Red",
+    "plateaus": [
+      {
+        "applied_N": 0.2,
+        "measured_N": [
+          0.2006569653749466,
+          0.1939723938703537
+        ],
+        "pad_compression_mm": [
+          0.01672535389661789,
+          0.01667228899896145
+        ],
+        "carriage_closure_mm": 0.0,
+        "fruit_closure_rel_to_0p2N_mm": 0.0
+      },
+      {
+        "applied_N": 2.45,
+        "measured_N": [
+          2.4488778114318848,
+          2.3898227214813232
+        ],
+        "pad_compression_mm": [
+          0.20461855828762054,
+          0.2045821100473404
+        ],
+        "carriage_closure_mm": 0.8955671191215515,
+        "fruit_closure_rel_to_0p2N_mm": 0.5197640657424927,
+        "spring_force_N": [
+          2.4554226994514465,
+          2.4549853205680847
+        ]
+      },
+      {
+        "applied_N": 10,
+        "measured_N": [
+          9.994544982910156,
+          9.805435180664062
+        ],
+        "pad_compression_mm": [
+          0.8239601850509644,
+          0.808587372303009
+        ],
+        "carriage_closure_mm": 4.530269622802734,
+        "fruit_closure_rel_to_0p2N_mm": 2.931119918823242,
+        "spring_force_N": [
+          9.887522220611572,
+          9.703048467636108
+        ]
+      },
+      {
+        "applied_N": 20,
+        "measured_N": [
+          19.991762161254883,
+          19.62887191772461
+        ],
+        "pad_compression_mm": [
+          1.6359564065933228,
+          1.6175062656402588
+        ],
+        "carriage_closure_mm": 9.726306915283203,
+        "fruit_closure_rel_to_0p2N_mm": 6.506241798400879,
+        "spring_force_N": [
+          19.631476879119873,
+          19.410075187683105
+        ]
+      },
+      {
+        "applied_N": 0,
+        "measured_N": [
+          0.0,
+          0.0
+        ],
+        "pad_compression_mm": [
+          8.063572067840141e-07,
+          1.6071766140157706e-06
+        ],
+        "carriage_closure_mm": -0.23366668820381165,
+        "fruit_closure_rel_to_0p2N_mm": -0.20027145743370056
+      }
+    ],
+    "projected_normal_within_15pct": [
+      true,
+      true,
+      true
+    ],
+    "spring_within_15pct": [
+      true,
+      true,
+      true
+    ]
+  }
+]

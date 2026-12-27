@@ -1,0 +1,18 @@
+{
+  "fixed_base": false,
+  "mass_kg": 70.0,
+  "quiet": {
+    "mean_normal_N": 686.6924023479223,
+    "cop_x_m": 0.0002427336092555788,
+    "min_loaded_contacts": 3,
+    "root_x_m": 9.130691614700481e-06
+  },
+  "push_60N_at_1m": {
+    "mean_normal_N": 686.7080994606018,
+    "cop_x_m": 0.08767761435577888,
+    "min_loaded_contacts": 3,
+    "root_x_m": 5.2986156855088966e-05
+  },
+  "observed_cop_shift_m": 0.0874348807465233,
+  "expected_rigid_shift_m": 0.0873743993010048
+}

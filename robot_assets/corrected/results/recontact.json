@@ -1,0 +1,20 @@
+{
+  "Leaf": {
+    "pair": [
+      "L_R02_P03_0",
+      "L_R02_P03_1"
+    ],
+    "filtered_impulse_Ns": 0,
+    "recontact_impulse_Ns": 0.01860639607667977,
+    "native_points": 9
+  },
+  "Fruit": {
+    "pair": [
+      "F_R02_P03_T01_01",
+      "F_R02_P03_T01_02"
+    ],
+    "filtered_impulse_Ns": 0,
+    "recontact_impulse_Ns": 29.835902736803778,
+    "native_points": 356
+  }
+}

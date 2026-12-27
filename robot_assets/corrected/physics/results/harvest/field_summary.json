@@ -1,0 +1,55 @@
+{
+  "versions": {
+    "isaaclab": "2.3.2",
+    "dynamics_isaac_sim": "5.1",
+    "rtx_isaac_sim": "6.0.1"
+  },
+  "sites": 132,
+  "views": 264,
+  "missing_proposal": {},
+  "attempts": 132,
+  "solver_hz": 240,
+  "panels": 12,
+  "recorded_30hz_batch_frames": 2184,
+  "unique_on_vine_nonlinear_fruit": 2992,
+  "outcomes": {
+    "detached_without_sustained_hold": 35,
+    "detached_before_grip": 4,
+    "held_and_withdrawn": 74,
+    "insufficient_outward_travel": 2,
+    "remained_attached": 17
+  },
+  "by_asset_maturity": {
+    "Deep red": {
+      "attempts": 11,
+      "held": 7
+    },
+    "Pink": {
+      "attempts": 7,
+      "held": 1
+    },
+    "Red": {
+      "attempts": 114,
+      "held": 66
+    }
+  },
+  "neighboring_fruit_touched": 66,
+  "other_fruit_detached": 134,
+  "plants_with_other_fruit_detached": 45,
+  "pre_approach_detachments": 1,
+  "held_without_neighbor_contact_or_collateral_detachment": 29,
+  "correct_red_held_without_neighbor_contact_or_collateral_detachment": 25,
+  "localization_error_mm_median": 5.517337402047749,
+  "localization_error_mm_p90": 10.429908273535125,
+  "any_pad_exceeded_20N": 108,
+  "maximum_pad_contact_N": 186.20080870228475,
+  "confirmed_unique_recontacts": {
+    "Fruit / Leaf": 56,
+    "Fruit / Fruit": 10,
+    "Leaf / Pedicel": 39,
+    "Leaf / Truss": 10,
+    "Pedicel / Truss": 1,
+    "Fruit / Pedicel": 1
+  },
+  "scoring": "Target detached after approach, bilateral target contact above 0.1 N for more than 70% of last 0.45 s, outward motion above 75 mm, fitted fruit center error below 45 mm. Damage was not scored."
+}

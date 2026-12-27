@@ -1,0 +1,77 @@
+{
+  "isaac_lab": "2.3.2",
+  "isaac_sim_physics": "5.1",
+  "solver": "PhysX CPU TGS",
+  "world_fixed": true,
+  "standalone_floor_top_z_m": -1.2515000104904175,
+  "home_whole_com_height_m": {
+    "old": 0.8659551300623982,
+    "70kg": 0.47846850336090285
+  },
+  "fixed_mount_comparison": {
+    "max_rotary_difference_rad": 2.905726432800293e-07,
+    "max_pad_travel_difference_m": 4.052049007441383e-08,
+    "max_wrist_force_component_difference_N": 0.0001392066478729248,
+    "max_wrist_moment_component_difference_Nm": 5.125999450683594e-06,
+    "matched_joint_commands": true
+  },
+  "greenhouse": {
+    "old": {
+      "hz": 960,
+      "steps": 5568,
+      "id": "R02-P03/T02.02",
+      "plants_fruits": 27,
+      "detach_s": 3.6166666666666667,
+      "ground": [
+        "/World/Crop/Context/Drain_trough___rolled_lips_001/Bent_sheet_001",
+        "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface"
+      ],
+      "fractures": {
+        "AZ_R02_P03_T02_02": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": -0.00036058714613318443,
+          "relative_twist_deg": 8.364317893981934,
+          "tension_N": 12.538214683532715,
+          "limit_N": 12.384576797485352
+        }
+      },
+      "target_max_single_link_normal_N": 11.848292952062327,
+      "total_target_normal_impulse_Ns": 19.071330474558156,
+      "held_at_exit": false,
+      "asset_sha256": "6069e8b9e531e91b63b64ce80c1e30dfa37fce5657e2d56b6e77a54d2253d870"
+    },
+    "70kg": {
+      "hz": 960,
+      "steps": 5568,
+      "id": "R02-P03/T02.02",
+      "plants_fruits": 27,
+      "detach_s": 3.4135416666666667,
+      "ground": [
+        "/World/Crop/Context/Coir_slab___slab_02_001/Coir___uneven_bed_002",
+        "/World/Crop/Context/Drain_trough___rolled_lips_001/Bent_sheet_001",
+        "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface"
+      ],
+      "fractures": {
+        "AZ_R02_P03_T02_04": {
+          "mechanism": "bending",
+          "torsion_Nm": -0.004638685379177332,
+          "relative_twist_deg": 100.11968994140625,
+          "tension_N": 0.0,
+          "limit_N": 14.067533493041992
+        },
+        "AZ_R02_P03_T02_02": {
+          "mechanism": "twist_pull",
+          "torsion_Nm": 0.000996859627775848,
+          "relative_twist_deg": 23.123537063598633,
+          "tension_N": 12.209817886352539,
+          "limit_N": 12.181230545043945
+        }
+      },
+      "target_max_single_link_normal_N": 13.681399878994156,
+      "total_target_normal_impulse_Ns": 9.355591109266651,
+      "held_at_exit": false,
+      "asset_sha256": "f44e075beb947b0cc5b23f6826b127f75ddcacaac75a5e8ac76dd0954d3a1729"
+    }
+  },
+  "unweighed": true
+}

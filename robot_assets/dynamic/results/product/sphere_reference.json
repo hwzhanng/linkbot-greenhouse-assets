@@ -1,0 +1,72 @@
+{
+  "right_hand_thumb_link4": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.06546391291960481,
+    "max_mm": 0.3552836919849117,
+    "native_triangle_sweep_p95_mm": 11.751181713437019
+  },
+  "right_hand_index_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.05675254627997065,
+    "max_mm": 0.15276427195076367,
+    "native_triangle_sweep_p95_mm": 11.13181548850298
+  },
+  "right_hand_middle_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.05675254627997065,
+    "max_mm": 0.15276427195076367,
+    "native_triangle_sweep_p95_mm": 11.13181548850298
+  },
+  "right_hand_ring_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.05673871994526156,
+    "max_mm": 0.15532086444992876,
+    "native_triangle_sweep_p95_mm": 11.131800476915254
+  },
+  "right_hand_little_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.0567362639726016,
+    "max_mm": 0.15637547030448312,
+    "native_triangle_sweep_p95_mm": 11.131829398509934
+  },
+  "left_hand_thumb_link4": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.0538024341106286,
+    "max_mm": 0.11776948916459098,
+    "native_triangle_sweep_p95_mm": 11.674590556749425
+  },
+  "left_hand_index_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.14277725193261576,
+    "max_mm": 0.4222767485995045,
+    "native_triangle_sweep_p95_mm": 11.137689218674089
+  },
+  "left_hand_middle_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.14277874204873514,
+    "max_mm": 0.4222767485995045,
+    "native_triangle_sweep_p95_mm": 11.137689218674089
+  },
+  "left_hand_ring_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.14277874204873514,
+    "max_mm": 0.4215689434427967,
+    "native_triangle_sweep_p95_mm": 11.137689218674089
+  },
+  "left_hand_little_link3": {
+    "total": 117,
+    "converged": 117,
+    "p95_mm": 0.14277874204873514,
+    "max_mm": 0.4222767485995045,
+    "native_triangle_sweep_p95_mm": 11.137689218674089
+  }
+}

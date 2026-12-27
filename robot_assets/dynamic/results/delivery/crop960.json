@@ -1,0 +1,79 @@
+{
+  "asset_sha256": "3d6fa7859bd876c43cfe838f3954d8a55d8e3fd774085b3fdaa412fffe7c6b13",
+  "solver": "1",
+  "site": "R02-P03",
+  "fruit_count": 27,
+  "target": "F_R02_P03_T02_02",
+  "id": "R02-P03/T02.02",
+  "hz": 960,
+  "steps": 5568,
+  "filtered_control": false,
+  "measured_detection": {
+    "center": [
+      -2.248835229572063,
+      -4.443473075404175,
+      1.1695015816218723
+    ],
+    "radius": 0.03797695352401232,
+    "uv": [
+      220.15731879376892,
+      41.6223435850726
+    ],
+    "radius_px": 36.901774114748214,
+    "hue": 3.0,
+    "saturation": 241.0,
+    "visible_red": 0.3398784478728378,
+    "foreground_occlusion": 0.6012155212716223,
+    "eye": [
+      -2.78,
+      -4.6400000000000015,
+      0.9709999999999999
+    ],
+    "score": 0.26847218312111
+  },
+  "detached_at_s": 1.275,
+  "fractures": {
+    "AZ_R02_P03_T02_02": {
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.00013258875696919858,
+      "relative_twist_deg": 3.0755796432495117,
+      "tension_N": 12.950217247009277,
+      "limit_N": 12.457443237304688
+    }
+  },
+  "ground_contacts": [
+    "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface"
+  ],
+  "actor_impulses_Ns": {
+    "L_R02_P03_8": 21.62487948846099,
+    "T_R02_P03_T02": 57.331417875650956,
+    "F_R02_P03_T02_01": 0.15113049523661282,
+    "F_R02_P03_T02_04": 1.5426528961467327,
+    "L_R02_P03_7": 0.20584014864688208,
+    "F_R02_P03_T02_06": 0.7418731936566976
+  },
+  "target_surface_torque_impulse_Nms": 0.0,
+  "rearmed": 8,
+  "first_fruit_xyz": [
+    -2.243077278137207,
+    -4.43914270401001,
+    1.1635650396347046
+  ],
+  "last_fruit_xyz": [
+    -3.1642730236053467,
+    -3.9387576580047607,
+    0.024971213191747665
+  ],
+  "peak_target_displacement_mm": 1570.4927444458008,
+  "physics_steps_s": 27.30145141364533,
+  "physics_p95_ms": 47.62155670014179,
+  "memory_start": {
+    "rss_max_MiB": 3731.61328125,
+    "process_gpu": "655"
+  },
+  "memory_end": {
+    "rss_max_MiB": 3736.53515625,
+    "process_gpu": "655"
+  },
+  "contact_rows": 3970
+}

@@ -1,0 +1,62 @@
+{
+  "S00": {
+    "axial_command_N": 6.0,
+    "transverse_command_N": 0.0,
+    "reported_tension_N": 6.02496862411499
+  },
+  "S01": {
+    "axial_command_N": -6.0,
+    "transverse_command_N": 0.0,
+    "reported_tension_N": 0.0
+  },
+  "S02": {
+    "axial_command_N": 0.0,
+    "transverse_command_N": 6.0,
+    "reported_tension_N": 0.0
+  },
+  "S03": {
+    "axial_command_N": 4.0,
+    "transverse_command_N": 6.0,
+    "reported_tension_N": 4.0166473388671875
+  },
+  "S10": {
+    "axial_command_N": 6.0,
+    "transverse_command_N": 0.0,
+    "reported_tension_N": 6.025484085083008
+  },
+  "S11": {
+    "axial_command_N": -6.0,
+    "transverse_command_N": 0.0,
+    "reported_tension_N": 0.0
+  },
+  "S12": {
+    "axial_command_N": 0.0,
+    "transverse_command_N": 6.0,
+    "reported_tension_N": 0.0
+  },
+  "S13": {
+    "axial_command_N": 4.0,
+    "transverse_command_N": 6.0,
+    "reported_tension_N": 4.016269683837891
+  },
+  "S20": {
+    "axial_command_N": 6.0,
+    "transverse_command_N": 0.0,
+    "reported_tension_N": 6.029707431793213
+  },
+  "S21": {
+    "axial_command_N": -6.0,
+    "transverse_command_N": 0.0,
+    "reported_tension_N": 0.0
+  },
+  "S22": {
+    "axial_command_N": 0.0,
+    "transverse_command_N": 6.0,
+    "reported_tension_N": 0.0
+  },
+  "S23": {
+    "axial_command_N": 4.0,
+    "transverse_command_N": 6.0,
+    "reported_tension_N": 4.006435394287109
+  }
+}

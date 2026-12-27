@@ -1,0 +1,206 @@
+{
+  "definition": "Blender triangle BVH, zero explicit tolerance, source CAD at all nominal URDF coordinate values zero; includes possible touching and internal shells. No collision suppression applied.",
+  "links": 61,
+  "possible_pairs": 1830,
+  "broad_phase_pairs": 134,
+  "intersecting_pairs": 28,
+  "non_direct_pairs": 2,
+  "pairs": [
+    {
+      "a": "L1_Link",
+      "b": "L2_Link",
+      "overlapping_triangle_pairs": 3154,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "L1_Link",
+      "b": "base_link",
+      "overlapping_triangle_pairs": 909,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "L2_Link",
+      "b": "L3_Link",
+      "overlapping_triangle_pairs": 1098,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "L3_Link",
+      "b": "L4_Link",
+      "overlapping_triangle_pairs": 1330,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "L5_Link",
+      "b": "L6_Link",
+      "overlapping_triangle_pairs": 426,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "L6_Link",
+      "b": "L7_Link",
+      "overlapping_triangle_pairs": 1748,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "L7_Link",
+      "b": "L8_Link",
+      "overlapping_triangle_pairs": 441,
+      "direct_joint": "fixed",
+      "same_fixed_assembly": true
+    },
+    {
+      "a": "L7_Link",
+      "b": "left_hand_base_link",
+      "overlapping_triangle_pairs": 265,
+      "direct_joint": null,
+      "same_fixed_assembly": true
+    },
+    {
+      "a": "R1_Link",
+      "b": "R2_Link",
+      "overlapping_triangle_pairs": 2895,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "R1_Link",
+      "b": "base_link",
+      "overlapping_triangle_pairs": 816,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "R2_Link",
+      "b": "R3_Link",
+      "overlapping_triangle_pairs": 1098,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "R3_Link",
+      "b": "R4_Link",
+      "overlapping_triangle_pairs": 1330,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "R5_Link",
+      "b": "R6_Link",
+      "overlapping_triangle_pairs": 435,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "R6_Link",
+      "b": "R7_Link",
+      "overlapping_triangle_pairs": 1162,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "R7_Link",
+      "b": "R8_Link",
+      "overlapping_triangle_pairs": 443,
+      "direct_joint": "fixed",
+      "same_fixed_assembly": true
+    },
+    {
+      "a": "R7_Link",
+      "b": "right_hand_base_link",
+      "overlapping_triangle_pairs": 266,
+      "direct_joint": null,
+      "same_fixed_assembly": true
+    },
+    {
+      "a": "left_hand_index_link0",
+      "b": "left_hand_index_link1",
+      "overlapping_triangle_pairs": 548,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "left_hand_little_link0",
+      "b": "left_hand_little_link1",
+      "overlapping_triangle_pairs": 548,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "left_hand_middle_link0",
+      "b": "left_hand_middle_link1",
+      "overlapping_triangle_pairs": 548,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "left_hand_ring_link0",
+      "b": "left_hand_ring_link1",
+      "overlapping_triangle_pairs": 548,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "left_hand_thumb_link1",
+      "b": "left_hand_thumb_link2",
+      "overlapping_triangle_pairs": 35,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "left_hand_thumb_link3",
+      "b": "left_hand_thumb_link4",
+      "overlapping_triangle_pairs": 534,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "right_hand_index_link0",
+      "b": "right_hand_index_link1",
+      "overlapping_triangle_pairs": 468,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "right_hand_little_link0",
+      "b": "right_hand_little_link1",
+      "overlapping_triangle_pairs": 469,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "right_hand_middle_link0",
+      "b": "right_hand_middle_link1",
+      "overlapping_triangle_pairs": 549,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "right_hand_ring_link0",
+      "b": "right_hand_ring_link1",
+      "overlapping_triangle_pairs": 549,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "right_hand_thumb_link1",
+      "b": "right_hand_thumb_link2",
+      "overlapping_triangle_pairs": 40,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    },
+    {
+      "a": "right_hand_thumb_link3",
+      "b": "right_hand_thumb_link4",
+      "overlapping_triangle_pairs": 539,
+      "direct_joint": "revolute",
+      "same_fixed_assembly": false
+    }
+  ]
+}

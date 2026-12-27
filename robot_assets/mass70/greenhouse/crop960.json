@@ -1,0 +1,92 @@
+{
+  "asset_sha256": "f44e075beb947b0cc5b23f6826b127f75ddcacaac75a5e8ac76dd0954d3a1729",
+  "solver": "1",
+  "site": "R02-P03",
+  "fruit_count": 27,
+  "target": "F_R02_P03_T02_02",
+  "id": "R02-P03/T02.02",
+  "hz": 960,
+  "steps": 5568,
+  "filtered_control": false,
+  "tactile_force_control": false,
+  "tactile_sphere_tracking": true,
+  "fruit_contact_stiffness_N_m": 0.0,
+  "force_retreat_at_s": null,
+  "measured_detection": {
+    "center": [
+      -2.248835229572063,
+      -4.443473075404175,
+      1.1695015816218723
+    ],
+    "radius": 0.03797695352401232,
+    "uv": [
+      220.15731879376892,
+      41.6223435850726
+    ],
+    "radius_px": 36.901774114748214,
+    "hue": 3.0,
+    "saturation": 241.0,
+    "visible_red": 0.3398784478728378,
+    "foreground_occlusion": 0.6012155212716223,
+    "eye": [
+      -2.78,
+      -4.6400000000000015,
+      0.9709999999999999
+    ],
+    "score": 0.26847218312111
+  },
+  "detached_at_s": 3.4135416666666667,
+  "fractures": {
+    "AZ_R02_P03_T02_04": {
+      "mechanism": "bending",
+      "torsion_Nm": -0.004638685379177332,
+      "relative_twist_deg": 100.11968994140625,
+      "tension_N": 0.0,
+      "limit_N": 14.067533493041992
+    },
+    "AZ_R02_P03_T02_02": {
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.000996859627775848,
+      "relative_twist_deg": 23.123537063598633,
+      "tension_N": 12.209817886352539,
+      "limit_N": 12.181230545043945
+    }
+  },
+  "ground_contacts": [
+    "/World/Crop/Context/Coir_slab___slab_02_001/Coir___uneven_bed_002",
+    "/World/Crop/Context/Drain_trough___rolled_lips_001/Bent_sheet_001",
+    "/World/Crop/Context/Floor___compacted_sandy_loam/Soil_surface"
+  ],
+  "actor_impulses_Ns": {
+    "P_R02_P03_T02_04": 11.757631081715775,
+    "T_R02_P03_T02": 1.36612480579417,
+    "F_R02_P03_T02_02": 9.355590954156947,
+    "F_R02_P03_T02_04": 0.3359099495753807,
+    "F_R02_P03_T02_05": 0.09342998110763223,
+    "F_R02_P03_T02_06": 0.36325453266243024
+  },
+  "target_surface_torque_impulse_Nms": 0.3463730609618252,
+  "rearmed": 7,
+  "first_fruit_xyz": [
+    -2.243077278137207,
+    -4.43914270401001,
+    1.1635650396347046
+  ],
+  "last_fruit_xyz": [
+    -2.4111297130584717,
+    -4.031321048736572,
+    0.03727066144347191
+  ],
+  "peak_target_displacement_mm": 1217.4746990203857,
+  "physics_steps_s": 7.0863591496680325,
+  "physics_p95_ms": 164.1790118505014,
+  "memory_start": {
+    "rss_max_MiB": 5017.94140625,
+    "process_gpu": "655"
+  },
+  "memory_end": {
+    "rss_max_MiB": 5185.8984375,
+    "process_gpu": "655"
+  },
+  "contact_rows": 5680
+}

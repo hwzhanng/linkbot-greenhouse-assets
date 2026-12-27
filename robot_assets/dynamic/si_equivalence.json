@@ -1,0 +1,8 @@
+{
+  "fixture": "LinkBot.usdc",
+  "fixture_sha256": "19822cad8fe15a21e3238e11b26887fde8afab6a747b47326e945f9ed866b9d9",
+  "release": "LinkBot_SI.usdc",
+  "release_sha256": "935f0c33598eaa545b08010707991d0b78cda8d660d7d2c7e5d560d7569ac096",
+  "flattened_world_metres_z_up_sha256": "52abe823ea05837dd0b66180ef36daef8926799de83ab43ccb7874229fc781d5",
+  "equal_composed_scene": true
+}
