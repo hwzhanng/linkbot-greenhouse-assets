@@ -1,0 +1,26 @@
+{
+  "opened_local_stage": true,
+  "shipped_sha256": {
+    "LinkBot_Tomato.usdc": "9673ac1572d9311fcd950eea63f3e27ca42c10aba41b81c7d3238aaadbba1a96",
+    "standalone.usda": "1a52f4e1b228e2fe4b3104837dcfaca6b88539044182776f723372cb4288dd61",
+    "robot.py": "dba7be0b910bc66e48fcbd36b8d933a9077cfeb598117dbfd33975259df1a2e2",
+    "parameters.json": "4efcd8a13f3d355a1891ab2aa430be00a84d5a24d22b111d7d95cf50274d0d55"
+  },
+  "dependencies": [
+    "LinkBot_Tomato.usdc",
+    "standalone.usda"
+  ],
+  "mass_unit": 1.0,
+  "metre_unit": 1.0,
+  "up_axis": "Z",
+  "step_dt_s": 0.0010416666666666667,
+  "steps": 256,
+  "bodies": 69,
+  "dofs": 66,
+  "total_native_mass_kg": 24.352354390081018,
+  "command_count": 46,
+  "joint": "R4_Joint",
+  "initial_rad": 0.0,
+  "command_delta_rad": 0.1,
+  "achieved_delta_rad": 0.09855946898460388
+}

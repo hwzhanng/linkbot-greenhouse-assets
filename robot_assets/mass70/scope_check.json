@@ -1,0 +1,13 @@
+{
+  "prim": "/Robot/base_link",
+  "normalized_attributes": [
+    "physics:mass",
+    "physics:centerOfMass",
+    "physics:diagonalInertia",
+    "physics:principalAxes"
+  ],
+  "normalized_USD_sha256": "a0f9fd7f1e2d57dabd23f2b9e988b6f908a8841c594c94695319060434ebe882",
+  "original_USD_sha256": "a0f9fd7f1e2d57dabd23f2b9e988b6f908a8841c594c94695319060434ebe882",
+  "original_artifact_unchanged": true,
+  "other_composed_content_identical": true
+}

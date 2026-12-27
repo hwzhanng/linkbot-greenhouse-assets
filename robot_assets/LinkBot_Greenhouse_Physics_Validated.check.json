@@ -1,0 +1,84 @@
+{
+  "archive_sha256": "f130df79a3ff8e46a7b8ad94d83f4de0431a505c946b2f0e18fd48fc0a8ebb5d",
+  "archive_bytes": 407768434,
+  "checked_files": 361,
+  "usd_dependencies": {
+    "robot/standalone.usda": {
+      "layers": 2,
+      "files": 0,
+      "unresolved": [],
+      "outside": [],
+      "missing": []
+    },
+    "robot/free_robot.usda": {
+      "layers": 3,
+      "files": 0,
+      "unresolved": [],
+      "outside": [],
+      "missing": []
+    },
+    "robot/compliant_mast.usda": {
+      "layers": 3,
+      "files": 0,
+      "unresolved": [],
+      "outside": [],
+      "missing": []
+    },
+    "physics/scenes/greenhouse_hand_standalone.usda": {
+      "layers": 141,
+      "files": 14,
+      "unresolved": [],
+      "outside": [],
+      "missing": []
+    }
+  },
+  "extra_plant_native": {
+    "plant": "R06-P22",
+    "steps": 32,
+    "hz": 960,
+    "fruit_count": 22,
+    "native_fruit_ids": [
+      "F_R06_P22_T01_01",
+      "F_R06_P22_T01_02",
+      "F_R06_P22_T01_03",
+      "F_R06_P22_T01_04",
+      "F_R06_P22_T01_05",
+      "F_R06_P22_T02_01",
+      "F_R06_P22_T02_02",
+      "F_R06_P22_T02_03",
+      "F_R06_P22_T02_04",
+      "F_R06_P22_T03_01",
+      "F_R06_P22_T03_02",
+      "F_R06_P22_T03_03",
+      "F_R06_P22_T03_04",
+      "F_R06_P22_T04_01",
+      "F_R06_P22_T04_02",
+      "F_R06_P22_T04_03",
+      "F_R06_P22_T04_04",
+      "F_R06_P22_T04_05",
+      "F_R06_P22_T05_01",
+      "F_R06_P22_T05_02",
+      "F_R06_P22_T05_03",
+      "F_R06_P22_T05_04"
+    ],
+    "active_commands": 46,
+    "all_joint_positions_finite": true,
+    "fractures": 0
+  },
+  "reset_from_extracted_package": [
+    {
+      "actors": 782,
+      "plant_fruits": 27,
+      "filter_relations": 3,
+      "max_pose_error": 0.0,
+      "max_velocity_error": 0.0
+    },
+    {
+      "actors": 782,
+      "plant_fruits": 27,
+      "filter_relations": 3,
+      "max_pose_error": 0.0,
+      "max_velocity_error": 0.0
+    }
+  ]
+}
