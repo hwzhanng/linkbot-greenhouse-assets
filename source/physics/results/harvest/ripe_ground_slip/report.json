@@ -1,0 +1,156 @@
+{
+  "standoff_m": 0.165,
+  "approach_prelude_s": 0.0,
+  "controller": "straight",
+  "mu_scale": 1.0,
+  "hz": 240,
+  "grip_N": 4.0,
+  "offset_m": 0.024,
+  "plants": [
+    "R03-P04"
+  ],
+  "miss": {},
+  "attempts": [
+    {
+      "plant": "R03-P04",
+      "standoff_m": 0.165,
+      "target": "R03-P04/T01.04",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          -0.6840571426713261,
+          -3.946644694024075,
+          0.7508435302268809
+        ],
+        "radius": 0.04435904946479335,
+        "uv": [
+          329.21694169200896,
+          452.81759726862623
+        ],
+        "radius_px": 43.82562154465806,
+        "hue": 3.0,
+        "saturation": 239.0,
+        "visible_red": 0.8066655612667882,
+        "foreground_occlusion": 0.2704360802520312,
+        "eye": [
+          -0.17000000000000007,
+          -3.8099999999999996,
+          0.9709999999999999
+        ],
+        "score": 0.7284271761805937,
+        "view": 1
+      },
+      "localization_error_m": 0.0031900041657653127,
+      "peak_pad_forces_N": [
+        0.0,
+        0.0
+      ],
+      "final_bilateral_contact_fraction": 0.0,
+      "detach": {
+        "t": 0.8166666666666667,
+        "name": "AZ_R03_P04_T01_04",
+        "moment_Nm": 0.0398622490465641,
+        "mechanism": "twist_pull",
+        "torsion_Nm": -0.00027064167079515755,
+        "relative_twist_deg": 6.277804374694824,
+        "tension_N": 14.36850357055664,
+        "limit_N": 12.413460731506348
+      },
+      "withdrawal_m": 1.3465066755887323,
+      "outward_travel_m": 0.9131489554493302,
+      "neighbor_fruit": [
+        "F_R03_P04_T01_05"
+      ],
+      "other_organs": [
+        "F_R03_P04_T01_05",
+        "L_R03_P04_4",
+        "T_R03_P04_T01"
+      ],
+      "patch_truss_impulse_Nms": 0.0,
+      "success": false
+    }
+  ],
+  "events": [
+    {
+      "t": 0.8166666666666667,
+      "name": "AZ_R03_P04_T01_04",
+      "moment_Nm": 0.0398622490465641,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.00027064167079515755,
+      "relative_twist_deg": 6.277804374694824,
+      "tension_N": 14.36850357055664,
+      "limit_N": 12.413460731506348
+    },
+    {
+      "t": 0.8208333333333333,
+      "name": "AZ_R03_P04_T01_05",
+      "moment_Nm": 0.028478369116783142,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.002600614447146654,
+      "relative_twist_deg": 56.1396484375,
+      "tension_N": 18.384756088256836,
+      "limit_N": 14.641151428222656
+    },
+    {
+      "t": 0.8208333333333333,
+      "name": "AZ_R03_P04_T01_03",
+      "moment_Nm": 0.0349588543176651,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 9.97118913801387e-05,
+      "relative_twist_deg": 2.3128795623779297,
+      "tension_N": 16.309059143066406,
+      "limit_N": 12.468223571777344
+    },
+    {
+      "t": 0.825,
+      "name": "AZ_R03_P04_T01_02",
+      "moment_Nm": 0.03382730484008789,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -1.3036831660429016e-05,
+      "relative_twist_deg": 0.3024134635925293,
+      "tension_N": 13.695980072021484,
+      "limit_N": 12.495482444763184
+    },
+    {
+      "t": 0.8291666666666667,
+      "name": "AZ_R03_P04_T01_01",
+      "moment_Nm": 0.03237837553024292,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.0008011506288312376,
+      "relative_twist_deg": 7.773711681365967,
+      "tension_N": 11.911672592163086,
+      "limit_N": 10.533720016479492
+    }
+  ],
+  "ground_contacts": [
+    {
+      "t": 1.0875,
+      "key": "F_R03_P04_T01_04",
+      "shape": "/World/Asset/Context/Coir_slab___slab_02_002/Coir___uneven_bed_003",
+      "body": "/World/Asset/Context/Coir_slab___slab_02_002/Coir___uneven_bed_003"
+    },
+    {
+      "t": 1.175,
+      "key": "F_R03_P04_T01_04",
+      "shape": "/World/Asset/Context/Drain_trough___rolled_lips_002/Bent_sheet_002",
+      "body": "/World/Asset/Context/Drain_trough___rolled_lips_002/Bent_sheet_002"
+    },
+    {
+      "t": 1.5083333333333333,
+      "key": "F_R03_P04_T01_04",
+      "shape": "/World/Asset/Context/Floor___compacted_sandy_loam/Soil_surface",
+      "body": "/World/Asset/Context/Floor___compacted_sandy_loam/Soil_surface"
+    }
+  ],
+  "full_material": true,
+  "maximum_truss_tilt_deg": 12.000000000000002,
+  "rearmed_pairs": 15,
+  "confirmed_recontacts": [
+    [
+      "F_R03_P04_T01_02",
+      "F_R03_P04_T01_04"
+    ]
+  ],
+  "active_fruit": 24,
+  "physics_fruit": 66
+}

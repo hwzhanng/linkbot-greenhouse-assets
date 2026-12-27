@@ -1,0 +1,25 @@
+{
+  "scene": "plant",
+  "hz": 480,
+  "steps": 1440,
+  "device": "cpu",
+  "isaaclab": "2.3.2",
+  "isaacsim": "5.1.0.0",
+  "tests": {
+    "plant": {
+      "bodies": 24,
+      "target": "LA-017/T01.03",
+      "max_loaded_mass_error_kg": 1.9678588369931305e-08,
+      "max_hold_displacement_m": 2.4027400513659813e-07,
+      "pulled_target_max_travel_m": 0.08222699165344238,
+      "other_fruit_max_travel_m": 2.4027400513659813e-07,
+      "break_events": [
+        {
+          "path": "/World/Asset/Joints/LA_017_T01_03",
+          "step": 480
+        }
+      ],
+      "pass": true
+    }
+  }
+}

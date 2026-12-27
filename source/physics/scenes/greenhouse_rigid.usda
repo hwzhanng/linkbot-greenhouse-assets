@@ -1,0 +1,437 @@
+#usda 1.0
+(
+    defaultPrim = "Greenhouse"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Greenhouse"
+{
+    def Xform "Context" (
+        prepend references = @./greenhouse_background.usdc@
+    )
+    {
+        over "_materials"
+        {
+            over "Cladding___diffuse_UV_stabilised_polythene"
+            {
+                over "Principled_BSDF"
+                {
+                    float inputs:opacity = 0.24
+                }
+            }
+
+            over "Leaflet_1___mesophyll_and_veins"
+            {
+                over "Image_Texture"
+                {
+                    asset inputs:file = @./textures/blade_0_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                }
+
+                over "Principled_BSDF"
+                {
+                    normal3f inputs:normal.connect = None
+                }
+            }
+
+            over "Leaflet_2___mesophyll_and_veins"
+            {
+                over "Image_Texture"
+                {
+                    asset inputs:file = @./textures/blade_1_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                }
+
+                over "Principled_BSDF"
+                {
+                    normal3f inputs:normal.connect = None
+                }
+            }
+
+            over "Leaflet_3___mesophyll_and_veins"
+            {
+                over "Image_Texture"
+                {
+                    asset inputs:file = @./textures/blade_2_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                }
+
+                over "Principled_BSDF"
+                {
+                    normal3f inputs:normal.connect = None
+                }
+            }
+
+            over "Leaflet_4___mesophyll_and_veins"
+            {
+                over "Image_Texture"
+                {
+                    asset inputs:file = @./textures/blade_3_albedo.png@
+                    token inputs:sourceColorSpace = "sRGB"
+                }
+
+                over "Principled_BSDF"
+                {
+                    normal3f inputs:normal.connect = None
+                }
+            }
+        }
+
+        over "Packing_slab___longitudinal_sealed_joint"
+        {
+            over "Packing_slab___longitudinal_sealed_joint" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Portal_08___rolled_steel_hoop"
+        {
+            over "Hoop_section_007" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Crop_aisle___hose_bridge_exit"
+        {
+            over "Crop_aisle___hose_bridge_exit" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Crop_aisle___hose_bridge_approach"
+        {
+            over "Crop_aisle___hose_bridge_approach" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "End_frame____1"
+        {
+            over "End_mullions" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Crop_aisle___hose_bridge_cover"
+        {
+            over "Crop_aisle___hose_bridge_cover" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Service_portal_S2___steel_bow"
+        {
+            over "Hoop_section" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Portal_01___rolled_steel_hoop"
+        {
+            over "Hoop_section" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Packing_slab_1_1"
+        {
+            over "Packing_slab_1_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Floor___compacted_sandy_loam"
+        {
+            over "Soil_surface" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Portal_04___rolled_steel_hoop"
+        {
+            over "Hoop_section_003" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Packing_entrance___concrete_apron"
+        {
+            over "Packing_entrance___concrete_apron" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "End_wall_film___1"
+        {
+            over "Gable_skin_001" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Packing_slab___transverse_sealed_joint"
+        {
+            over "Packing_slab___transverse_sealed_joint" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "End_wall_film____1"
+        {
+            over "Gable_skin" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Packing_slab_2_2"
+        {
+            over "Packing_slab_2_2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Portal_02___rolled_steel_hoop"
+        {
+            over "Hoop_section_001" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Portal_05___rolled_steel_hoop"
+        {
+            over "Hoop_section_004" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Packing_slab_2_1"
+        {
+            over "Packing_slab_2_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Roof_membrane___bay_08"
+        {
+            over "Tensioned_film_007" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Packing_slab_1_2"
+        {
+            over "Packing_slab_1_2" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "End_frame___1"
+        {
+            over "End_mullions_001" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Roof_membrane___bay_07"
+        {
+            over "Tensioned_film_006" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Roof_membrane___bay_04"
+        {
+            over "Tensioned_film_003" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Portal_03___rolled_steel_hoop"
+        {
+            over "Hoop_section_002" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Portal_06___rolled_steel_hoop"
+        {
+            over "Hoop_section_005" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Portal_09___rolled_steel_hoop"
+        {
+            over "Hoop_section_008" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Roof_membrane___bay_01"
+        {
+            over "Tensioned_film" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Roof_membrane___bay_05"
+        {
+            over "Tensioned_film_004" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Portal_07___rolled_steel_hoop"
+        {
+            over "Hoop_section_006" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Roof_membrane___bay_02"
+        {
+            over "Tensioned_film_001" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Roof_membrane___bay_03"
+        {
+            over "Tensioned_film_002" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Roof_membrane___bay_06"
+        {
+            over "Tensioned_film_005" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+
+        over "Service_portal_S1___steel_bow"
+        {
+            over "Hoop_section" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+            }
+        }
+    }
+
+    def Xform "Station" (
+        prepend references = @./sorting.usdc@
+    )
+    {
+        matrix4d xformOp:transform = ( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (-1.590000033378601, -7.730000019073486, 0.03799999877810478, 1) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+
+    def Xform "Picking" (
+        prepend references = @./greenhouse_pick.usdc@
+    )
+    {
+    }
+}
+

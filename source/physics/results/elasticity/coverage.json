@@ -1,0 +1,28 @@
+{
+  "on_plant": {
+    "fruit": 2992,
+    "skin_colliders": 2992,
+    "stage_counts": {
+      "Deep red": 127,
+      "Red": 692,
+      "Turning": 469,
+      "Breaker": 197,
+      "Pink": 290,
+      "Mature green": 399,
+      "Immature": 818
+    }
+  },
+  "station": {
+    "fruit": 36,
+    "skin_colliders": 288,
+    "stage_counts": {
+      "Red": 10,
+      "Pink": 4,
+      "Mature green": 7,
+      "Turning": 6,
+      "Deep red": 4,
+      "Breaker": 3,
+      "Immature": 2
+    }
+  }
+}

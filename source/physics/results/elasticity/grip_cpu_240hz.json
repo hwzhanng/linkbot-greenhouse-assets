@@ -1,0 +1,262 @@
+{
+  "hz": 240,
+  "device": "cpu",
+  "diameter_mm": 70.0,
+  "reference_force_N": 2.45,
+  "pass_all": true,
+  "failed_checks": [],
+  "samples": [
+    {
+      "maturity": "Immature",
+      "mode": "moving_surface",
+      "target_N_mm": 16.6,
+      "reference": {
+        "left_N": 2.4499990510940552,
+        "right_N": 2.449999814033508,
+        "closure_mm": 0.16630440950393677,
+        "surface_compression_mm": 0.1475943624973297
+      },
+      "five_N": {
+        "left_N": 5.000003493109415,
+        "right_N": 5.000003393306288,
+        "closure_mm": 0.3391727805137634,
+        "surface_compression_mm": 0.3010369837284088
+      },
+      "unloaded_residual_mm": 3.3527612686157227e-05
+    },
+    {
+      "maturity": "Immature",
+      "mode": "compliant",
+      "target_N_mm": 16.6,
+      "reference": {
+        "left_N": 2.450023126602173,
+        "right_N": 2.450023126602173,
+        "closure_mm": 0.14746934175491333,
+        "surface_compression_mm": null
+      },
+      "five_N": {
+        "left_N": 5.000012652818547,
+        "right_N": 5.000012652818547,
+        "closure_mm": 0.3011375665664673,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    },
+    {
+      "maturity": "Mature green",
+      "mode": "moving_surface",
+      "target_N_mm": 15.0796,
+      "reference": {
+        "left_N": 2.4499991941452026,
+        "right_N": 2.450000047683716,
+        "closure_mm": 0.18118321895599365,
+        "surface_compression_mm": 0.16247667372226715
+      },
+      "five_N": {
+        "left_N": 4.999988189963407,
+        "right_N": 5.000045698742534,
+        "closure_mm": 0.36967181882192923,
+        "surface_compression_mm": 0.3315052667329478
+      },
+      "unloaded_residual_mm": 4.0978193283081055e-05
+    },
+    {
+      "maturity": "Mature green",
+      "mode": "compliant",
+      "target_N_mm": 15.0796,
+      "reference": {
+        "left_N": 2.4499997901916504,
+        "right_N": 2.4499997901916504,
+        "closure_mm": 0.16247332096099854,
+        "surface_compression_mm": null
+      },
+      "five_N": {
+        "left_N": 5.00000869396121,
+        "right_N": 5.00000869396121,
+        "closure_mm": 0.3314390778541565,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    },
+    {
+      "maturity": "Breaker",
+      "mode": "moving_surface",
+      "target_N_mm": 12.0434,
+      "reference": {
+        "left_N": 2.450007872581482,
+        "right_N": 2.449948673248291,
+        "closure_mm": 0.22039562463760376,
+        "surface_compression_mm": 0.2033524215221405
+      },
+      "five_N": {
+        "left_N": 4.9999578276345895,
+        "right_N": 5.000049502350564,
+        "closure_mm": 0.44999271631240845,
+        "surface_compression_mm": 0.4151761531829834
+      },
+      "unloaded_residual_mm": 3.725290298461914e-05
+    },
+    {
+      "maturity": "Breaker",
+      "mode": "compliant",
+      "target_N_mm": 12.0434,
+      "reference": {
+        "left_N": 2.449999980926514,
+        "right_N": 2.449999980926514,
+        "closure_mm": 0.2034306526184082,
+        "surface_compression_mm": null
+      },
+      "five_N": {
+        "left_N": 5.000068686729254,
+        "right_N": 5.000068686729254,
+        "closure_mm": 0.41515899952067886,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    },
+    {
+      "maturity": "Turning",
+      "mode": "moving_surface",
+      "target_N_mm": 9.0072,
+      "reference": {
+        "left_N": 2.450018105506897,
+        "right_N": 2.4500057697296143,
+        "closure_mm": 0.28767481446266174,
+        "surface_compression_mm": 0.27200832962989807
+      },
+      "five_N": {
+        "left_N": 5.000014870665794,
+        "right_N": 5.000014693238015,
+        "closure_mm": 0.5870913696843524,
+        "surface_compression_mm": 0.5551219651865404
+      },
+      "unloaded_residual_mm": 2.9802322387695312e-05
+    },
+    {
+      "maturity": "Turning",
+      "mode": "compliant",
+      "target_N_mm": 9.0072,
+      "reference": {
+        "left_N": 2.4499841594696044,
+        "right_N": 2.4499841594696044,
+        "closure_mm": 0.27200013399124146,
+        "surface_compression_mm": null
+      },
+      "five_N": {
+        "left_N": 5.000035906946937,
+        "right_N": 5.000035906946937,
+        "closure_mm": 0.5551179827645768,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    },
+    {
+      "maturity": "Pink",
+      "mode": "moving_surface",
+      "target_N_mm": 5.971,
+      "reference": {
+        "left_N": 2.4501444053649903,
+        "right_N": 2.450153040885925,
+        "closure_mm": 0.42601674795150757,
+        "surface_compression_mm": 0.4105791449546814
+      },
+      "five_N": {
+        "left_N": 4.9999279532321665,
+        "right_N": 4.999941814777463,
+        "closure_mm": 0.868670642375946,
+        "surface_compression_mm": 0.8372776508331299
+      },
+      "unloaded_residual_mm": 2.9802322387695312e-05
+    },
+    {
+      "maturity": "Pink",
+      "mode": "compliant",
+      "target_N_mm": 5.971,
+      "reference": {
+        "left_N": 2.4500593662261965,
+        "right_N": 2.4500593662261965,
+        "closure_mm": 0.41043758392333984,
+        "surface_compression_mm": null
+      },
+      "five_N": {
+        "left_N": 4.999889517939368,
+        "right_N": 4.999889517939368,
+        "closure_mm": 0.8371546864509583,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    },
+    {
+      "maturity": "Red",
+      "mode": "moving_surface",
+      "target_N_mm": 4.5134,
+      "reference": {
+        "left_N": 2.4498359394073486,
+        "right_N": 2.4499726724624633,
+        "closure_mm": 0.5577877163887024,
+        "surface_compression_mm": 0.5426779389381409
+      },
+      "five_N": {
+        "left_N": 5.000088691711426,
+        "right_N": 4.999884239462919,
+        "closure_mm": 1.1386722326278687,
+        "surface_compression_mm": 1.1077970266342163
+      },
+      "unloaded_residual_mm": 8.940696716308594e-05
+    },
+    {
+      "maturity": "Red",
+      "mode": "compliant",
+      "target_N_mm": 4.5134,
+      "reference": {
+        "left_N": 2.4499210357666015,
+        "right_N": 2.4499210357666015,
+        "closure_mm": 0.5426779389381409,
+        "surface_compression_mm": null
+      },
+      "five_N": {
+        "left_N": 5.000144259874211,
+        "right_N": 5.000144259874211,
+        "closure_mm": 1.1080875396728516,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    },
+    {
+      "maturity": "Deep red",
+      "mode": "moving_surface",
+      "target_N_mm": 3.9,
+      "reference": {
+        "left_N": 2.4498609828948976,
+        "right_N": 2.44985408782959,
+        "closure_mm": 0.6430819630622864,
+        "surface_compression_mm": 0.6279870867729187
+      },
+      "five_N": {
+        "left_N": 4.99998202434806,
+        "right_N": 4.999938920486805,
+        "closure_mm": 1.312859296798706,
+        "surface_compression_mm": 1.2819952964782715
+      },
+      "unloaded_residual_mm": 8.940696716308594e-05
+    },
+    {
+      "maturity": "Deep red",
+      "mode": "compliant",
+      "target_N_mm": 3.9,
+      "reference": {
+        "left_N": 2.450129270553589,
+        "right_N": 2.450129270553589,
+        "closure_mm": 0.628449022769928,
+        "surface_compression_mm": null
+      },
+      "five_N": {
+        "left_N": 5.000125984812891,
+        "right_N": 5.000125984812891,
+        "closure_mm": 1.2822896242141724,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    }
+  ]
+}

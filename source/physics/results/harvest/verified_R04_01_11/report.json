@@ -1,0 +1,1111 @@
+{
+  "finger_drive_reaction": "equal_opposite_at_wrist",
+  "standoff_m": null,
+  "approach_prelude_s": 1.65,
+  "controller": "compliant",
+  "mu_scale": 1.0,
+  "hz": 240,
+  "grip_N": 17.0,
+  "offset_m": 0.0,
+  "plants": [
+    "R04-P01",
+    "R04-P02",
+    "R04-P03",
+    "R04-P04",
+    "R04-P05",
+    "R04-P06",
+    "R04-P07",
+    "R04-P08",
+    "R04-P09",
+    "R04-P10",
+    "R04-P11"
+  ],
+  "miss": {},
+  "attempts": [
+    {
+      "plant": "R04-P01",
+      "standoff_m": 0.3,
+      "target": "R04-P01/T02.01",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          0.8504606548772009,
+          -5.423812489555526,
+          1.0689702684191817
+        ],
+        "radius": 0.04194567620316906,
+        "uv": [
+          189.50575625192343,
+          161.71000897144995
+        ],
+        "radius_px": 31.205799740396262,
+        "hue": 4.0,
+        "saturation": 235.0,
+        "visible_red": 0.7429692609548725,
+        "foreground_occlusion": 0.2831916285153695,
+        "eye": [
+          0.16999999999999985,
+          -5.720000000000001,
+          0.9710000000000001
+        ],
+        "score": 0.5955237587059004,
+        "view": 0,
+        "clutter": 5,
+        "roll": -0.55
+      },
+      "localization_error_m": 0.002992003767306023,
+      "peak_pad_forces_N": [
+        20.880686146939844,
+        24.802565381041845
+      ],
+      "final_bilateral_contact_fraction": 1.0,
+      "detach": {
+        "t": 2.7583333333333333,
+        "name": "AZ_R04_P01_T02_01",
+        "moment_Nm": 0.044429656118154526,
+        "mechanism": "twist_pull",
+        "torsion_Nm": -0.0008884089766070247,
+        "relative_twist_deg": 20.607269287109375,
+        "tension_N": 12.489726066589355,
+        "limit_N": 12.21613883972168
+      },
+      "withdrawal_m": 0.15912379106318458,
+      "outward_travel_m": 0.1577496974517174,
+      "neighbor_fruit": [],
+      "other_organs": [
+        "L_R04_P01_6",
+        "L_R04_P01_8"
+      ],
+      "patch_truss_impulse_Nms": 2.346501091829738,
+      "success": true
+    },
+    {
+      "plant": "R04-P02",
+      "standoff_m": 0.3,
+      "target": "R04-P02/T02.03",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          0.6756937508231877,
+          -5.108720011795188,
+          1.158428638338361
+        ],
+        "radius": 0.036621777908841274,
+        "uv": [
+          337.28336295540345,
+          35.6521021997583
+        ],
+        "radius_px": 38.852898701281646,
+        "hue": 4.0,
+        "saturation": 233.0,
+        "visible_red": 0.9283276450511946,
+        "foreground_occlusion": 0.019197952218430035,
+        "eye": [
+          0.17000000000000018,
+          -5.180000000000001,
+          0.971
+        ],
+        "score": 0.8209859826160825,
+        "view": 0,
+        "clutter": 0,
+        "roll": 1.1
+      },
+      "localization_error_m": 0.005514457010558705,
+      "peak_pad_forces_N": [
+        39.669985921198105,
+        25.28311292617058
+      ],
+      "final_bilateral_contact_fraction": 0.0,
+      "detach": {
+        "t": 1.2583333333333333,
+        "name": "AZ_R04_P02_T02_03",
+        "moment_Nm": 0.018047170713543892,
+        "mechanism": "twist_pull",
+        "torsion_Nm": 0.0009394423104822636,
+        "relative_twist_deg": 21.790679931640625,
+        "tension_N": 14.50480842590332,
+        "limit_N": 12.19996166229248
+      },
+      "withdrawal_m": 1.7250092526366931,
+      "outward_travel_m": 1.1886302560471118,
+      "neighbor_fruit": [],
+      "other_organs": [
+        "L_R04_P02_8"
+      ],
+      "patch_truss_impulse_Nms": 0.03881461121345758,
+      "success": false
+    },
+    {
+      "plant": "R04-P03",
+      "standoff_m": 0.45,
+      "target": "R04-P03/T02.02",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          0.9998635471676021,
+          -4.617643993350626,
+          1.1756869407573713
+        ],
+        "radius": 0.03630375374380089,
+        "uv": [
+          398.7169180986021,
+          100.22639495434038
+        ],
+        "radius_px": 23.82373540592911,
+        "hue": 3.0,
+        "saturation": 238.0,
+        "visible_red": 0.9798319327731092,
+        "foreground_occlusion": 0.07563025210084033,
+        "eye": [
+          0.16999999999999996,
+          -4.640000000000001,
+          0.971
+        ],
+        "score": 0.8067216757653718,
+        "view": 0,
+        "clutter": 5,
+        "roll": 1.1
+      },
+      "localization_error_m": 0.0038643678187824915,
+      "peak_pad_forces_N": [
+        22.236987662996114,
+        50.62577449328119
+      ],
+      "final_bilateral_contact_fraction": 0.0,
+      "detach": null,
+      "withdrawal_m": 0.002576193125120572,
+      "outward_travel_m": 0.0021614710371686946,
+      "neighbor_fruit": [],
+      "other_organs": [
+        "L_R04_P03_8",
+        "L_R04_P03_9"
+      ],
+      "patch_truss_impulse_Nms": 1.837901678462299,
+      "success": false
+    },
+    {
+      "plant": "R04-P04",
+      "standoff_m": 0.3,
+      "target": "R04-P04/T01.04",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          0.5714828426922122,
+          -3.981347004039024,
+          0.8338039157551445
+        ],
+        "radius": 0.038454781399536765,
+        "uv": [
+          385.8079858054566,
+          402.32029128569707
+        ],
+        "radius_px": 46.82212057499555,
+        "hue": 4.0,
+        "saturation": 235.0,
+        "visible_red": 0.9558460421205519,
+        "foreground_occlusion": 0.09818445896877269,
+        "eye": [
+          0.17000000000000007,
+          -3.8099999999999996,
+          0.9709999999999999
+        ],
+        "score": 0.8808056440196761,
+        "view": 1,
+        "clutter": 0,
+        "roll": -1.1
+      },
+      "localization_error_m": 0.0031890238453843862,
+      "peak_pad_forces_N": [
+        28.53235260113837,
+        44.50197285690212
+      ],
+      "final_bilateral_contact_fraction": 1.0,
+      "detach": {
+        "t": 1.225,
+        "name": "AZ_R04_P04_T01_04",
+        "moment_Nm": 0.017506347969174385,
+        "mechanism": "twist_pull",
+        "torsion_Nm": -0.001026215497404337,
+        "relative_twist_deg": 23.80501365661621,
+        "tension_N": 14.250844955444336,
+        "limit_N": 12.171663284301758
+      },
+      "withdrawal_m": 0.13193382889909494,
+      "outward_travel_m": 0.12642047518986638,
+      "neighbor_fruit": [],
+      "other_organs": [
+        "L_R04_P04_4",
+        "P_R04_P04_T01_04",
+        "T_R04_P04_T01"
+      ],
+      "patch_truss_impulse_Nms": 0.19428438043351895,
+      "success": true
+    },
+    {
+      "plant": "R04-P05",
+      "standoff_m": 0.3,
+      "target": "R04-P05/T02.01",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          0.7870520294191129,
+          -3.4066267043707223,
+          1.24848873855202
+        ],
+        "radius": 0.04577326334200423,
+        "uv": [
+          286.6747641778036,
+          -3.798259212462085
+        ],
+        "radius_px": 39.38719016180513,
+        "hue": 3.0,
+        "saturation": 244.0,
+        "visible_red": 0.7066115702479339,
+        "foreground_occlusion": 0.18686868686868688,
+        "eye": [
+          0.16999999999999996,
+          -3.2700000000000005,
+          0.9710000000000001
+        ],
+        "score": 0.5998373984716132,
+        "view": 1,
+        "clutter": 3,
+        "roll": 0.55
+      },
+      "localization_error_m": 0.012253414658063127,
+      "peak_pad_forces_N": [
+        44.03273945669667,
+        29.563945881284553
+      ],
+      "final_bilateral_contact_fraction": 0.0,
+      "detach": {
+        "t": 3.170833333333334,
+        "name": "AZ_R04_P05_T02_01",
+        "moment_Nm": 0.06725245714187622,
+        "mechanism": "twist_pull",
+        "torsion_Nm": 0.002392802620306611,
+        "relative_twist_deg": 55.50362014770508,
+        "tension_N": 12.662275314331055,
+        "limit_N": 11.816911697387695
+      },
+      "withdrawal_m": 0.9638954944756566,
+      "outward_travel_m": 0.1014705750790996,
+      "neighbor_fruit": [
+        "F_R04_P05_T02_03"
+      ],
+      "other_organs": [
+        "F_R04_P05_T02_03",
+        "L_R04_P05_8",
+        "P_R04_P05_T02_03",
+        "T_R04_P05_T02"
+      ],
+      "patch_truss_impulse_Nms": 4.410441709504151,
+      "success": false
+    },
+    {
+      "plant": "R04-P06",
+      "standoff_m": 0.3,
+      "target": "R04-P06/T01.03",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          0.7028651127566367,
+          -2.7376987417719367,
+          0.8220558973424599
+        ],
+        "radius": 0.040148481886418015,
+        "uv": [
+          176.88978339748297,
+          388.0886237891192
+        ],
+        "radius_px": 41.195167549745236,
+        "hue": 3.0,
+        "saturation": 240.0,
+        "visible_red": 0.9578493817909329,
+        "foreground_occlusion": 0.13431997002622706,
+        "eye": [
+          0.17000000000000007,
+          -2.7299999999999995,
+          0.9710000000000001
+        ],
+        "score": 0.8309655797503765,
+        "view": 1,
+        "clutter": 0,
+        "roll": 0.0
+      },
+      "localization_error_m": 0.003480650252611735,
+      "peak_pad_forces_N": [
+        21.477782797551267,
+        19.339607097704963
+      ],
+      "final_bilateral_contact_fraction": 1.0,
+      "detach": {
+        "t": 1.3083333333333336,
+        "name": "AZ_R04_P06_T01_03",
+        "moment_Nm": 0.04247703775763512,
+        "mechanism": "twist_pull",
+        "torsion_Nm": 0.0005280328332446516,
+        "relative_twist_deg": 12.248865127563477,
+        "tension_N": 12.440630912780762,
+        "limit_N": 12.330780029296875
+      },
+      "withdrawal_m": 0.1688566873803109,
+      "outward_travel_m": 0.16330311934936595,
+      "neighbor_fruit": [
+        "F_R04_P06_T01_05"
+      ],
+      "other_organs": [
+        "F_R04_P06_T01_05",
+        "L_R04_P07_6"
+      ],
+      "patch_truss_impulse_Nms": 0.47548792353358016,
+      "success": true
+    },
+    {
+      "plant": "R04-P07",
+      "standoff_m": 0.46,
+      "target": "R04-P07/T02.02",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          0.9137571760294002,
+          -2.1853650543787286,
+          1.1016465469049403
+        ],
+        "radius": 0.0339442361718341,
+        "uv": [
+          162.30651229347694,
+          136.7141727706416
+        ],
+        "radius_px": 25.55681092914004,
+        "hue": 3.0,
+        "saturation": 238.0,
+        "visible_red": 0.944985394352483,
+        "foreground_occlusion": 0.08617332035053554,
+        "eye": [
+          0.17000000000000018,
+          -2.1899999999999995,
+          0.9710000000000001
+        ],
+        "score": 0.770079325354752,
+        "view": 1,
+        "clutter": 0,
+        "roll": -0.55
+      },
+      "localization_error_m": 0.005717782723999859,
+      "peak_pad_forces_N": [
+        0.0,
+        0.0
+      ],
+      "final_bilateral_contact_fraction": 0.0,
+      "detach": {
+        "t": 0.5583333333333336,
+        "name": "AZ_R04_P07_T02_02",
+        "moment_Nm": 0.04033418744802475,
+        "mechanism": "twist_pull",
+        "torsion_Nm": 0.0006898751598782837,
+        "relative_twist_deg": 16.002832412719727,
+        "tension_N": 13.863495826721191,
+        "limit_N": 12.27922248840332
+      },
+      "withdrawal_m": 0.7443069527957307,
+      "outward_travel_m": -0.09502341488918459,
+      "neighbor_fruit": [],
+      "other_organs": [
+        "L_R04_P06_12",
+        "L_R04_P07_11",
+        "L_R04_P07_8",
+        "L_R04_P08_8"
+      ],
+      "patch_truss_impulse_Nms": 0.01030339773974237,
+      "success": false
+    },
+    {
+      "plant": "R04-P08",
+      "standoff_m": 0.3,
+      "target": "R04-P08/T01.03",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          0.7098194615910269,
+          -1.6229922699412775,
+          0.7512190050808976
+        ],
+        "radius": 0.037584497354380145,
+        "uv": [
+          140.63851041966055,
+          460.8880741043391
+        ],
+        "radius_px": 38.57509190199709,
+        "hue": 3.0,
+        "saturation": 241.0,
+        "visible_red": 0.9501284246575342,
+        "foreground_occlusion": 0.1284246575342466,
+        "eye": [
+          0.17000000000000007,
+          -1.6500000000000001,
+          0.971
+        ],
+        "score": 0.8137126859126241,
+        "view": 1,
+        "clutter": 0,
+        "roll": -0.55
+      },
+      "localization_error_m": 0.008133185568841095,
+      "peak_pad_forces_N": [
+        31.68879896482213,
+        22.326768043181325
+      ],
+      "final_bilateral_contact_fraction": 1.0,
+      "detach": {
+        "t": 1.2666666666666666,
+        "name": "AZ_R04_P08_T01_03",
+        "moment_Nm": 0.04546006768941879,
+        "mechanism": "twist_pull",
+        "torsion_Nm": 0.00022666742734145373,
+        "relative_twist_deg": 5.258016109466553,
+        "tension_N": 13.12853717803955,
+        "limit_N": 12.427135467529297
+      },
+      "withdrawal_m": 0.16966301778315038,
+      "outward_travel_m": 0.16661639189002697,
+      "neighbor_fruit": [
+        "F_R04_P08_T01_04"
+      ],
+      "other_organs": [
+        "F_R04_P08_T01_04"
+      ],
+      "patch_truss_impulse_Nms": 0.5160311336579996,
+      "success": true
+    },
+    {
+      "plant": "R04-P09",
+      "standoff_m": 0.35,
+      "target": "R04-P09/T02.03",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          1.0544306769929748,
+          -1.244395844301134,
+          1.170675669957512
+        ],
+        "radius": 0.037914605329778285,
+        "uv": [
+          250.4890571163785,
+          113.91775390634876
+        ],
+        "radius_px": 23.003009700569386,
+        "hue": 3.0,
+        "saturation": 241.0,
+        "visible_red": 0.9156626506024096,
+        "foreground_occlusion": 0.06626506024096386,
+        "eye": [
+          0.16999999999999996,
+          -1.11,
+          0.971
+        ],
+        "score": 0.7383885261707351,
+        "view": 1,
+        "clutter": 11,
+        "roll": 0.0
+      },
+      "localization_error_m": 0.0027540047365889908,
+      "peak_pad_forces_N": [
+        73.51756516087349,
+        28.131337150247646
+      ],
+      "final_bilateral_contact_fraction": 1.0,
+      "detach": {
+        "t": 2.35,
+        "name": "AZ_R04_P09_T02_03",
+        "moment_Nm": 0.0534324012696743,
+        "mechanism": "twist_pull",
+        "torsion_Nm": -7.743809692328796e-05,
+        "relative_twist_deg": 1.7962578535079956,
+        "tension_N": 14.024837493896484,
+        "limit_N": 12.475190162658691
+      },
+      "withdrawal_m": 0.15988975798740146,
+      "outward_travel_m": 0.1525925862547134,
+      "neighbor_fruit": [
+        "F_R04_P09_T02_02",
+        "F_R04_P09_T02_04"
+      ],
+      "other_organs": [
+        "F_R04_P09_T02_02",
+        "F_R04_P09_T02_04",
+        "L_R04_P09_8",
+        "L_R04_P10_10",
+        "T_R04_P09_T02"
+      ],
+      "patch_truss_impulse_Nms": 6.050891109836113,
+      "success": true
+    },
+    {
+      "plant": "R04-P10",
+      "standoff_m": 0.3,
+      "target": "R04-P10/T01.03",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          0.737250574982732,
+          -0.6588478451946316,
+          0.7331386845270658
+        ],
+        "radius": 0.042140459011353416,
+        "uv": [
+          230.4212162547225,
+          445.4604582109099
+        ],
+        "radius_px": 37.319271605895175,
+        "hue": 3.0,
+        "saturation": 235.0,
+        "visible_red": 0.8106373223292068,
+        "foreground_occlusion": 0.19922054103622192,
+        "eye": [
+          0.17000000000000004,
+          -0.8600000000000001,
+          0.9710000000000001
+        ],
+        "score": 0.6972856866698293,
+        "view": 0,
+        "clutter": 0,
+        "roll": -1.1
+      },
+      "localization_error_m": 0.0039498470784005675,
+      "peak_pad_forces_N": [
+        11.503871570189355,
+        0.0
+      ],
+      "final_bilateral_contact_fraction": 0.0,
+      "detach": {
+        "t": 1.4958333333333336,
+        "name": "AZ_R04_P10_T01_03",
+        "moment_Nm": 0.025451375171542168,
+        "mechanism": "twist_pull",
+        "torsion_Nm": -0.00024967503850348294,
+        "relative_twist_deg": 5.7916178703308105,
+        "tension_N": 14.650091171264648,
+        "limit_N": 12.419937133789062
+      },
+      "withdrawal_m": 1.862178386920907,
+      "outward_travel_m": -1.710064041114348,
+      "neighbor_fruit": [
+        "F_R04_P10_T01_01"
+      ],
+      "other_organs": [
+        "F_R04_P10_T01_01",
+        "L_R04_P10_4",
+        "P_R04_P10_T01_03"
+      ],
+      "patch_truss_impulse_Nms": 0.09030540087272819,
+      "success": false
+    },
+    {
+      "plant": "R04-P11",
+      "standoff_m": 0.3,
+      "target": "R04-P11/T02.02",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          0.6823896171347715,
+          -0.30361645559804273,
+          1.199431157375949
+        ],
+        "radius": 0.035211811271999544,
+        "uv": [
+          436.26631435408603,
+          16.939962709804774
+        ],
+        "radius_px": 33.61184978196252,
+        "hue": 4.0,
+        "saturation": 236.0,
+        "visible_red": 0.9840940525587828,
+        "foreground_occlusion": 0.03423236514522822,
+        "eye": [
+          0.17000000000000004,
+          -0.02999999999999997,
+          0.9709999999999999
+        ],
+        "score": 0.8540806746144973,
+        "view": 1,
+        "clutter": 0,
+        "roll": 0.0
+      },
+      "localization_error_m": 0.008791264319069106,
+      "peak_pad_forces_N": [
+        36.53157098702159,
+        69.04009272055245
+      ],
+      "final_bilateral_contact_fraction": 0.0,
+      "detach": {
+        "t": 3.4666666666666663,
+        "name": "AZ_R04_P11_T02_02",
+        "moment_Nm": 0.054923657327890396,
+        "mechanism": "twist_pull",
+        "torsion_Nm": -0.00043851666850969195,
+        "relative_twist_deg": 10.172283172607422,
+        "tension_N": 13.905345916748047,
+        "limit_N": 12.359439849853516
+      },
+      "withdrawal_m": 0.7734965457195205,
+      "outward_travel_m": 0.012429413004161569,
+      "neighbor_fruit": [],
+      "other_organs": [
+        "T_R04_P11_T02"
+      ],
+      "patch_truss_impulse_Nms": 8.833136211136615,
+      "success": false
+    }
+  ],
+  "events": [
+    {
+      "t": 0.5583333333333336,
+      "name": "AZ_R04_P07_T02_02",
+      "moment_Nm": 0.04033418744802475,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.0006898751598782837,
+      "relative_twist_deg": 16.002832412719727,
+      "tension_N": 13.863495826721191,
+      "limit_N": 12.27922248840332
+    },
+    {
+      "t": 0.625,
+      "name": "AZ_R04_P07_T02_04",
+      "moment_Nm": 0.013615362346172333,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.0002431978064123541,
+      "relative_twist_deg": 4.763633728027344,
+      "tension_N": 19.189834594726562,
+      "limit_N": 18.388832092285156
+    },
+    {
+      "t": 0.6291666666666669,
+      "name": "AZ_R04_P07_T02_03",
+      "moment_Nm": 0.045121483504772186,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.0004731049411930144,
+      "relative_twist_deg": 10.211938858032227,
+      "tension_N": 27.23489761352539,
+      "limit_N": 15.319045066833496
+    },
+    {
+      "t": 0.6708333333333334,
+      "name": "AZ_R04_P07_T02_01",
+      "moment_Nm": 0.03842683136463165,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.000757556059397757,
+      "relative_twist_deg": 17.57196044921875,
+      "tension_N": 15.024184226989746,
+      "limit_N": 12.2579984664917
+    },
+    {
+      "t": 0.6791666666666667,
+      "name": "AZ_R04_P08_T02_02",
+      "mechanism": "native_overload"
+    },
+    {
+      "t": 0.7166666666666668,
+      "name": "AZ_R04_P07_T03_01",
+      "moment_Nm": 0.031102459877729416,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.001919215777888894,
+      "relative_twist_deg": 37.591121673583984,
+      "tension_N": 32.107383728027344,
+      "limit_N": 17.720420837402344
+    },
+    {
+      "t": 0.7166666666666668,
+      "name": "AZ_R04_P07_T03_02",
+      "moment_Nm": 0.026816705241799355,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.0008207251084968448,
+      "relative_twist_deg": 16.07565689086914,
+      "tension_N": 46.93067169189453,
+      "limit_N": 18.158557891845703
+    },
+    {
+      "t": 0.7166666666666668,
+      "name": "AZ_R04_P07_T03_04",
+      "moment_Nm": 0.015232298523187637,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.0004470072453841567,
+      "relative_twist_deg": 7.479480743408203,
+      "tension_N": 25.229616165161133,
+      "limit_N": 23.28240203857422
+    },
+    {
+      "t": 0.7375000000000003,
+      "name": "AZ_R04_P07_T03_03",
+      "moment_Nm": 0.073319211602211,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.0005509978509508073,
+      "relative_twist_deg": 9.873270988464355,
+      "tension_N": 30.745929718017578,
+      "limit_N": 20.75315284729004
+    },
+    {
+      "t": 0.7958333333333334,
+      "name": "AZ_R04_P06_T03_05",
+      "moment_Nm": 0.010213315486907959,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.000453974527772516,
+      "relative_twist_deg": 8.13483715057373,
+      "tension_N": 23.11083221435547,
+      "limit_N": 20.79315948486328
+    },
+    {
+      "t": 0.8000000000000003,
+      "name": "AZ_R04_P06_T03_03",
+      "moment_Nm": 0.06780173629522324,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.000591064163018018,
+      "relative_twist_deg": 10.591888427734375,
+      "tension_N": 39.39442825317383,
+      "limit_N": 20.735654830932617
+    },
+    {
+      "t": 0.979166666666667,
+      "name": "AZ_R04_P06_T02_02",
+      "moment_Nm": 0.04349532350897789,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.00081424112431705,
+      "relative_twist_deg": 18.887331008911133,
+      "tension_N": 15.341386795043945,
+      "limit_N": 12.239646911621094
+    },
+    {
+      "t": 1.1708333333333334,
+      "name": "AZ_R04_P06_T03_06",
+      "moment_Nm": 0.020871467888355255,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.001696040970273316,
+      "relative_twist_deg": 27.88758087158203,
+      "tension_N": 29.96450424194336,
+      "limit_N": 24.119667053222656
+    },
+    {
+      "t": 1.225,
+      "name": "AZ_R04_P04_T01_04",
+      "moment_Nm": 0.017506347969174385,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.001026215497404337,
+      "relative_twist_deg": 23.80501365661621,
+      "tension_N": 14.250844955444336,
+      "limit_N": 12.171663284301758
+    },
+    {
+      "t": 1.2458333333333336,
+      "name": "AZ_R04_P08_T01_04",
+      "moment_Nm": 0.010947708040475845,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.00020130883785896003,
+      "relative_twist_deg": 4.6697869300842285,
+      "tension_N": 18.730667114257812,
+      "limit_N": 12.435213088989258
+    },
+    {
+      "t": 1.2583333333333333,
+      "name": "AZ_R04_P02_T02_03",
+      "moment_Nm": 0.018047170713543892,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.0009394423104822636,
+      "relative_twist_deg": 21.790679931640625,
+      "tension_N": 14.50480842590332,
+      "limit_N": 12.19996166229248
+    },
+    {
+      "t": 1.2666666666666666,
+      "name": "AZ_R04_P08_T01_03",
+      "moment_Nm": 0.04546006768941879,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.00022666742734145373,
+      "relative_twist_deg": 5.258016109466553,
+      "tension_N": 13.12853717803955,
+      "limit_N": 12.427135467529297
+    },
+    {
+      "t": 1.3083333333333336,
+      "name": "AZ_R04_P06_T01_03",
+      "moment_Nm": 0.04247703775763512,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.0005280328332446516,
+      "relative_twist_deg": 12.248865127563477,
+      "tension_N": 12.440630912780762,
+      "limit_N": 12.330780029296875
+    },
+    {
+      "t": 1.475,
+      "name": "AZ_R04_P10_T01_04",
+      "moment_Nm": 0.009656921960413456,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.0001969129079952836,
+      "relative_twist_deg": 4.250549793243408,
+      "tension_N": 15.666926383972168,
+      "limit_N": 15.420371055603027
+    },
+    {
+      "t": 1.4958333333333336,
+      "name": "AZ_R04_P10_T01_03",
+      "moment_Nm": 0.025451375171542168,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.00024967503850348294,
+      "relative_twist_deg": 5.7916178703308105,
+      "tension_N": 14.650091171264648,
+      "limit_N": 12.419937133789062
+    },
+    {
+      "t": 1.5041666666666669,
+      "name": "AZ_R04_P10_T01_01",
+      "moment_Nm": 0.03037971444427967,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.00010788207146106288,
+      "relative_twist_deg": 2.5024993419647217,
+      "tension_N": 15.723275184631348,
+      "limit_N": 12.465253829956055
+    },
+    {
+      "t": 1.5125000000000002,
+      "name": "AZ_R04_P10_T01_02",
+      "moment_Nm": 0.046767156571149826,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.0003317389637231827,
+      "relative_twist_deg": 7.69523286819458,
+      "tension_N": 16.91733741760254,
+      "limit_N": 12.393701553344727
+    },
+    {
+      "t": 2.35,
+      "name": "AZ_R04_P09_T02_03",
+      "moment_Nm": 0.0534324012696743,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -7.743809692328796e-05,
+      "relative_twist_deg": 1.7962578535079956,
+      "tension_N": 14.024837493896484,
+      "limit_N": 12.475190162658691
+    },
+    {
+      "t": 2.7583333333333333,
+      "name": "AZ_R04_P01_T02_01",
+      "moment_Nm": 0.044429656118154526,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.0008884089766070247,
+      "relative_twist_deg": 20.607269287109375,
+      "tension_N": 12.489726066589355,
+      "limit_N": 12.21613883972168
+    },
+    {
+      "t": 3.170833333333334,
+      "name": "AZ_R04_P05_T02_01",
+      "moment_Nm": 0.06725245714187622,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.002392802620306611,
+      "relative_twist_deg": 55.50362014770508,
+      "tension_N": 12.662275314331055,
+      "limit_N": 11.816911697387695
+    },
+    {
+      "t": 3.2624999999999997,
+      "name": "AZ_R04_P05_T02_02",
+      "moment_Nm": 0.009812048636376858,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.000424598139943555,
+      "relative_twist_deg": 9.848682403564453,
+      "tension_N": 27.194658279418945,
+      "limit_N": 12.364510536193848
+    },
+    {
+      "t": 3.2875,
+      "name": "AZ_R04_P05_T02_03",
+      "moment_Nm": 0.03493409976363182,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.00035923902760259807,
+      "relative_twist_deg": 7.7546281814575195,
+      "tension_N": 24.866426467895508,
+      "limit_N": 15.36037826538086
+    },
+    {
+      "t": 3.4666666666666663,
+      "name": "AZ_R04_P11_T02_02",
+      "moment_Nm": 0.054923657327890396,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.00043851666850969195,
+      "relative_twist_deg": 10.172283172607422,
+      "tension_N": 13.905345916748047,
+      "limit_N": 12.359439849853516
+    },
+    {
+      "t": 4.0791666666666675,
+      "name": "AZ_R04_P05_T01_03",
+      "moment_Nm": 0.022837599739432335,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.00039538624696433544,
+      "relative_twist_deg": 9.17137336730957,
+      "tension_N": 15.836357116699219,
+      "limit_N": 12.373600959777832
+    },
+    {
+      "t": 4.1416666666666675,
+      "name": "AZ_R04_P05_T01_05",
+      "moment_Nm": 0.029438095167279243,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.00019709099433384836,
+      "relative_twist_deg": 4.254456520080566,
+      "tension_N": 19.76017189025879,
+      "limit_N": 15.420153617858887
+    }
+  ],
+  "ground_contacts": [
+    {
+      "t": 0.9875000000000003,
+      "key": "F_R04_P07_T02_02",
+      "shape": "/World/Asset/Context/Coir_slab___slab_04_003/Coir___uneven_bed_002",
+      "body": "/World/Asset/Context/Coir_slab___slab_04_003/Coir___uneven_bed_002"
+    },
+    {
+      "t": 1.1458333333333335,
+      "key": "F_R04_P07_T02_02",
+      "shape": "/World/Asset/Context/Drain_trough___rolled_lips_003/Bent_sheet_003",
+      "body": "/World/Asset/Context/Drain_trough___rolled_lips_003/Bent_sheet_003"
+    },
+    {
+      "t": 1.7208333333333332,
+      "key": "F_R04_P02_T02_03",
+      "shape": "/World/Asset/Context/Coir_slab___slab_01_003/Coir___uneven_bed_003",
+      "body": "/World/Asset/Context/Coir_slab___slab_01_003/Coir___uneven_bed_003"
+    },
+    {
+      "t": 1.8125,
+      "key": "F_R04_P10_T01_03",
+      "shape": "/World/Asset/Context/Coir_slab___slab_05_003/Coir___uneven_bed_003",
+      "body": "/World/Asset/Context/Coir_slab___slab_05_003/Coir___uneven_bed_003"
+    },
+    {
+      "t": 2.35,
+      "key": "F_R04_P02_T02_03",
+      "shape": "/World/Asset/Context/Drain_trough___rolled_lips_003/Bent_sheet_003",
+      "body": "/World/Asset/Context/Drain_trough___rolled_lips_003/Bent_sheet_003"
+    },
+    {
+      "t": 2.5375,
+      "key": "F_R04_P10_T01_03",
+      "shape": "/World/Asset/Context/Drain_trough___rolled_lips_003/Bent_sheet_003",
+      "body": "/World/Asset/Context/Drain_trough___rolled_lips_003/Bent_sheet_003"
+    },
+    {
+      "t": 2.6333333333333333,
+      "key": "F_R04_P02_T02_03",
+      "shape": "/World/Asset/Context/Floor___compacted_sandy_loam/Soil_surface",
+      "body": "/World/Asset/Context/Floor___compacted_sandy_loam/Soil_surface"
+    },
+    {
+      "t": 2.8000000000000003,
+      "key": "F_R04_P10_T01_03",
+      "shape": "/World/Asset/Context/Floor___compacted_sandy_loam/Soil_surface",
+      "body": "/World/Asset/Context/Floor___compacted_sandy_loam/Soil_surface"
+    },
+    {
+      "t": 3.775,
+      "key": "F_R04_P05_T02_01",
+      "shape": "/World/Asset/Context/Coir_slab___slab_03_003/Coir___uneven_bed_001",
+      "body": "/World/Asset/Context/Coir_slab___slab_03_003/Coir___uneven_bed_001"
+    },
+    {
+      "t": 3.9708333333333337,
+      "key": "F_R04_P11_T02_02",
+      "shape": "/World/Asset/Context/Coir_slab___slab_06_003/Coir___uneven_bed",
+      "body": "/World/Asset/Context/Coir_slab___slab_06_003/Coir___uneven_bed"
+    }
+  ],
+  "full_material": true,
+  "maximum_truss_tilt_deg": 12.000000000000002,
+  "rearmed_pairs": 136,
+  "confirmed_recontacts": [
+    [
+      "F_R04_P01_T02_04",
+      "L_R04_P02_6"
+    ],
+    [
+      "F_R04_P01_T02_05",
+      "L_R04_P01_8"
+    ],
+    [
+      "F_R04_P01_T02_06",
+      "L_R04_P02_6"
+    ],
+    [
+      "F_R04_P03_T02_02",
+      "L_R04_P03_8"
+    ],
+    [
+      "F_R04_P06_T01_04",
+      "L_R04_P06_4"
+    ],
+    [
+      "F_R04_P08_T01_04",
+      "L_R04_P08_4"
+    ],
+    [
+      "F_R04_P11_T02_05",
+      "L_R04_P10_9"
+    ],
+    [
+      "L_R04_P01_8",
+      "P_R04_P01_T02_05"
+    ],
+    [
+      "L_R04_P02_6",
+      "T_R04_P01_T02"
+    ],
+    [
+      "L_R04_P03_8",
+      "P_R04_P03_T02_04"
+    ],
+    [
+      "L_R04_P06_12",
+      "T_R04_P07_T03"
+    ],
+    [
+      "L_R04_P06_8",
+      "P_R04_P05_T02_04"
+    ],
+    [
+      "L_R04_P06_8",
+      "P_R04_P06_T02_03"
+    ],
+    [
+      "L_R04_P06_8",
+      "P_R04_P06_T02_04"
+    ],
+    [
+      "L_R04_P06_8",
+      "T_R04_P06_T02"
+    ],
+    [
+      "L_R04_P07_14",
+      "P_R04_P07_T05_05"
+    ],
+    [
+      "L_R04_P10_9",
+      "P_R04_P11_T02_05"
+    ],
+    [
+      "L_R04_P11_4",
+      "P_R04_P11_T01_05"
+    ],
+    [
+      "L_R04_P11_4",
+      "P_R04_P11_T01_06"
+    ],
+    [
+      "L_R04_P11_4",
+      "T_R04_P11_T01"
+    ],
+    [
+      "P_R04_P07_T03_04",
+      "T_R04_P07_T03"
+    ]
+  ],
+  "active_fruit": 249,
+  "physics_fruit": 271
+}

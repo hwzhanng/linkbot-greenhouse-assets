@@ -1,0 +1,21 @@
+{
+  "scene": "fruit_library",
+  "hz": 480,
+  "steps": 1440,
+  "device": "cpu",
+  "isaaclab": "2.3.2",
+  "isaacsim": "5.1.0.0",
+  "tests": {
+    "fruit_library": {
+      "bodies": 7,
+      "target": "LA-F06",
+      "max_loaded_mass_error_kg": 1.3057901371293923e-08,
+      "freefall_acceleration_m_s2": 9.809997265155499,
+      "target_final_drop_m": 0.10122522711753845,
+      "max_final_speed_m_s": 0.011985900811851025,
+      "bodies_within_15mm_of_support_height": 7,
+      "target_skin_to_support_m": -0.0005567263602259676,
+      "pass": true
+    }
+  }
+}

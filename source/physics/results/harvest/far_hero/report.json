@@ -1,0 +1,106 @@
+{
+  "standoff_m": 0.35,
+  "approach_prelude_s": 1.0277777777777777,
+  "controller": "compliant",
+  "mu_scale": 1.0,
+  "hz": 240,
+  "grip_N": 17.0,
+  "offset_m": 0.0,
+  "plants": [
+    "R03-P04"
+  ],
+  "miss": {},
+  "attempts": [
+    {
+      "plant": "R03-P04",
+      "target": "R03-P04/T01.04",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          -0.6828468852071624,
+          -3.947511274187396,
+          0.7510894248968594
+        ],
+        "radius": 0.04358048716999707,
+        "uv": [
+          380.7839861345158,
+          452.1674078261326
+        ],
+        "radius_px": 43.0730509588226,
+        "hue": 3.0,
+        "saturation": 225.0,
+        "visible_red": 0.7931330472103004,
+        "foreground_occlusion": 0.22678111587982833,
+        "eye": [
+          -0.16999999999999996,
+          -4.100000000000001,
+          0.9710000000000001
+        ],
+        "score": 0.708604744803291,
+        "view": 0,
+        "clutter": 0,
+        "roll": 0.55
+      },
+      "localization_error_m": 0.0030487576188641067,
+      "peak_pad_forces_N": [
+        45.05201483018066,
+        69.7221835390806
+      ],
+      "final_bilateral_contact_fraction": 0.0,
+      "detach": {
+        "t": 1.8597222222222225,
+        "name": "AZ_R03_P04_T01_04",
+        "moment_Nm": 0.05500500276684761,
+        "mechanism": "twist_pull",
+        "relative_twist_deg": 47.22480392456055,
+        "tension_N": 13.408754348754883,
+        "limit_N": 11.866608619689941
+      },
+      "withdrawal_m": 0.528449486925153,
+      "outward_travel_m": -0.3625093699522016,
+      "neighbor_fruit": [],
+      "other_organs": [
+        "L_R03_P04_6"
+      ],
+      "patch_truss_impulse_Nms": 3.6057034284141194,
+      "success": false
+    }
+  ],
+  "events": [
+    {
+      "t": 1.8597222222222225,
+      "name": "AZ_R03_P04_T01_04",
+      "moment_Nm": 0.05500500276684761,
+      "mechanism": "twist_pull",
+      "relative_twist_deg": 47.22480392456055,
+      "tension_N": 13.408754348754883,
+      "limit_N": 11.866608619689941
+    }
+  ],
+  "ground_contacts": [
+    {
+      "t": 2.0930555555555554,
+      "key": "F_R03_P04_T01_04",
+      "shape": "/World/Asset/Context/Coir_slab___slab_02_002/Coir___uneven_bed_003",
+      "body": "/World/Asset/Context/Coir_slab___slab_02_002/Coir___uneven_bed_003"
+    },
+    {
+      "t": 2.6097222222222225,
+      "key": "F_R03_P04_T01_04",
+      "shape": "/World/Asset/Context/Coir_slab___slab_03_002/Coir___uneven_bed",
+      "body": "/World/Asset/Context/Coir_slab___slab_03_002/Coir___uneven_bed"
+    },
+    {
+      "t": 2.9097222222222223,
+      "key": "F_R03_P04_T01_04",
+      "shape": "/World/Asset/Context/Drain_trough___rolled_lips_002/Bent_sheet_002",
+      "body": "/World/Asset/Context/Drain_trough___rolled_lips_002/Bent_sheet_002"
+    }
+  ],
+  "full_material": true,
+  "maximum_truss_tilt_deg": 12.000000000000002,
+  "rearmed_pairs": 6,
+  "confirmed_recontacts": [],
+  "active_fruit": 24,
+  "physics_fruit": 66
+}

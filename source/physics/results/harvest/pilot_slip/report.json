@@ -1,0 +1,83 @@
+{
+  "hz": 240,
+  "grip_N": 4.0,
+  "offset_m": 0.024,
+  "plants": [
+    "R03-P04"
+  ],
+  "miss": {},
+  "attempts": [
+    {
+      "plant": "R03-P04",
+      "target": "R03-P04/T01.04",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          -0.6837411391014012,
+          -3.9466467075108493,
+          0.7509317677183531
+        ],
+        "radius": 0.04409183657684036,
+        "uv": [
+          329.1347292714882,
+          452.85393853233916
+        ],
+        "radius_px": 43.5863640811544,
+        "hue": 3.0,
+        "saturation": 239.0,
+        "visible_red": 0.7990286384190253,
+        "foreground_occlusion": 0.2728186233461732,
+        "eye": [
+          -0.17000000000000007,
+          -3.8099999999999996,
+          0.9709999999999999
+        ],
+        "score": 0.7212094252955819,
+        "view": 1
+      },
+      "localization_error_m": 0.003025682588651428,
+      "peak_pad_forces_N": [
+        13.410648521787012,
+        25.123584877422008
+      ],
+      "final_bilateral_contact_fraction": 0.0,
+      "detach": {
+        "t": 2.6166666666666667,
+        "name": "AZ_R03_P04_T01_04",
+        "moment_Nm": 0.029107118025422096,
+        "mechanism": "twist_pull",
+        "relative_twist_deg": 0.19024808704853058,
+        "tension_N": 13.229069709777832,
+        "limit_N": 12.497332572937012
+      },
+      "withdrawal_m": 0.7546862378749505,
+      "neighbor_fruit": [
+        "F_R03_P04_T01_03",
+        "F_R03_P04_T01_05"
+      ],
+      "other_organs": [
+        "F_R03_P04_T01_03",
+        "F_R03_P04_T01_05",
+        "P_R03_P04_T01_04",
+        "T_R03_P04_T01"
+      ],
+      "patch_truss_impulse_Nms": 1.9771268504732635,
+      "success": false
+    }
+  ],
+  "events": [
+    {
+      "t": 2.6166666666666667,
+      "name": "AZ_R03_P04_T01_04",
+      "moment_Nm": 0.029107118025422096,
+      "mechanism": "twist_pull",
+      "relative_twist_deg": 0.19024808704853058,
+      "tension_N": 13.229069709777832,
+      "limit_N": 12.497332572937012
+    }
+  ],
+  "rearmed_pairs": 6,
+  "confirmed_recontacts": [],
+  "active_fruit": 4,
+  "physics_fruit": 66
+}

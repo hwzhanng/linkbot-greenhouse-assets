@@ -1,0 +1,26 @@
+{
+  "fruit": "TS-F021",
+  "maturity": "Red",
+  "mass_kg": 0.41811582446098333,
+  "hz": 480,
+  "num_station_fruit": 36,
+  "pad_static_friction": 0.305,
+  "pad_dynamic_friction": 0.24,
+  "mean_normal_force_per_pad_N": [
+    11.986066382786014,
+    11.9958066148578
+  ],
+  "minimum_held_lift_m": 0.0750114917755127,
+  "mean_held_lift_m": 0.0750114917755127,
+  "hold_window_s": [
+    2.0,
+    2.55
+  ],
+  "max_patch_displacement_while_held_mm": 1.2395976472230206,
+  "final_height_change_m": -0.0006481955448786417,
+  "final_normal_force_per_pad_N": [
+    0.0,
+    0.0
+  ],
+  "pass": true
+}

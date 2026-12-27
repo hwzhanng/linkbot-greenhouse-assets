@@ -1,0 +1,263 @@
+{
+  "hz": 480,
+  "device": "cpu",
+  "diameter_mm": 70.0,
+  "reference_force_N": 2.45,
+  "high_load_N": 20.0,
+  "pass_all": true,
+  "failed_checks": [],
+  "samples": [
+    {
+      "maturity": "Immature",
+      "mode": "moving_surface",
+      "target_N_mm": 16.6,
+      "reference": {
+        "left_N": 2.4499281798258865,
+        "right_N": 2.4502730912501267,
+        "closure_mm": 0.15219300985336304,
+        "surface_compression_mm": 0.14761459119249098
+      },
+      "high_load": {
+        "left_N": 19.975881817697108,
+        "right_N": 19.97588107229649,
+        "closure_mm": 1.4160886770007255,
+        "surface_compression_mm": 1.378483728430737
+      },
+      "unloaded_residual_mm": 1.862645149230957e-05
+    },
+    {
+      "maturity": "Immature",
+      "mode": "compliant",
+      "target_N_mm": 16.6,
+      "reference": {
+        "left_N": 2.4502058029174805,
+        "right_N": 2.4502058029174805,
+        "closure_mm": 0.14775991439819336,
+        "surface_compression_mm": null
+      },
+      "high_load": {
+        "left_N": 20.000035165370196,
+        "right_N": 20.000035165370196,
+        "closure_mm": 1.2048279060714546,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    },
+    {
+      "maturity": "Mature green",
+      "mode": "moving_surface",
+      "target_N_mm": 15.0796,
+      "reference": {
+        "left_N": 2.4503533863785245,
+        "right_N": 2.450360347728918,
+        "closure_mm": 0.16730278730392456,
+        "surface_compression_mm": 0.16268715262413025
+      },
+      "high_load": {
+        "left_N": 19.975972581183772,
+        "right_N": 19.975972230407013,
+        "closure_mm": 1.5535153438305032,
+        "surface_compression_mm": 1.5158967793672935
+      },
+      "unloaded_residual_mm": 7.450580596923828e-06
+    },
+    {
+      "maturity": "Mature green",
+      "mode": "compliant",
+      "target_N_mm": 15.0796,
+      "reference": {
+        "left_N": 2.450390530104684,
+        "right_N": 2.450390530104684,
+        "closure_mm": 0.16278773546218872,
+        "surface_compression_mm": null
+      },
+      "high_load": {
+        "left_N": 19.999601364135742,
+        "right_N": 19.999601364135742,
+        "closure_mm": 1.325972318649292,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    },
+    {
+      "maturity": "Breaker",
+      "mode": "moving_surface",
+      "target_N_mm": 12.0434,
+      "reference": {
+        "left_N": 2.449859097452447,
+        "right_N": 2.449857234954834,
+        "closure_mm": 0.20745396614074707,
+        "surface_compression_mm": 0.20328164100646973
+      },
+      "high_load": {
+        "left_N": 19.973112500947096,
+        "right_N": 19.97311149246391,
+        "closure_mm": 1.9625925990356796,
+        "surface_compression_mm": 1.9283998396204807
+      },
+      "unloaded_residual_mm": 2.9802322387695312e-05
+    },
+    {
+      "maturity": "Breaker",
+      "mode": "compliant",
+      "target_N_mm": 12.0434,
+      "reference": {
+        "left_N": 2.4498877029607793,
+        "right_N": 2.4498877029607793,
+        "closure_mm": 0.20334124565124512,
+        "surface_compression_mm": null
+      },
+      "high_load": {
+        "left_N": 19.999972288635956,
+        "right_N": 19.999972288635956,
+        "closure_mm": 1.6606516879180382,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    },
+    {
+      "maturity": "Turning",
+      "mode": "moving_surface",
+      "target_N_mm": 9.0072,
+      "reference": {
+        "left_N": 2.450521943592789,
+        "right_N": 2.4504047738443506,
+        "closure_mm": 0.27620047330856323,
+        "surface_compression_mm": 0.272311270236969
+      },
+      "high_load": {
+        "left_N": 19.968405537221624,
+        "right_N": 19.968405887998383,
+        "closure_mm": 2.681307554244995,
+        "surface_compression_mm": 2.6500107803563964
+      },
+      "unloaded_residual_mm": 4.0978193283081055e-05
+    },
+    {
+      "maturity": "Turning",
+      "mode": "compliant",
+      "target_N_mm": 9.0072,
+      "reference": {
+        "left_N": 2.450294877042865,
+        "right_N": 2.450294877042865,
+        "closure_mm": 0.2722442150115967,
+        "surface_compression_mm": null
+      },
+      "high_load": {
+        "left_N": 19.99954605102539,
+        "right_N": 19.99954605102539,
+        "closure_mm": 2.2200794219970703,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    },
+    {
+      "maturity": "Pink",
+      "mode": "moving_surface",
+      "target_N_mm": 5.971,
+      "reference": {
+        "left_N": 2.4506479678767743,
+        "right_N": 2.450646863125338,
+        "closure_mm": 0.41466206312179565,
+        "surface_compression_mm": 0.41081955527315045
+      },
+      "high_load": {
+        "left_N": 19.95883825455589,
+        "right_N": 19.95883577719502,
+        "closure_mm": 4.266969516359526,
+        "surface_compression_mm": 4.236458898960859
+      },
+      "unloaded_residual_mm": 4.842877388000488e-05
+    },
+    {
+      "maturity": "Pink",
+      "mode": "compliant",
+      "target_N_mm": 5.971,
+      "reference": {
+        "left_N": 2.450035857682181,
+        "right_N": 2.450035857682181,
+        "closure_mm": 0.41034817695617676,
+        "surface_compression_mm": null
+      },
+      "high_load": {
+        "left_N": 19.99979398442411,
+        "right_N": 19.99979398442411,
+        "closure_mm": 3.34934139251709,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    },
+    {
+      "maturity": "Red",
+      "mode": "moving_surface",
+      "target_N_mm": 4.5134,
+      "reference": {
+        "left_N": 2.4502216636544407,
+        "right_N": 2.450235574552328,
+        "closure_mm": 0.5467534065246582,
+        "surface_compression_mm": 0.5430076606202834
+      },
+      "high_load": {
+        "left_N": 19.939928909827923,
+        "right_N": 19.939929304451777,
+        "closure_mm": 6.399102019167494,
+        "surface_compression_mm": 6.369538263342847
+      },
+      "unloaded_residual_mm": 0.00017881393432617188
+    },
+    {
+      "maturity": "Red",
+      "mode": "compliant",
+      "target_N_mm": 4.5134,
+      "reference": {
+        "left_N": 2.4494247436523438,
+        "right_N": 2.4494247436523438,
+        "closure_mm": 0.542275607585907,
+        "surface_compression_mm": null
+      },
+      "high_load": {
+        "left_N": 20.000009931367018,
+        "right_N": 20.000009931367018,
+        "closure_mm": 4.431262493133545,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    },
+    {
+      "maturity": "Deep red",
+      "mode": "moving_surface",
+      "target_N_mm": 3.9,
+      "reference": {
+        "left_N": 2.4503748416900635,
+        "right_N": 2.450592789319482,
+        "closure_mm": 0.6324276328086853,
+        "surface_compression_mm": 0.628666874795857
+      },
+      "high_load": {
+        "left_N": 19.939832226983434,
+        "right_N": 19.93983205159505,
+        "closure_mm": 7.399047791272745,
+        "surface_compression_mm": 7.369546194186156
+      },
+      "unloaded_residual_mm": 0.00013783574104309082
+    },
+    {
+      "maturity": "Deep red",
+      "mode": "compliant",
+      "target_N_mm": 3.9,
+      "reference": {
+        "left_N": 2.4496020798635953,
+        "right_N": 2.4496020798635953,
+        "closure_mm": 0.6278008222579956,
+        "surface_compression_mm": null
+      },
+      "high_load": {
+        "left_N": 19.999404907226562,
+        "right_N": 19.999404907226562,
+        "closure_mm": 5.127601146697998,
+        "surface_compression_mm": null
+      },
+      "unloaded_residual_mm": null
+    }
+  ]
+}

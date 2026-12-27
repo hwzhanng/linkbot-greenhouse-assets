@@ -1,0 +1,156 @@
+{
+  "standoff_m": null,
+  "approach_prelude_s": 1.65,
+  "controller": "straight",
+  "mu_scale": 1.0,
+  "hz": 240,
+  "grip_N": 4.0,
+  "offset_m": 0.024,
+  "plants": [
+    "R03-P04"
+  ],
+  "miss": {},
+  "attempts": [
+    {
+      "plant": "R03-P04",
+      "standoff_m": 0.3,
+      "target": "R03-P04/T01.04",
+      "maturity": "Red",
+      "detection": {
+        "center": [
+          -0.6840571426713261,
+          -3.946644694024075,
+          0.7508435302268809
+        ],
+        "radius": 0.04435904946479335,
+        "uv": [
+          329.21694169200896,
+          452.81759726862623
+        ],
+        "radius_px": 43.82562154465806,
+        "hue": 3.0,
+        "saturation": 239.0,
+        "visible_red": 0.8066655612667882,
+        "foreground_occlusion": 0.2704360802520312,
+        "eye": [
+          -0.17000000000000007,
+          -3.8099999999999996,
+          0.9709999999999999
+        ],
+        "score": 0.7284271761805937,
+        "view": 1
+      },
+      "localization_error_m": 0.0031900041657653127,
+      "peak_pad_forces_N": [
+        72.70747585368994,
+        1879.490320835182
+      ],
+      "final_bilateral_contact_fraction": 0.0,
+      "detach": {
+        "t": 2.2875,
+        "name": "AZ_R03_P04_T01_04",
+        "moment_Nm": 0.08605705201625824,
+        "mechanism": "twist_pull",
+        "torsion_Nm": -0.0004345691413618624,
+        "relative_twist_deg": 10.080266952514648,
+        "tension_N": 13.210151672363281,
+        "limit_N": 12.361071586608887
+      },
+      "withdrawal_m": 0.40999492223964834,
+      "outward_travel_m": -0.037454572687041505,
+      "neighbor_fruit": [
+        "F_R03_P04_T01_03",
+        "F_R03_P04_T01_05"
+      ],
+      "other_organs": [
+        "F_R03_P04_T01_03",
+        "F_R03_P04_T01_05",
+        "P_R03_P04_T01_04",
+        "T_R03_P04_T01"
+      ],
+      "patch_truss_impulse_Nms": 1.8339376240210266,
+      "success": false
+    }
+  ],
+  "events": [
+    {
+      "t": 2.2875,
+      "name": "AZ_R03_P04_T01_04",
+      "moment_Nm": 0.08605705201625824,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.0004345691413618624,
+      "relative_twist_deg": 10.080266952514648,
+      "tension_N": 13.210151672363281,
+      "limit_N": 12.361071586608887
+    },
+    {
+      "t": 2.3000000000000003,
+      "name": "AZ_R03_P04_T01_05",
+      "moment_Nm": 0.011839700862765312,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.00023944658460095525,
+      "relative_twist_deg": 5.16895055770874,
+      "tension_N": 127.238037109375,
+      "limit_N": 15.404149055480957
+    },
+    {
+      "t": 2.3000000000000003,
+      "name": "AZ_R03_P04_T01_03",
+      "moment_Nm": 0.03433044254779816,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.0001788404188118875,
+      "relative_twist_deg": 4.1483154296875,
+      "tension_N": 87.97270202636719,
+      "limit_N": 12.442934036254883
+    },
+    {
+      "t": 2.3000000000000003,
+      "name": "AZ_R03_P04_T01_01",
+      "moment_Nm": 0.031747303903102875,
+      "mechanism": "twist_pull",
+      "torsion_Nm": 0.0011714056599885225,
+      "relative_twist_deg": 11.366363525390625,
+      "tension_N": 38.83779525756836,
+      "limit_N": 10.491647720336914
+    },
+    {
+      "t": 2.3083333333333336,
+      "name": "AZ_R03_P04_T01_02",
+      "moment_Nm": 0.05739729851484299,
+      "mechanism": "twist_pull",
+      "torsion_Nm": -0.00029452829039655626,
+      "relative_twist_deg": 6.832129001617432,
+      "tension_N": 16.477811813354492,
+      "limit_N": 12.40552043914795
+    }
+  ],
+  "ground_contacts": [
+    {
+      "t": 2.9625,
+      "key": "F_R03_P04_T01_04",
+      "shape": "/World/Asset/Context/Coir_slab___slab_03_002/Coir___uneven_bed",
+      "body": "/World/Asset/Context/Coir_slab___slab_03_002/Coir___uneven_bed"
+    },
+    {
+      "t": 3.1666666666666665,
+      "key": "F_R03_P04_T01_04",
+      "shape": "/World/Asset/Context/Coir_slab___slab_02_002/Coir___uneven_bed_003",
+      "body": "/World/Asset/Context/Coir_slab___slab_02_002/Coir___uneven_bed_003"
+    }
+  ],
+  "full_material": true,
+  "maximum_truss_tilt_deg": 12.000000000000002,
+  "rearmed_pairs": 15,
+  "confirmed_recontacts": [
+    [
+      "F_R03_P04_T01_01",
+      "F_R03_P04_T01_02"
+    ],
+    [
+      "F_R03_P04_T01_03",
+      "F_R03_P04_T01_04"
+    ]
+  ],
+  "active_fruit": 24,
+  "physics_fruit": 66
+}

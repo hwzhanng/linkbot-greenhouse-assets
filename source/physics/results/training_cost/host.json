@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-22",
+  "timezone": "Asia/Shanghai",
+  "system": "Ubuntu 24.04.5 LTS",
+  "kernel": "7.0.0-31-generic",
+  "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+  "physical_cores": 16,
+  "logical_cpus": 32,
+  "ram_GiB": 60.46611404418945,
+  "gpu": "NVIDIA GeForce RTX 5090, 595.84, 32607 MiB",
+  "runtime": {
+    "isaaclab": "2.3.2",
+    "isaacsim_physics": "5.1.0.0",
+    "isaacsim_camera_worker": "6.0.1.0",
+    "torch": "2.7.0+cu128",
+    "numpy": "1.26.0"
+  },
+  "initial_gpu_condition": "An existing unrelated compute process occupied about 974 MiB and near-saturated SM at the pre-test sample. The desktop remained active. No other jobs were suspended.",
+  "benchmark_processes": "sequential except the synchronous RGB-D parent and its rendering worker",
+  "env": {
+    "OMP_NUM_THREADS": "3",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "process_file_cache": "shared OS cache, no deliberate eviction"
+}

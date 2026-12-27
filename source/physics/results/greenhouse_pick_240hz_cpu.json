@@ -1,0 +1,25 @@
+{
+  "scene": "greenhouse_pick",
+  "hz": 240,
+  "steps": 720,
+  "device": "cpu",
+  "isaaclab": "2.3.2",
+  "isaacsim": "5.1.0.0",
+  "tests": {
+    "greenhouse_pick": {
+      "bodies": 24,
+      "target": "R03-P04/T01.03",
+      "max_loaded_mass_error_kg": 1.3984133961919554e-08,
+      "max_hold_displacement_m": 1.4354699260366033e-06,
+      "pulled_target_max_travel_m": 0.08177107572555542,
+      "other_fruit_max_travel_m": 1.4354699260366033e-06,
+      "break_events": [
+        {
+          "path": "/World/Asset/Joints/R03_P04_T01_03",
+          "step": 240
+        }
+      ],
+      "pass": true
+    }
+  }
+}

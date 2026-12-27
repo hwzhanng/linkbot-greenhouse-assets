@@ -1,0 +1,36 @@
+{
+  "scene": "greenhouse",
+  "hz": 480,
+  "steps": 1440,
+  "device": "cpu",
+  "isaaclab": "2.3.2",
+  "isaacsim": "5.1.0.0",
+  "tests": {
+    "sorting": {
+      "bodies": 36,
+      "target": "TS-F021",
+      "max_loaded_mass_error_kg": 3.940818704695204e-08,
+      "freefall_acceleration_m_s2": 9.809997265155499,
+      "target_final_drop_m": 0.10141134262084961,
+      "max_final_speed_m_s": 0.0,
+      "bodies_within_15mm_of_support_height": 36,
+      "target_skin_to_support_m": -0.0004363253411787671,
+      "pass": true
+    },
+    "greenhouse_pick": {
+      "bodies": 24,
+      "target": "R03-P04/T01.03",
+      "max_loaded_mass_error_kg": 1.3984133961919554e-08,
+      "max_hold_displacement_m": 9.62942522164667e-07,
+      "pulled_target_max_travel_m": 0.08187821507453918,
+      "other_fruit_max_travel_m": 4.76837158203125e-07,
+      "break_events": [
+        {
+          "path": "/World/Asset/Picking/Joints/R03_P04_T01_03",
+          "step": 480
+        }
+      ],
+      "pass": true
+    }
+  }
+}

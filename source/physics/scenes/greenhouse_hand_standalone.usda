@@ -1,0 +1,20 @@
+#usda 1.0
+(
+    defaultPrim = "Greenhouse"
+    metersPerUnit = 1
+    kilogramsPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@./greenhouse_hand.usda@]
+)
+
+def PhysicsScene "HandContactPhysics" (
+    prepend apiSchemas = ["PhysxSceneAPI"]
+)
+{
+    vector3f physics:gravityDirection = (0, 0, -1)
+    float physics:gravityMagnitude = 9.81
+    bool physxScene:enableGPUDynamics = false
+    token physxScene:solverType = "TGS"
+    uint physxScene:timeStepsPerSecond = 480
+    uint physxScene:gpuFoundLostPairsCapacity = 1048576
+}
