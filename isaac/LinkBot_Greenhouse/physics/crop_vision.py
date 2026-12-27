@@ -60,7 +60,7 @@ def detect(rgb, depth, camera, f, site):
 
         sol = least_squares(
             residual,
-            np.r_[c, np.median(length[good])],
+            np.r_[c, np.clip(np.median(length[good]), 0.023, 0.068)],
             bounds=(np.r_[c - 0.016, 0.023], np.r_[c + 0.016, 0.068]),
             loss="soft_l1",
             f_scale=0.0025,
