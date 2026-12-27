@@ -1,8 +1,8 @@
 {
-  "tag": "isaac-gpu-20261203b",
-  "description": "GPU 更新版 20261203b",
-  "archive": "robot_assets/LinkBot_Greenhouse_GPU_20261203b.zip",
-  "sha256": "280caf19942f2ea9f533fe793a2e16fb9bdddd333c65fcc2e84985348bffd9d4",
-  "bytes": 415086023,
+  "tag": "isaac-gpu-contact-candidate-20261203",
+  "description": "现用 GPU 接触版",
+  "archive": "robot_assets/LinkBot_Greenhouse_GPU_ContactCandidate_20261203.zip",
+  "sha256": "15bed247f2512f889acb76959140c29f2dde68e224b6273e733b38c1fe058d66",
+  "bytes": 410988631,
   "members": 364
 }

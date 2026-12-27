@@ -2,11 +2,23 @@
 
 import json
 from pathlib import Path
+from functools import lru_cache
 
 from pxr import Usd, UsdGeom, UsdPhysics
 
 HERE = Path(__file__).resolve().parent
 SCENE = HERE / "scenes/greenhouse_hand.usda"
+
+
+@lru_cache(maxsize=8)
+def _asset_json(path, modification_time, size):
+    return json.loads(path.read_text())
+
+
+def read_asset_json(path):
+    """Memoize read-only authoring data while repeated episodes use the same release."""
+    info = path.stat()
+    return _asset_json(path, info.st_mtime_ns, info.st_size)
 
 
 def configure_contact_capacity(scene_prim):
@@ -77,8 +89,8 @@ def baked_visual_data(stage, asset, fruit_ids):
 
     if not fruit_ids:
         return {}
-    records = json.loads((HERE / "build/canopy_organs.json").read_text())
-    table = json.loads((HERE / "build/sorting.json").read_text())
+    records = read_asset_json(HERE / "build/canopy_organs.json")
+    table = read_asset_json(HERE / "build/sorting.json")
     keys = {r["id"]: key for key, r in records.items() if r["kind"] == "Fruit"}
     cache = UsdGeom.XformCache()
     active = {}
@@ -142,9 +154,10 @@ def baked_visual_data(stage, asset, fruit_ids):
 class CanopyInteraction:
     """Run once per physics step of an Isaac Lab SimulationContext, after its reset."""
 
-    def __init__(self, sim, asset="/World/Crop"):
+    def __init__(self, sim, asset="/World/Crop", *, sector_tissue=True):
         self.sim = sim
         self.asset = asset
+        self.sector_tissue = sector_tissue
         self._bind()
         if not hasattr(sim, "crop_interactions"):
             sim.crop_interactions = []
@@ -180,7 +193,7 @@ class CanopyInteraction:
         from crop_recontact import Recontact
 
         def read(name):
-            return json.loads((HERE / name).read_text())
+            return read_asset_json(HERE / name)
 
         context = asset + "/Context"
         views = {
@@ -194,7 +207,7 @@ class CanopyInteraction:
         values = read("build/canopy_physics_values.json")
         active = shell_paths(
             asset, (path.rsplit("/", 1)[-1] for path in views["Fruit"].prim_paths)
-        )
+        ) if self.sector_tissue else {}
         self.fracture = CanopyFracture(
             sim.stage, context, views["Fruit"], views["Truss"], records, values, compute_device=sim.cfg.device
         )
@@ -225,7 +238,7 @@ class CanopyInteraction:
         self.subscription = self.stream.create_subscription_to_pop(on_break)
         from fruit_history import FruitHistory
 
-        self.history = FruitHistory(sim, asset, views["Fruit"], records)
+        self.history = FruitHistory(sim, asset, views["Fruit"], records) if self.sector_tissue else None
         self.station_history = None
         station = sim.stage.GetPrimAtPath(asset + "/Station/Fruit")
         if station:
@@ -257,7 +270,8 @@ class CanopyInteraction:
 
     def step(self, render=False):
         dt = self.sim.get_physics_dt()
-        self.history.step(dt)
+        if self.history is not None:
+            self.history.step(dt)
         if self.station_history is not None:
             self.station_history.step(dt)
         self.flexure.integrate(dt)

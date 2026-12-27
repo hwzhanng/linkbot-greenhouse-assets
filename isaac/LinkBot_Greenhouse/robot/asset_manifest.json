@@ -25,15 +25,16 @@
     "physics/fruit_elasticity.json": "48beddcb91a5cd188c9359071ac289c48bfd79126649876de5507092e612d76e",
     "physics/harvest_parameters.json": "182d0764fd3718dac4e006f3cbdc6f8f818c131ef97c94fcd8473ff69571956f",
     "physics/substrate.py": "8367656be77ece848821a75841bf956603ad9ccc361b925641f58e1729f2b749",
-    "physics/hand_greenhouse.py": "da83592bd74ac131a527439c59ef63845685a43796db13fa8a74ef080429f3e0",
-    "physics/canopy_fracture.py": "307ba160a0b171c3abc0e694946de57ebc77c97ff839aea8b5400957f5c31c89",
-    "physics/crop_recontact.py": "1d510800ff2bf3df181250e4d0c8c21310257b25c76d5be32a74f13060d49cc9",
-    "physics/fruit_history.py": "bacbaa79a4e4176730b6a2b4727438b5bff48463ac5fca25d2ebedef5b40c420",
+    "physics/hand_greenhouse.py": "43206a797466d5e758fbc2f7e1aa6d79a362b7fa8b665b032c757c884f375cd3",
+    "physics/canopy_fracture.py": "8e2e7676d8006387f106540af9cfb2cb23132c4eeb8cf8ffc570b98d8384c8b4",
+    "physics/crop_recontact.py": "254155836247159f0cfe6e709b969c95a1e629c5c183ee7a7d8964abc2a67f30",
+    "physics/fruit_history.py": "2d73a9f5e441630bba1482694400f20e13a9e826c3038be30a3f3a91607a7393",
     "physics/fruit_contact.py": "81f86b7f4b1526285346d63424dcd7db47d2755ed197eb4ed4a40253e905f24c",
-    "physics/harvest_context.py": "cc66fabe2be14877890dc115ec7d33a1a93540aa4699348f3d03a7259edc2012",
+    "physics/harvest_context.py": "f7da62f3f72675eed672f3c1386d0bbe20444274066d6c09f300aa2ba1a7d3e7",
     "physics/stem_response.py": "b095649def4a357ab350254444c12defbe3c45fef1e30669a9a45dae1be371da",
     "robot/workcell.py": "bfec621b01dd5675589c870f943208f7498cf0f89ba4bd430ceb02e20cb53347",
-    "robot/greenhouse_robot.py": "ddf7c75f56f480db0c98d707abb032c15a0872ec20f01a8eb7029338aed0ccd9",
-    "robot/robot.py": "b868bf8ae34150e11faad3ca24cc66796e9216c5bbdab508cca8efcc4a4bc07d"
-  }
+    "robot/greenhouse_robot.py": "5e8057d97b26f6f3cd12b9d4ae5f2de2f7e5605cb6feaee07fa8dcab65f0bbc6",
+    "robot/robot.py": "080b7c97b22936accb63610ef7001ebd661dd22deaf256f2152cbed3d798e1da"
+  },
+  "candidate_scope": "Three contact runtime modules updated. Parent acceptance files describe the parent release."
 }

@@ -40,6 +40,16 @@ class Recontact:
         self.armed = np.zeros(len(pairs), bool)
         by = {i: np.flatnonzero(self.owner == i) for i in np.unique(self.owner)}
         self.boxes = by
+        # Expand the box indices once for a local workcell instead of rebuilding
+        # the Cartesian product for every organ pair at each physics step.
+        sizes = [len(by[a]) * len(by[b]) for a, b in self.pairs]
+        self.box_pairs = None
+        if sizes and all(sizes) and sum(sizes) <= 65536:
+            self.box_pairs = (
+                np.concatenate([np.repeat(by[a], len(by[b])) for a, b in self.pairs]),
+                np.concatenate([np.tile(by[b], len(by[a])) for a, b in self.pairs]),
+                np.cumsum([0, *sizes[:-1]]),
+            )
         self.cursor = 0
         self.verified = []
 
@@ -60,16 +70,19 @@ class Recontact:
         eligible = np.flatnonzero(~self.armed & change[self.pairs].any(axis=1))
         if not len(eligible):
             return
+        if self.box_pairs is not None:
+            left, right, start = self.box_pairs
+            overlap = ((high[left] + 0.0012 >= low[right]) &
+                       (high[right] + 0.0012 >= low[left])).all(axis=1)
+            eligible = eligible[~np.logical_or.reduceat(overlap, start)[eligible]]
         for ind in eligible:
             a, b = self.pairs[ind]
-            ia = self.boxes[a]
-            ib = self.boxes[b]
-            overlap = (
-                (high[ia, None, :] + 0.0012 >= low[ib])
-                & (high[ib] + 0.0012 >= low[ia, None, :])
-            ).all(2)
-            if overlap.any():
-                continue
+            if self.box_pairs is None:
+                ia, ib = self.boxes[a], self.boxes[b]
+                overlap = ((high[ia, None, :] + 0.0012 >= low[ib]) &
+                           (high[ib] + 0.0012 >= low[ia, None, :])).all(2)
+                if overlap.any():
+                    continue
             self.armed[ind] = True
             for sources, targets in [
                 (self.paths[a], self.paths[b]),
