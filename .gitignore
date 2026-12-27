@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.blend[0-9]*
+.tools/
+.venv/
+.ruff_cache/
+.cache/
+shadercache/
+nv_shadercache/
+.env
+.DS_Store

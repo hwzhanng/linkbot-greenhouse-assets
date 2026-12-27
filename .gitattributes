@@ -1,0 +1,24 @@
+* -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+greenhouse_background.usdc filter=lfs diff=lfs merge=lfs -text
+greenhouse_botanical.usdc filter=lfs diff=lfs merge=lfs -text
+LinkBot_Tomato.usdc filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.usda diff
+*.json diff
+*.py diff
+*.md diff
+*.png binary
+*.jpg binary
+*.npz binary
+*.usdc -text
+LinkBot.usdc filter=lfs diff=lfs merge=lfs -text
+LinkBot_SI.usdc filter=lfs diff=lfs merge=lfs -text
+cad_housings.usdc filter=lfs diff=lfs merge=lfs -text
+housing.usdc filter=lfs diff=lfs merge=lfs -text
+replay.npz filter=lfs diff=lfs merge=lfs -text
+canopy_templates.npz filter=lfs diff=lfs merge=lfs -text
+bench960.npz filter=lfs diff=lfs merge=lfs -text
+bench480.npz filter=lfs diff=lfs merge=lfs -text
+contact_1920hz.npz filter=lfs diff=lfs merge=lfs -text
