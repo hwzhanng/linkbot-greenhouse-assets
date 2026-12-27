@@ -1,0 +1,15 @@
+* -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+greenhouse_background.usdc filter=lfs diff=lfs merge=lfs -text
+greenhouse_botanical.usdc filter=lfs diff=lfs merge=lfs -text
+LinkBot_Tomato.usdc filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.usda diff
+*.json diff
+*.py diff
+*.md diff
+*.png binary
+*.jpg binary
+*.npz binary
+*.usdc -text
