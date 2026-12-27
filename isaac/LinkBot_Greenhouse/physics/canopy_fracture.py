@@ -95,6 +95,8 @@ class CanopyFracture:
         idx = self.index.get(name)
         if idx is not None:
             self.active[idx] = False
+            self.twist[idx] = 0
+            self.last_tension[idx] = 0
 
     def update(self, support=None, dt=None):
         fp = self.fruit.get_transforms().to(self.active.device)
@@ -107,7 +109,7 @@ class CanopyFracture:
         imag = tq[:, 3:] * b + fq[:, 3:] * a + torch.linalg.cross(a, b)
         real = tq[:, 3] * fq[:, 3] - (a * b).sum(1)
         wrapped = 2 * torch.atan2((imag * self.tangent).sum(1), real)
-        self.twist += (wrapped - self.prev + torch.pi) % (2 * torch.pi) - torch.pi
+        self.twist += ((wrapped - self.prev + torch.pi) % (2 * torch.pi) - torch.pi) * self.active
         self.prev = wrapped
         degrees = torch.rad2deg(self.twist.abs()).clamp(max=360.0)
         j = torch.searchsorted(self.angles, degrees).clamp(1, len(self.angles) - 1)
@@ -121,7 +123,7 @@ class CanopyFracture:
         )
         self.last_tension = (delta * rotate(tq, self.tangent)).sum(1).clamp(
             min=0
-        ) * self.axial_k
+        ) * self.axial_k * self.active
         tension_fail = self.last_tension >= limit
         shaft = rotate(fq, self.tangent)
         neutral = rotate(tq, self.rest)
@@ -145,7 +147,6 @@ class CanopyFracture:
             name = "AZ_" + self.keys[i][2:]
             joint = UsdPhysics.Joint.Get(self.stage, self.context + "/Joints/" + name)
             joint.GetJointEnabledAttr().Set(False)
-            self.active[i] = False
             self.failure[name] = {
                 "mechanism": "twist_pull"
                 if bool(tension_fail[i])
@@ -157,6 +158,7 @@ class CanopyFracture:
                 "tension_N": float(self.last_tension[i]),
                 "limit_N": float(limit[i]),
             }
+            self.native_break(name)
             changes.append((name, float(moment[i]), float(angle[i])))
         reaction = rotate(tq, self.tangent) * (torsion * self.active)[:, None]
         self.fruit.apply_forces_and_torques_at_position(
